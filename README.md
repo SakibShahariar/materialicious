@@ -61,7 +61,15 @@ python3 mono-icons.py --dark "#000000" --light "#c9bfff" --radius 0.5 \\
   --autoscale --outdir Material-Grad/apps/scalable sources/<app>.svg
 ```
 
-The generator writes a `.mono.svg` output. Review it before replacing an existing theme icon. The `sources/` directory is used when adding icons, not during normal Matugen recoloring.
+The generator writes a `.mono.svg` output and never overwrites an existing output unless `--force` is given. Review it before replacing an existing theme icon. The `sources/` directory is used when adding icons, not during normal Matugen recoloring. Run with `--check` to verify, without writing anything, whether existing outputs already match what the current inputs and options would generate.
+
+### Supported SVG color formats
+
+- **Recolored:** `#rgb`, `#rrggbb`, `#rgba`, `#rrggbbaa`, `rgb(r,g,b)`, and `rgba(r,g,b,a)` — alpha is preserved for the alpha formats. Gradient `stop-color`s in these formats are recolored too.
+- **Preserved as-is:** `currentColor`, `url(#...)` references, `var(...)`, and CSS keywords such as `none`, `inherit`, and `transparent`.
+- **Left unchanged with a warning:** named colors, `hsl()`/`hsla()`, modern space-separated color functions, and other unsupported syntax.
+
+See the header of [`mono-icons.py`](mono-icons.py) for the full generator documentation, including `--jobs` batch mode.
 
 ## Request an icon
 
