@@ -471,7 +471,7 @@ org.gnome.Characters)            flags="piecewise 0.25:0.24,0.39:0.30,0.53:0.36,
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
     done
     if ! python3 "$generator" --dark "#000000" --light "$target_hex" --radius 0.5 \
-        --autoscale --outdir "$target_apps" --jobs "$jobs_file"; then
+        --force --autoscale --outdir "$target_apps" --jobs "$jobs_file"; then
         rm -f -- "$target_apps/"*.mono.svg
         echo "grad_icon: duotone icon generation failed; state was not updated" >&2
         exit 1
