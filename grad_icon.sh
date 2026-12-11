@@ -345,6 +345,11 @@ duotone_icons=(
     it.mijorus.gearlever
     kwalletmanager
     utilities-terminal
+    kate
+    org.gnome.eog
+    org.localsend.localsend_app
+    org.kde.optiimage
+    io.github.SakibShahariar.CoprHub
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -358,7 +363,9 @@ if [[ "$need_sweep" == "1" ]]; then
         # Per-icon ramp tweaks (mostly tone floors / inverse ramps decided by eye),
         # written in --jobs flag syntax (whitespace-separated per source line).
         case "$icon" in
-            com.mattjakeman.ExtensionManager) flags="piecewise 0.43:0.50,1.0:0.92";;
+            com.mattjakeman.ExtensionManager) flags="piecewise 0.03:0.08,0.50:0.35,1.0:0.95";;
+            org.gnome.Nautilus)                flags="min-t 0.35";;
+            io.github.SakibShahariar.CoprHub)  flags="min-t 0.25";;
             kitty)                           flags="piecewise 0.247:0.42,0.46:0.52,0.48:0.58,0.95:0.88,1.0:0.92";;
             org.gnome.Maps)                  flags="min-t 0.15";;
             org.gnome.Papers)                flags="min-t 0.20";;
@@ -379,8 +386,6 @@ if [[ "$need_sweep" == "1" ]]; then
             io.bassi.Amberol)                flags="piecewise 0.40:0.50,0.50:0.60,0.60:0.70,1.0:0.95";;
             org.gnome.Meld)                  flags="piecewise 0.38:0.45,0.48:0.52,0.65:0.62,1.0:0.85";;
             brave-origin-nightly)            flags="piecewise 0.32:0.42,0.40:0.52,0.45:0.60,1.0:0.95";;
-            org.gnome.Extensions)            flags="piecewise 0.50:0.78,0.58:0.84,0.66:0.88,0.76:0.90,0.88:0.91,1.0:0.92";;
-            org.gnome.Shell.Extensions)      flags="piecewise 0.66:0.50,1.0:0.92";;
             org.gnome.font-viewer)           flags="piecewise 0.39:0.50,1.0:0.95";;
             org.gnome.Connections)           flags="piecewise 0.25:0.35,0.37:0.50,0.52:0.70,1.0:0.95";;
 org.gnome.Logs)                  flags="piecewise 0.31:0.32,0.43:0.36,0.51:0.42,0.69:0.52,1.0:0.82";;
