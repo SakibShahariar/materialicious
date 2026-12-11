@@ -338,6 +338,13 @@ duotone_icons=(
     scummvm
     sweethome3d
     godot
+    bloomee
+    com.github.tchx84.Flatseal
+    dialog-password
+    io.github.kolunmi.Bazaar
+    it.mijorus.gearlever
+    kwalletmanager
+    utilities-terminal
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -363,6 +370,7 @@ if [[ "$need_sweep" == "1" ]]; then
             org.gnome.Settings)              flags="piecewise 0.6:0.3,0.65:0.45,0.75:0.6,0.86:0.75,1.0:0.95";;
             mpv)                             flags="piecewise 0.20:0.30,0.30:0.46,1.0:0.96";;
             btop)                            flags="piecewise 0.14:0.10,0.20:0.30,0.28:0.80,0.31:0.92,1.0:0.95";;
+            bloomee)                         flags="piecewise 0.31:0.12,0.51:0.55,0.86:0.95";;
             org.gnome.Terminal)              flags="piecewise 0.0:0.12,0.31:0.42,0.38:0.50,0.64:0.70,1.0:0.95";;
             dev.zed.Zed)                     flags="piecewise 0.247:0.35,0.31:0.45,0.45:0.60,0.89:0.90,1.0:0.95";;
             org.gnome.Screenshot)            flags="piecewise 0.37:0.45,0.46:0.55,0.57:0.68,1.0:0.95";;
