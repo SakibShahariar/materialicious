@@ -350,6 +350,8 @@ duotone_icons=(
     org.localsend.localsend_app
     org.kde.optiimage
     io.github.SakibShahariar.CoprHub
+    brave
+    dev.sakib.Wallmat
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -375,19 +377,19 @@ if [[ "$need_sweep" == "1" ]]; then
             libreoffice-calc)                flags="min-t 0.30";;
             org.gnome.TextEditor)            flags="invert min-t 0.30 max-t 0.88";;
             libreoffice-writer)              flags="min-t 0.25";;
-            org.gnome.Weather)               flags="piecewise 0.0:0.30,0.46:0.45,0.62:0.55,0.80:0.65,1.0:0.88";;
+            org.gnome.Weather)               flags="min-t 0.35 linear";;
             org.gnome.tweaks)                flags="piecewise 0.47:0.38,0.68:0.50,0.89:0.72,1.0:0.90";;
             org.gnome.Boxes)                 flags="piecewise 0.31:0.40,0.77:0.72,1.0:0.98";;
             org.gnome.Settings)              flags="piecewise 0.6:0.3,0.65:0.45,0.75:0.6,0.86:0.75,1.0:0.95";;
             mpv)                             flags="piecewise 0.20:0.30,0.30:0.46,1.0:0.96";;
-            btop)                            flags="min-t 0.30";;
+            btop)                            flags="min-t 0.35 linear";;
             bloomee)                         flags="piecewise 0.31:0.12,0.51:0.55,0.86:0.95";;
             org.gnome.Terminal)              flags="piecewise 0.0:0.12,0.31:0.42,0.38:0.50,0.64:0.70,1.0:0.95";;
             dev.zed.Zed)                     flags="piecewise 0.247:0.35,0.31:0.45,0.45:0.60,0.89:0.90,1.0:0.95";;
-            org.gnome.Screenshot)            flags="piecewise 0.37:0.45,0.46:0.55,0.57:0.68,1.0:0.95";;
+            org.gnome.Screenshot)            flags="min-t 0.40";;
             qbittorrent)                     flags="piecewise 0.30:0.40,0.38:0.52,0.44:0.58,0.75:0.75,1.0:0.95";;
             gnome-control-center)            flags="piecewise 0.40:0.50,0.46:0.60,0.89:0.80,1.0:0.95";;
-            io.bassi.Amberol)                flags="piecewise 0.40:0.50,0.50:0.60,0.60:0.70,1.0:0.95";;
+            io.bassi.Amberol)                flags="min-t 0.35 linear";;
             org.gnome.Meld)                  flags="min-t 0.30";;
             brave-origin-nightly)            flags="piecewise 0.32:0.42,0.40:0.52,0.45:0.60,1.0:0.95";;
             org.gnome.font-viewer)           flags="piecewise 0.39:0.50,1.0:0.95";;
@@ -483,6 +485,7 @@ org.gnome.Characters)            flags="piecewise 0.25:0.24,0.39:0.30,0.53:0.36,
             scummvm)                          flags="piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93";;
             sweethome3d)                          flags="piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93";;
             godot)                          flags="piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93";;
+            it.mijorus.gearlever)          flags="piecewise 0.30:0.15,0.55:0.45,0.85:0.95";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
