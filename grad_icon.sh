@@ -519,7 +519,7 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             btop)                flags="piecewise 0.17:0.85,0.25:0.08,0.31:0.80,1.0:0.95";;
             ca.andyholmes.Valent)flags="linear";;
             org.gnome.Nautilus)  flags="linear";;
-            io.github.sakibshahariar.RpmDrop)flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            io.github.sakibshahariar.RpmDrop)flags="linear";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
