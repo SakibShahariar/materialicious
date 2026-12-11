@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
-  <path d="M26 8h76a18 18 0 0 1 18 18v76a18 18 0 0 1-18 18H26A18 18 0 0 1 8 102V26A18 18 0 0 1 26 8z" fill="#e39a84" stroke="#833a24" stroke-width="3"/>
-  <path d="M26 8h32v112H26A18 18 0 0 1 8 102V26A18 18 0 0 1 26 8z" fill="#cf8670"/>
-  <path d="M58 8h24v112H58z" fill="#b86f59"/>
-  <path d="M82 8h20a18 18 0 0 1 18 18v76a18 18 0 0 1-18 18H82z" fill="#a05741"/>
-  <path d="M26 8h76a18 18 0 0 1 18 18v4H8V26A18 18 0 0 1 26 8z" fill="#eba18b" opacity=".35"/>
+  <path d="M26 8h76a18 18 0 0 1 18 18v76a18 18 0 0 1-18 18H26A18 18 0 0 1 8 102V26A18 18 0 0 1 26 8z" fill="#75b3e1" stroke="#205777" stroke-width="3"/>
+  <path d="M26 8h32v112H26A18 18 0 0 1 8 102V26A18 18 0 0 1 26 8z" fill="#649fcb"/>
+  <path d="M58 8h24v112H58z" fill="#4f89b1"/>
+  <path d="M82 8h20a18 18 0 0 1 18 18v76a18 18 0 0 1-18 18H82z" fill="#3a7397"/>
+  <path d="M26 8h76a18 18 0 0 1 18 18v4H8V26A18 18 0 0 1 26 8z" fill="#7cbae9" opacity=".35"/>
 </svg>
