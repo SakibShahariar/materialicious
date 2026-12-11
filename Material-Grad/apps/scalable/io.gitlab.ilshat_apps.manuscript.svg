@@ -2,17 +2,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#8d58bf"/>
-      <stop offset="1" stop-color="#c49eed"/>
+      <stop offset="0" stop-color="#b15651"/>
+      <stop offset="1" stop-color="#e99990"/>
     </linearGradient>
     <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4c0688"/>
-      <stop offset="1" stop-color="#4f0b8b"/>
+      <stop offset="0" stop-color="#6e0606"/>
+      <stop offset="1" stop-color="#720a0b"/>
     </linearGradient>
     <linearGradient id="roll" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4e088a"/>
-      <stop offset="0.4" stop-color="#510d8c"/>
-      <stop offset="1" stop-color="#591693"/>
+      <stop offset="0" stop-color="#700809"/>
+      <stop offset="0.4" stop-color="#730c0d"/>
+      <stop offset="1" stop-color="#7b1615"/>
     </linearGradient>
   </defs>
 
@@ -31,18 +31,18 @@
   <rect x="30" y="92" width="68" height="4" fill="url(#paper)"/>
 
   <!-- Markdown heading: # + line -->
-  <rect x="40" y="40" width="7" height="7" rx="1.5" fill="#c49eed" opacity="0.85"/>
-  <rect x="52" y="42" width="34" height="3.5" rx="1.5" fill="#ceaaf5" opacity="0.55"/>
+  <rect x="40" y="40" width="7" height="7" rx="1.5" fill="#e99990" opacity="0.85"/>
+  <rect x="52" y="42" width="34" height="3.5" rx="1.5" fill="#f3a59b" opacity="0.55"/>
 
   <!-- Text lines -->
-  <rect x="40" y="54" width="48" height="2.5" rx="1" fill="#ceaaf5" opacity="0.22"/>
-  <rect x="40" y="61" width="40" height="2.5" rx="1" fill="#ceaaf5" opacity="0.22"/>
-  <rect x="40" y="68" width="44" height="2.5" rx="1" fill="#ceaaf5" opacity="0.22"/>
+  <rect x="40" y="54" width="48" height="2.5" rx="1" fill="#f3a59b" opacity="0.22"/>
+  <rect x="40" y="61" width="40" height="2.5" rx="1" fill="#f3a59b" opacity="0.22"/>
+  <rect x="40" y="68" width="44" height="2.5" rx="1" fill="#f3a59b" opacity="0.22"/>
 
   <!-- Second heading -->
-  <rect x="40" y="78" width="7" height="7" rx="1.5" fill="#c49eed" opacity="0.85"/>
-  <rect x="52" y="80" width="26" height="3.5" rx="1.5" fill="#ceaaf5" opacity="0.55"/>
+  <rect x="40" y="78" width="7" height="7" rx="1.5" fill="#e99990" opacity="0.85"/>
+  <rect x="52" y="80" width="26" height="3.5" rx="1.5" fill="#f3a59b" opacity="0.55"/>
 
   <!-- Text line -->
-  <rect x="40" y="90" width="42" height="2.5" rx="1" fill="#ceaaf5" opacity="0.22"/>
+  <rect x="40" y="90" width="42" height="2.5" rx="1" fill="#f3a59b" opacity="0.22"/>
 </svg>

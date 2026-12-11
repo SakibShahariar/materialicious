@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#dab9ff">
- <g transform="translate(64 64) scale(8.43799) translate(-7.99219 -7.99219)" style="color:#dab9ff">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#ffb4a9">
+ <g transform="translate(64 64) scale(8.43799) translate(-7.99219 -7.99219)" style="color:#ffb4a9">
 
  <defs>
   <style id="current-color-scheme" type="text/css">
-   .ColorScheme-Text { color:#dab9ff; } .ColorScheme-Highlight { color:#dab9ff; } .ColorScheme-NeutralText { color:#dab9ff; } .ColorScheme-PositiveText { color:#dab9ff; } .ColorScheme-NegativeText { color:#dab9ff; }
+   .ColorScheme-Text { color:#ffb4a9; } .ColorScheme-Highlight { color:#ffb4a9; } .ColorScheme-NeutralText { color:#ffb4a9; } .ColorScheme-PositiveText { color:#ffb4a9; } .ColorScheme-NegativeText { color:#ffb4a9; }
   </style>
  </defs>
  <path style="fill:currentColor" class="ColorScheme-Text" d="M 5,1 C 5,1 4,1 4,2 V 11 C 4,11 4,12 5,12 H 11 C 12,12 12,11 12,11 V 2 C 12,1 11,1 11,1 Z M 5,13 V 15 H 11 V 13 Z"/>
