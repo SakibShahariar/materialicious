@@ -420,7 +420,7 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             ABDownloadManager) flags="piecewise 0.25:0.10,0.45:0.75,0.51:0.80,1.0:0.95";;
             actions-for-nautilus-configurator) flags="min-t 0.08 max-t 0.65";;
             chatgpt) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
-            gnome-color-manager) flags="piecewise 0.08:0.95,0.3:0.7,0.5:0.4,0.72:0.15,1.0:0.05";;
+            gnome-color-manager) flags="linear";;
             ibus) flags="min-t 0.05 max-t 0.85";;
             ibus-anthy) flags="min-t 0.05 max-t 0.85";;
             ibus-setup) flags="min-t 0.05 max-t 0.85";;
@@ -447,7 +447,7 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             arduino) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             blender) flags="piecewise 0.5:0.85,0.55:0.7,0.7:0.5,0.8:0.35,0.9:0.15,1.0:0.05";;
             slack) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
-            opera) flags="piecewise 0.2:0.7,0.28:0.55,0.35:0.4,0.55:0.25,1.0:0.08";;
+            opera) flags="linear";;
             discord) flags="min-t 0.05 max-t 0.85";;
             flameshot) flags="min-t 0.08 max-t 0.65";;
             inkscape) flags="min-t 0.08 max-t 0.65";;
@@ -517,6 +517,9 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             io.github.SakibShahariar.MediaGrab)flags="min-t 0.45 max-t 0.95";;
             io.gitlab.ilshat_apps.manuscript)flags="piecewise 0.0:0.92,0.3:0.80,0.5:0.55,0.75:0.30,1.0:0.10";;
             btop)                flags="piecewise 0.17:0.85,0.25:0.08,0.31:0.80,1.0:0.95";;
+            ca.andyholmes.Valent)flags="linear";;
+            org.gnome.Nautilus)  flags="linear";;
+            io.github.sakibshahariar.RpmDrop)flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
