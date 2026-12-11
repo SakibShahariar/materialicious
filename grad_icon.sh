@@ -392,7 +392,6 @@ if [[ "$need_sweep" == "1" ]]; then
             libreoffice-calc) flags="min-t 0 max-t 0.7";;
             org.gnome.TextEditor) flags="invert min-t 0.35 max-t 0.92";;
             libreoffice-writer) flags="min-t 0 max-t 0.75";;
-            org.gnome.Weather) flags="invert min-t 0.35 linear";;
             org.gnome.tweaks) flags="invert min-t 0.10 max-t 0.85";;
             org.gnome.Boxes) flags="min-t 0.05 max-t 0.85";;
             org.gnome.Settings) flags="piecewise 0.6:0.7,0.65:0.55,0.75:0.4,0.86:0.25,1.0:0.05";;
