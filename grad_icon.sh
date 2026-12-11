@@ -171,10 +171,10 @@ if [[ "$need_sweep" == "1" ]]; then
         rg -0 -l -F "$old_hex" "$mono_theme/apps" "$places_dir" -g '*.svg' 2>/dev/null \
             | xargs -r -0 -P 6 sed -i "s/$old_hex/$target_hex/gI"
     fi
-    if [[ -n "$old_on" && "$old_on" != "$on_primary_hex" ]]; then
-        rg -0 -l -F "color:$old_on" "$mono_theme/apps" -g '*.svg' 2>/dev/null \
-            | xargs -r -0 -P "$(nproc)" sed -i "s/color:$old_on/color:$on_primary_hex/gI"
-    fi
+    # Flat app glyphs track the primary accent (sweep above), not on_primary:
+    # every app icon's main color is the accent. on_primary is only kept for
+    # contrast details — folder emblems (places sweep above) and duotone
+    # ramp dark ends — so there is deliberately no on_primary sweep for apps.
 fi
 
 # ── 6. Regenerate the duotone app icons from the repo's own sources ────────
@@ -487,8 +487,8 @@ org.gnome.Characters)            flags="piecewise 0.25:0.24,0.39:0.30,0.53:0.36,
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
     done
-    if ! python3 "$generator" --dark "#000000" --light "$target_hex" --radius 0.5 \
-        --force --autoscale --outdir "$target_apps" --jobs "$jobs_file"; then
+    if ! python3 "$generator" --dark "$on_primary_hex" --light "$target_hex" --radius 0.5 \
+        --min-t 0.25 --force --autoscale --outdir "$target_apps" --jobs "$jobs_file"; then
         rm -f -- "$target_apps/"*.mono.svg
         echo "grad_icon: duotone icon generation failed; state was not updated" >&2
         exit 1
