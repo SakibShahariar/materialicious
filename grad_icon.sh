@@ -286,7 +286,6 @@ duotone_icons=(
     darktable
     gcolor3
     qalculate
-    kdenlive
     obsidian
     audacity
     android-studio
@@ -381,9 +380,7 @@ if [[ "$need_sweep" == "1" ]]; then
         # written in --jobs flag syntax (whitespace-separated per source line).
         case "$icon" in
             com.mattjakeman.ExtensionManager) flags="min-t 0.08 max-t 0.65";;
-            org.gnome.Nautilus) flags="piecewise 0.0:0.85,0.5:0.5,1.0:0.08";;
             io.github.SakibShahariar.CoprHub) flags="min-t 0.08 max-t 0.65";;
-            kitty) flags="piecewise 0.0:0.85,0.5:0.5,1.0:0.08";;
             org.gnome.Maps) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             org.gnome.Papers) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             vlc) flags="min-t 0 max-t 0.7";;
@@ -395,11 +392,7 @@ if [[ "$need_sweep" == "1" ]]; then
             org.gnome.tweaks) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             org.gnome.Boxes) flags="min-t 0.05 max-t 0.85";;
             org.gnome.Settings) flags="piecewise 0.6:0.7,0.65:0.55,0.75:0.4,0.86:0.25,1.0:0.05";;
-            mpv) flags="piecewise 0.0:0.85,0.5:0.5,1.0:0.08";;
-            btop) flags="piecewise 0.0:0.85,0.5:0.5,1.0:0.08";;
             bloomee) flags="piecewise 0.31:0.88,0.51:0.45,0.86:0.05";;
-            org.gnome.Terminal) flags="piecewise 0.0:0.85,0.5:0.5,1.0:0.08";;
-            dev.zed.Zed) flags="piecewise 0.0:0.85,0.5:0.5,1.0:0.08";;
             org.gnome.Screenshot) flags="min-t 0 max-t 0.6";;
             qbittorrent) flags="min-t 0.05 max-t 0.85";;
             gnome-control-center) flags="min-t 0.05 max-t 0.85";;
@@ -413,7 +406,7 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             libreoffice-base) flags="min-t 0.08 max-t 0.65";;
             libreoffice-draw) flags="min-t 0.08 max-t 0.65";;
             libreoffice-startcenter) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
-            qemu) flags="min-t 0.08 max-t 0.65";;
+            qemu) flags="piecewise 0.0:0.92,0.3:0.80,0.5:0.55,0.75:0.30,1.0:0.10";;
             preferences-system) flags="min-t 0.05 max-t 0.85";;
             ca.desrt.dconf-editor) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             helium) flags="min-t 0.08 max-t 0.65";;
@@ -424,7 +417,7 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             firefox-nightly) flags="min-t 0 max-t 0.7";;
             ibus-setup-hangul) flags="min-t 0.08 max-t 0.65";;
             org.gnome.DiskUtility) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
-            ABDownloadManager) flags="piecewise 0.25:0.95,0.45:0.25,0.55:0.1,1.0:0.02";;
+            ABDownloadManager) flags="piecewise 0.25:0.10,0.45:0.75,0.51:0.80,1.0:0.95";;
             actions-for-nautilus-configurator) flags="min-t 0.08 max-t 0.65";;
             chatgpt) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             gnome-color-manager) flags="piecewise 0.08:0.95,0.3:0.7,0.5:0.4,0.72:0.15,1.0:0.05";;
@@ -447,7 +440,6 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             transmission) flags="min-t 0.18 max-t 0.95";;
             freetube) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             qalculate) flags="min-t 0.08 max-t 0.65";;
-            kdenlive) flags="min-t 0.08 max-t 0.65";;
             obsidian) flags="min-t 0.08 max-t 0.65";;
             audacity) flags="min-t 0.08 max-t 0.65";;
             android-studio) flags="min-t 0.08 max-t 0.65";;
@@ -456,9 +448,7 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             blender) flags="piecewise 0.5:0.85,0.55:0.7,0.7:0.5,0.8:0.35,0.9:0.15,1.0:0.05";;
             slack) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             opera) flags="piecewise 0.2:0.7,0.28:0.55,0.35:0.4,0.55:0.25,1.0:0.08";;
-            vivaldi) flags="piecewise 0.3:0.85,0.33:0.65,0.5:0.45,0.6:0.3,0.85:0.1,1.0:0.05";;
             discord) flags="min-t 0.05 max-t 0.85";;
-            steam) flags="piecewise 0.03:0.9,0.3:0.65,0.5:0.45,0.7:0.3,0.85:0.12,1.0:0.05";;
             flameshot) flags="min-t 0.08 max-t 0.65";;
             inkscape) flags="min-t 0.08 max-t 0.65";;
             eclipse) flags="min-t 0.05 max-t 0.85";;
@@ -466,7 +456,6 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             virtualbox) flags="min-t 0.08 max-t 0.65";;
             digikam) flags="min-t 0.08 max-t 0.65";;
             thunderbird) flags="min-t 0.08 max-t 0.65";;
-            lutris) flags="min-t 0.18 max-t 0.95";;
             tenacity) flags="piecewise 0.05:0.9,0.3:0.7,0.5:0.5,0.7:0.32,0.9:0.15,1.0:0.08";;
             rawtherapee) flags="min-t 0.18 max-t 0.95";;
             monero) flags="min-t 0.18 max-t 0.95";;
@@ -475,9 +464,6 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             wesnoth) flags="min-t 0.08 max-t 0.65";;
             warzone2100) flags="min-t 0.08 max-t 0.65";;
             burpsuite) flags="min-t 0.08 max-t 0.65";;
-            appcode) flags="piecewise 0.15:0.85,0.3:0.65,0.45:0.45,0.6:0.3,0.8:0.15,1.0:0.07";;
-            dataspell) flags="piecewise 0.15:0.85,0.3:0.65,0.45:0.45,0.6:0.3,0.8:0.15,1.0:0.07";;
-            rubymine) flags="piecewise 0.15:0.85,0.3:0.65,0.45:0.45,0.6:0.3,0.8:0.15,1.0:0.07";;
             kakoune) flags="min-t 0.08 max-t 0.65";;
             min) flags="min-t 0.08 max-t 0.65";;
             qutebrowser) flags="piecewise 0.15:0.85,0.3:0.65,0.45:0.45,0.6:0.3,0.8:0.15,1.0:0.07";;
@@ -485,17 +471,12 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             apktool) flags="min-t 0 max-t 0.65";;
             aircrack-ng) flags="min-t 0.08 max-t 0.65";;
             intellij-idea) flags="min-t 0.08 max-t 0.65";;
-            gnome-chess) flags="piecewise 0.15:0.85,0.3:0.65,0.45:0.45,0.6:0.3,0.8:0.15,1.0:0.07";;
             helix) flags="min-t 0.08 max-t 0.65";;
             deluge) flags="min-t 0.08 max-t 0.65";;
             code-oss) flags="min-t 0.08 max-t 0.65";;
-            github-desktop) flags="min-t 0.08 max-t 0.65";;
             metasploit) flags="min-t 0.08 max-t 0.65";;
             nmap) flags="min-t 0.08 max-t 0.65";;
             keepassxc) flags="min-t 0.08 max-t 0.65";;
-            bitwarden) flags="min-t 0.08 max-t 0.65";;
-            gitkraken) flags="min-t 0.08 max-t 0.65";;
-            xonotic) flags="min-t 0.08 max-t 0.65";;
             scummvm) flags="min-t 0.08 max-t 0.65";;
             sweethome3d) flags="piecewise 0.0:0.08,0.5:0.45,1.0:0.85";;
             godot) flags="min-t 0.08 max-t 0.65";;
@@ -504,11 +485,8 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             org.gnome.baobab) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             libreoffice-math) flags="min-t 0.08 max-t 0.65";;
             utilities-terminal) flags="min-t 0.08 max-t 0.65";;
-            dev.sakib.Wallmat) flags="min-t 0.08 max-t 0.65";;
             org.kde.optiimage) flags="min-t 0.08 max-t 0.65";;
             nekobox) flags="min-t 0.08 max-t 0.65";;
-            dev.boxxy.BoxxyTerminal) flags="piecewise 0.0:0.15,0.5:0.50,1.0:0.92";;
-            org.fedoraproject.MediaWriter) flags="min-t 0.35 max-t 0.92";;
             dialog-password) flags="min-t 0.08 max-t 0.65";;
             org.gnome.Calculator) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             spotify-client)      flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
@@ -535,7 +513,10 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             org.gtk.PrintEditor4) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             org.gtk.WidgetFactory4) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             org.gtk.gtk4.NodeEditor) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
-            io.github.tommkotzu.Mako) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
+            wechat)              flags="piecewise 0.0:0.92,0.3:0.80,0.5:0.55,0.75:0.30,1.0:0.10";;
+            io.github.SakibShahariar.MediaGrab)flags="min-t 0.45 max-t 0.95";;
+            io.gitlab.ilshat_apps.manuscript)flags="piecewise 0.0:0.92,0.3:0.80,0.5:0.55,0.75:0.30,1.0:0.10";;
+            btop)                flags="piecewise 0.17:0.85,0.25:0.08,0.31:0.80,1.0:0.95";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"

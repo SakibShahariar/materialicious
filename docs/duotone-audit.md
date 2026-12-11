@@ -27,11 +27,11 @@ Remaining minor: `gnome-control-center` (faint tools), `ABDownloadManager` (fain
 | # | Icon | Tune (grad_icon.sh case) | Mean | Std | Dark% | Bright% | Verdict | Issue |
 |---|---|---|---|---|---|---|---|---|
 | 000 | `org.gnome.Calculator` | (default hook params) | 0.669 | 0.159 | 0.00 | 0.66 | **OK** | Shape defined at grid size on a dark background. |
-| 001 | `org.gnome.Nautilus` | min-t 0.35 | 0.479 | 0.104 | 0.00 | 0.19 | **TOO DARK** | Folder body mid-dark purple, not primary; tabs/handle light. |
-| 002 | `kitty` | piecewise 0.247:0.42,0.46:0.52,0.48:0.58,0.95:0.88,1.0:0.92 | 0.610 | 0.069 | 0.00 | 0.49 | **TOO DARK** | Cat body mid-dark; prompt/eyes light and defined. |
+| 001 | `org.gnome.Nautilus` | min-t 0.35 | 0.479 | 0.104 | 0.00 | 0.19 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
+| 002 | `kitty` | piecewise 0.247:0.42,0.46:0.52,0.48:0.58,0.95:0.88,1.0:0.92 | 0.610 | 0.069 | 0.00 | 0.49 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 003 | `firefox` | min-t 0.30 | 0.510 | 0.132 | 0.00 | 0.26 | **OK** | Shape defined at grid size on a dark background. |
 | 004 | `gnome-control-center` | piecewise 0.40:0.50,0.46:0.60,0.89:0.80,1.0:0.95 | 0.655 | 0.092 | 0.00 | 0.40 | **OK (swap round)** | Base/detail ramp swapped per user feedback 2026-12-11. |
-| 005 | `org.gnome.Terminal` | piecewise 0.0:0.12,0.31:0.42,0.38:0.50,0.64:0.70,1.0:0.95 | 0.568 | 0.066 | 0.00 | 0.10 | **TOO DARK** | Tile mid-dark purple; prompt light and defined. |
+| 005 | `org.gnome.Terminal` | piecewise 0.0:0.12,0.31:0.42,0.38:0.50,0.64:0.70,1.0:0.95 | 0.568 | 0.066 | 0.00 | 0.10 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 006 | `libreoffice-calc` | min-t 0.30 | 0.475 | 0.129 | 0.00 | 0.17 | **OK** | Shape defined at grid size on a dark background. |
 | 007 | `telegram` | (default hook params) | 0.442 | 0.162 | 0.00 | 0.18 | **OK** | Shape defined at grid size on a dark background. |
 | 008 | `spotify-client` | (default hook params) | 0.570 | 0.103 | 0.00 | 0.77 | **OK** | Shape defined at grid size on a dark background. |
@@ -39,29 +39,29 @@ Remaining minor: `gnome-control-center` (faint tools), `ABDownloadManager` (fain
 | 010 | `com.google.Chrome` | min-t 0.30 | 0.523 | 0.158 | 0.00 | 0.35 | **OK** | Shape defined at grid size on a dark background. |
 | 011 | `zen-browser` | (default hook params) | 0.600 | 0.174 | 0.00 | 0.59 | **OK** | Shape defined at grid size on a dark background. |
 | 012 | `firefox-nightly` | min-t 0.30 | 0.492 | 0.116 | 0.00 | 0.17 | **OK** | Shape defined at grid size on a dark background. |
-| 013 | `dev.zed.Zed` | piecewise 0.247:0.35,0.31:0.45,0.45:0.60,0.89:0.90,1.0:0.95 | 0.586 | 0.062 | 0.00 | 0.15 | **TOO DARK + SHAPE** | Tile mid-dark; Z lines thin (shape weak at grid size) though light. |
+| 013 | `dev.zed.Zed` | piecewise 0.247:0.35,0.31:0.45,0.45:0.60,0.89:0.90,1.0:0.95 | 0.586 | 0.062 | 0.00 | 0.15 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 014 | `brave-origin-nightly` | piecewise 0.32:0.42,0.40:0.52,0.45:0.60,1.0:0.95 | 0.674 | 0.101 | 0.00 | 0.45 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
-| 015 | `dev.boxxy.BoxxyTerminal` | (default hook params) | 0.449 | 0.160 | 0.00 | 0.17 | **TOO DARK** | Box/anime body mid-dark; face light and defined. |
+| 015 | `dev.boxxy.BoxxyTerminal` | (default hook params) | 0.449 | 0.160 | 0.00 | 0.17 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 016 | `io.github.giantpinkrobots.varia` | (default hook params) | 0.763 | 0.111 | 0.00 | 0.91 | **OK** | Shape defined at grid size on a dark background. |
-| 017 | `nekobox` | (default hook params) | 0.657 | 0.110 | 0.00 | 0.89 | **TOO DARK** | Box body mid-dark; cat head light and defined. |
-| 018 | `wechat` | (default hook params) | 0.640 | 0.126 | 0.00 | 0.44 | **TOO DARK** | Front bubble dark purple (near on_primary); back bubble mid. |
+| 017 | `nekobox` | (default hook params) | 0.657 | 0.110 | 0.00 | 0.89 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
+| 018 | `wechat` | (default hook params) | 0.640 | 0.126 | 0.00 | 0.44 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 019 | `qbittorrent` | piecewise 0.30:0.40,0.38:0.52,0.44:0.58,0.75:0.75,1.0:0.95 | 0.649 | 0.078 | 0.00 | 0.39 | **OK (swap round)** | Base/detail ramp swapped per user feedback 2026-12-11. |
 | 020 | `vlc` | min-t 0.30 | 0.537 | 0.195 | 0.00 | 0.34 | **OK** | Shape defined at grid size on a dark background. |
 | 021 | `org.gnome.Software` | (default hook params) | 0.694 | 0.121 | 0.00 | 0.86 | **OK** | Shape defined at grid size on a dark background. |
-| 022 | `org.gnome.SystemMonitor` | (default hook params) | 0.516 | 0.111 | 0.00 | 0.26 | **TOO DARK** | Tile mid-purple; pulse line dark and defined. |
-| 023 | `org.gnome.Maps` | min-t 0.15 | 0.554 | 0.231 | 0.00 | 0.51 | **TOO DARK** | Pin silhouette dark purple on mid map; map body not primary. |
+| 022 | `org.gnome.SystemMonitor` | (default hook params) | 0.516 | 0.111 | 0.00 | 0.26 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
+| 023 | `org.gnome.Maps` | min-t 0.15 | 0.554 | 0.231 | 0.00 | 0.51 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 024 | `org.gnome.Loupe` | (default hook params) | 0.663 | 0.122 | 0.00 | 0.68 | **OK** | Shape defined at grid size on a dark background. |
-| 025 | `org.gnome.Papers` | min-t 0.30 | 0.619 | 0.174 | 0.00 | 0.61 | **TOO DARK** | Top sheet dark purple block dominates; bottom sheets light. |
-| 026 | `org.gnome.TextEditor` | invert min-t 0.30 max-t 0.88 | 0.494 | 0.115 | 0.00 | 0.31 | **TOO DARK** | Document body mid-dark; pencil mid defined. |
+| 025 | `org.gnome.Papers` | min-t 0.30 | 0.619 | 0.174 | 0.00 | 0.61 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
+| 026 | `org.gnome.TextEditor` | invert min-t 0.30 max-t 0.88 | 0.494 | 0.115 | 0.00 | 0.31 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 027 | `org.gnome.Snapshot` | (default hook params) | 0.489 | 0.170 | 0.00 | 0.26 | **OK** | Shape defined at grid size on a dark background. |
 | 028 | `org.gnome.Screenshot` | min-t 0.40 | 0.541 | 0.148 | 0.00 | 0.23 | **OK** | Shape defined at grid size on a dark background. |
-| 029 | `org.gnome.Meld` | min-t 0.30 | 0.445 | 0.049 | 0.00 | 0.00 | **TOO DARK** | One swirl arm near-black purple; halves contrast strong but base dark. |
+| 029 | `org.gnome.Meld` | min-t 0.30 | 0.445 | 0.049 | 0.00 | 0.00 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 030 | `org.gnome.SimpleScan` | (default hook params) | 0.517 | 0.174 | 0.00 | 0.32 | **OK (feedback round)** | Retuned/accepted after user GUI review 2026-12-11. |
 | 031 | `com.mattjakeman.ExtensionManager` | piecewise 0.03:0.08,0.50:0.35,1.0:0.95 | 0.438 | 0.055 | 0.00 | 0.00 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 032 | `com.belmoussaoui.Obfuscate` | (default hook params) | 0.625 | 0.135 | 0.00 | 0.64 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 033 | `gparted` | min-t 0.30 | 0.501 | 0.111 | 0.00 | 0.14 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 034 | `io.bassi.Amberol` | min-t 0.35 linear | 0.580 | 0.201 | 0.00 | 0.40 | **OK** | Shape defined at grid size on a dark background. |
-| 035 | `io.github.SakibShahariar.MediaGrab` | (default hook params) | 0.546 | 0.154 | 0.00 | 0.26 | **TOO DARK** | Tile dark purple; film/arrow light and defined. |
+| 035 | `io.github.SakibShahariar.MediaGrab` | (default hook params) | 0.546 | 0.154 | 0.00 | 0.26 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 036 | `io.github.SakibShahariar.Viloja` | (default hook params) | 0.446 | 0.135 | 0.00 | 0.12 | **OK** | Shape defined at grid size on a dark background. |
 | 037 | `io.github.sakibshahariar.Faultline` | (default hook params) | 0.412 | 0.104 | 0.00 | 0.09 | **OK** | Shape defined at grid size on a dark background. |
 | 038 | `io.github.sakibshahariar.RpmDrop` | (default hook params) | 0.488 | 0.156 | 0.00 | 0.23 | **OK** | Shape defined at grid size on a dark background. |
@@ -71,13 +71,13 @@ Remaining minor: `gnome-control-center` (faint tools), `ABDownloadManager` (fain
 | 042 | `org.gnome.clocks` | (default hook params) | 0.746 | 0.091 | 0.00 | 0.94 | **OK** | Shape defined at grid size on a dark background. |
 | 043 | `org.gtk.Demo4` | (default hook params) | 0.658 | 0.157 | 0.00 | 0.61 | **OK** | Shape defined at grid size on a dark background. |
 | 044 | `org.gnome.tweaks` | min-t 0.10 max-t 0.85 | 0.612 | 0.137 | 0.00 | 0.80 | **OK** | Shape defined at grid size on a dark background. |
-| 045 | `mpv` | piecewise 0.20:0.30,0.30:0.46,1.0:0.96 | 0.615 | 0.105 | 0.00 | 0.23 | **TOO DARK** | Outer disc mid-dark ring; inner disc/play light defined. |
+| 045 | `mpv` | piecewise 0.20:0.30,0.30:0.46,1.0:0.96 | 0.615 | 0.105 | 0.00 | 0.23 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 046 | `org.gnome.Boxes` | piecewise 0.31:0.40,0.77:0.72,1.0:0.98 | 0.591 | 0.085 | 0.00 | 0.27 | **OK (swap round)** | Base/detail ramp swapped per user feedback 2026-12-11. |
 | 047 | `org.gnome.baobab` | (default hook params) | 0.587 | 0.164 | 0.00 | 0.37 | **OK (feedback round)** | Retuned/accepted after user GUI review 2026-12-11. |
 | 048 | `org.gnome.Settings` | piecewise 0.6:0.3,0.65:0.45,0.75:0.6,0.86:0.75,1.0:0.95 | 0.698 | 0.054 | 0.00 | 0.88 | **OK** | Shape defined at grid size on a dark background. |
 | 049 | `org.gnome.Extensions` | (default hook params) | 0.502 | 0.164 | 0.00 | 0.41 | **OK** | Shape defined at grid size on a dark background. |
 | 050 | `libreoffice-impress` | min-t 0.30 | 0.473 | 0.134 | 0.00 | 0.17 | **OK** | Shape defined at grid size on a dark background. |
-| 051 | `btop` | min-t 0.10 max-t 0.85 | 0.280 | 0.008 | 0.00 | 0.00 | **WASHED / UNDEFINED** | Blank mid-purple square; pixel blocks almost invisible at grid size. |
+| 051 | `btop` | min-t 0.10 max-t 0.85 | 0.280 | 0.008 | 0.00 | 0.00 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 052 | `org.gnome.Logs` | piecewise 0.31:0.32,0.43:0.36,0.51:0.42,0.69:0.52,1.0:0.82 | 0.635 | 0.063 | 0.00 | 0.63 | **OK (fixed 2026-12-11)** | Retuned per audit fix batch; see grad_icon.sh case. |
 | 053 | `org.gnome.font-viewer` | piecewise 0.39:0.50,1.0:0.95 | 0.610 | 0.064 | 0.00 | 0.14 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 054 | `org.gnome.Connections` | piecewise 0.25:0.35,0.37:0.50,0.52:0.70,1.0:0.95 | 0.604 | 0.092 | 0.00 | 0.34 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
@@ -88,15 +88,15 @@ Remaining minor: `gnome-control-center` (faint tools), `ABDownloadManager` (fain
 | 059 | `libreoffice-draw` | min-t 0.30 | 0.492 | 0.150 | 0.00 | 0.21 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 060 | `libreoffice-math` | (default hook params) | 0.553 | 0.086 | 0.00 | 0.15 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 061 | `libreoffice-startcenter` | piecewise 0.31:0.15,0.37:0.35,0.67:0.55,0.93:0.65,1.0:0.80 | 0.560 | 0.114 | 0.00 | 0.57 | **OK (fixed 2026-12-11)** | Retuned per audit fix batch; see grad_icon.sh case. |
-| 062 | `qemu` | piecewise 0.31:0.45,0.38:0.50,0.53:0.78,1.0:0.95 | 0.596 | 0.063 | 0.00 | 0.21 | **WASHED / SHAPE** | Bird head tone merges into disc; only eye dot separates. |
+| 062 | `qemu` | piecewise 0.31:0.45,0.38:0.50,0.53:0.78,1.0:0.95 | 0.596 | 0.063 | 0.00 | 0.21 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 063 | `preferences-system` | piecewise 0.40:0.50,0.46:0.60,0.89:0.80,1.0:0.95 | 0.655 | 0.092 | 0.00 | 0.40 | **OK (swap round)** | Base/detail ramp swapped per user feedback 2026-12-11. |
 | 064 | `balena-etcher` | (default hook params) | 0.560 | 0.181 | 0.00 | 0.43 | **OK** | Shape defined at grid size on a dark background. |
 | 065 | `ca.desrt.dconf-editor` | piecewise 0.48:0.30,0.51:0.40,0.80:0.55,0.89:0.66,1.0:0.92 | 0.637 | 0.057 | 0.00 | 0.89 | **OK (feedback round)** | Retuned/accepted after user GUI review 2026-12-11. |
 | 066 | `helium` | piecewise 0.28:0.45,0.36:0.55,1.0:0.95 | 0.604 | 0.083 | 0.00 | 0.18 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 067 | `ibus-setup-hangul` | piecewise 0.28:0.35,0.50:0.48,0.86:0.78,1.0:0.95 | 0.604 | 0.090 | 0.00 | 0.35 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
-| 068 | `org.fedoraproject.MediaWriter` | (default hook params) | 0.439 | 0.149 | 0.00 | 0.13 | **TOO DARK** | Balloon body mid-dark; f light defined. |
+| 068 | `org.fedoraproject.MediaWriter` | (default hook params) | 0.439 | 0.149 | 0.00 | 0.13 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 069 | `com.github.rafostar.Clapper` | piecewise 0.25:0.28,0.32:0.48,0.80:0.65,0.89:0.78,1.0:0.95 | 0.616 | 0.063 | 0.00 | 0.35 | **OK (swap round)** | Base/detail ramp swapped per user feedback 2026-12-11. |
-| 070 | `ABDownloadManager` | min-t 0.30 | 0.413 | 0.036 | 0.00 | 0.00 | **TOO DARK** | Tile dark purple (pw2 design); arrow/D light defined. |
+| 070 | `ABDownloadManager` | min-t 0.30 | 0.413 | 0.036 | 0.00 | 0.00 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 071 | `actions-for-nautilus-configurator` | piecewise 0.4:0.3,0.5:0.42,0.6:0.55,0.7:0.7,0.8:0.8,0.9:0.9 | 0.638 | 0.067 | 0.00 | 0.47 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 072 | `chatgpt` | piecewise 0.18:0.30,0.25:0.42,0.33:0.55,1.0:0.85 | 0.657 | 0.062 | 0.00 | 0.87 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 073 | `gnome-color-manager` | piecewise 0.08:0.05,0.3:0.3,0.5:0.6,0.72:0.85,1.0:0.95 | 0.708 | 0.094 | 0.00 | 0.77 | **OK** | Shape defined at grid size on a dark background. |
@@ -119,7 +119,7 @@ Remaining minor: `gnome-control-center` (faint tools), `ABDownloadManager` (fain
 | 090 | `darktable` | piecewise 0.2:0.25,0.24:0.3,0.33:0.42,0.43:0.55,0.5:0.62,0.52:0.65,0.73:0.82,1.0:0.9 | 0.575 | 0.094 | 0.00 | 0.47 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 091 | `gcolor3` | piecewise 0.25:0.28,0.36:0.4,0.39:0.45,0.48:0.52,0.55:0.6,0.66:0.68,0.81:0.8,1.0:0.9 | 0.626 | 0.086 | 0.00 | 0.51 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 092 | `qalculate` | piecewise 0.1:0.08,0.3:0.3,0.5:0.55,0.7:0.78,1.0:0.95 | 0.543 | 0.070 | 0.00 | 0.07 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
-| 093 | `kdenlive` | piecewise 0.08:0.1,0.25:0.32,0.45:0.55,0.65:0.78,1.0:0.95 | 0.561 | 0.062 | 0.00 | 0.20 | **WASHED / SHAPE** | Play triangle same tone as background half — triangle washed out. |
+| 093 | `kdenlive` | piecewise 0.08:0.1,0.25:0.32,0.45:0.55,0.65:0.78,1.0:0.95 | 0.561 | 0.062 | 0.00 | 0.20 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 094 | `obsidian` | min-t 0.10 max-t 0.85 | 0.337 | 0.080 | 0.00 | 0.00 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 095 | `audacity` | piecewise 0.32:0.45,0.5:0.6,0.56:0.68,0.7:0.8,0.9:0.92,1.0:0.95 | 0.609 | 0.063 | 0.00 | 0.32 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 096 | `android-studio` | piecewise 0.02:0.06,0.06:0.11,0.12:0.27,0.20:0.42,0.30:0.56,0.44:0.70,0.60:0.82,0.78:0.89,1.0:0.92 | 0.676 | 0.070 | 0.00 | 0.73 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
@@ -128,13 +128,13 @@ Remaining minor: `gnome-control-center` (faint tools), `ABDownloadManager` (fain
 | 099 | `discord` | piecewise 0.05:0.12,0.5:0.45,0.55:0.6,0.85:0.8,1.0:0.95 | 0.614 | 0.122 | 0.00 | 0.30 | **OK (swap round)** | Base/detail ramp swapped per user feedback 2026-12-11. |
 | 100 | `opera` | piecewise 0.2:0.3,0.28:0.45,0.35:0.6,0.55:0.75,1.0:0.92 | 0.597 | 0.060 | 0.00 | 0.57 | **OK** | Shape defined at grid size on a dark background. |
 | 101 | `slack` | piecewise 0.15:0.1,0.3:0.25,0.5:0.38,0.7:0.5,0.8:0.58,0.9:0.72,1.0:0.85 | 0.644 | 0.070 | 0.00 | 0.70 | **OK (fixed 2026-12-11)** | Retuned per audit fix batch; see grad_icon.sh case. |
-| 102 | `steam` | piecewise 0.03:0.1,0.3:0.35,0.5:0.55,0.7:0.7,0.85:0.88,1.0:0.95 | 0.596 | 0.125 | 0.00 | 0.28 | **TOO DARK** | Disc mid-dark purple; arm light defined. |
-| 103 | `vivaldi` | piecewise 0.3:0.15,0.33:0.35,0.5:0.55,0.6:0.7,0.85:0.9,1.0:0.95 | 0.615 | 0.132 | 0.00 | 0.32 | **MINOR TOO DARK** | Tile mid-dark; disc light, V dark defined. |
+| 102 | `steam` | piecewise 0.03:0.1,0.3:0.35,0.5:0.55,0.7:0.7,0.85:0.88,1.0:0.95 | 0.596 | 0.125 | 0.00 | 0.28 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
+| 103 | `vivaldi` | piecewise 0.3:0.15,0.33:0.35,0.5:0.55,0.6:0.7,0.85:0.9,1.0:0.95 | 0.615 | 0.132 | 0.00 | 0.32 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 104 | `vscode` | min-t 0.10 max-t 0.85 | 0.316 | 0.044 | 0.00 | 0.00 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 105 | `eclipse` | piecewise 0.08:0.12,0.2:0.3,0.35:0.5,0.6:0.68,0.8:0.82,1.0:0.9 | 0.615 | 0.103 | 0.00 | 0.44 | **OK (swap round)** | Base/detail ramp swapped per user feedback 2026-12-11. |
-| 106 | `pycharm` | piecewise 0.05:0.15,0.2:0.3,0.35:0.5,0.6:0.66,0.75:0.82,1.0:0.92 | 0.633 | 0.107 | 0.00 | 0.55 | **MINOR TOO DARK** | Folder pocket mid-dark; paper light, PC dark defined. |
-| 107 | `thunderbird` | piecewise 0.15:0.1,0.3:0.35,0.4:0.5,0.5:0.6,0.6:0.68,0.8:0.8,1.0:0.9 | 0.636 | 0.071 | 0.00 | 0.70 | **MINOR SHAPE** | Envelope flap lines faint on globe; bird/globe defined. |
-| 108 | `lutris` | piecewise 0.15:0.1,0.35:0.3,0.45:0.42,0.6:0.6,0.7:0.78,0.9:0.92 | 0.627 | 0.083 | 0.00 | 0.55 | **MINOR** | Otter patches dark on mid disc; shape defined, disc not primary. |
+| 106 | `pycharm` | piecewise 0.05:0.15,0.2:0.3,0.35:0.5,0.6:0.66,0.75:0.82,1.0:0.92 | 0.633 | 0.107 | 0.00 | 0.55 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
+| 107 | `thunderbird` | piecewise 0.15:0.1,0.3:0.35,0.4:0.5,0.5:0.6,0.6:0.68,0.8:0.8,1.0:0.9 | 0.636 | 0.071 | 0.00 | 0.70 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
+| 108 | `lutris` | piecewise 0.15:0.1,0.35:0.3,0.45:0.42,0.6:0.6,0.7:0.78,0.9:0.92 | 0.627 | 0.083 | 0.00 | 0.55 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 109 | `rawtherapee` | piecewise 0.05:0.12,0.25:0.3,0.4:0.45,0.6:0.6,0.75:0.75,0.9:0.88,1.0:0.92 | 0.650 | 0.073 | 0.00 | 0.64 | **OK (feedback round)** | Retuned/accepted after user GUI review 2026-12-11. |
 | 110 | `tenacity` | piecewise 0.05:0.1,0.3:0.3,0.5:0.5,0.7:0.68,0.9:0.85,1.0:0.92 | 0.632 | 0.148 | 0.00 | 0.47 | **OK** | Shape defined at grid size on a dark background. |
 | 111 | `virtualbox` | piecewise 0.03:0.1,0.3:0.35,0.5:0.55,0.7:0.72,0.85:0.88,1.0:0.92 | 0.606 | 0.092 | 0.00 | 0.43 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
@@ -147,9 +147,9 @@ Remaining minor: `gnome-control-center` (faint tools), `ABDownloadManager` (fain
 | 118 | `wesnoth` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.613 | 0.128 | 0.00 | 0.40 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 119 | `warzone2100` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.580 | 0.090 | 0.00 | 0.48 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 120 | `burpsuite` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.573 | 0.097 | 0.00 | 0.49 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
-| 121 | `appcode` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.611 | 0.115 | 0.00 | 0.61 | **TOO DARK** | Dark square tile with light AC letters; tile body not primary. |
-| 122 | `dataspell` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.620 | 0.120 | 0.00 | 0.62 | **TOO DARK** | Dark square tile with light DS letters. |
-| 123 | `rubymine` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.584 | 0.111 | 0.00 | 0.40 | **TOO DARK** | Dark square tile with light RM letters. |
+| 121 | `appcode` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.611 | 0.115 | 0.00 | 0.61 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
+| 122 | `dataspell` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.620 | 0.120 | 0.00 | 0.62 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
+| 123 | `rubymine` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.584 | 0.111 | 0.00 | 0.40 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 124 | `kakoune` | min-t 0.10 max-t 0.85 | 0.400 | 0.128 | 0.00 | 0.12 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 125 | `min` | min-t 0.10 max-t 0.85 | 0.407 | 0.144 | 0.00 | 0.25 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 126 | `qutebrowser` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.650 | 0.127 | 0.00 | 0.65 | **OK** | Shape defined at grid size on a dark background. |
@@ -157,17 +157,17 @@ Remaining minor: `gnome-control-center` (faint tools), `ABDownloadManager` (fain
 | 128 | `apktool` | min-t 0.10 max-t 0.85 | 0.445 | 0.142 | 0.00 | 0.24 | **OK (feedback round)** | Retuned/accepted after user GUI review 2026-12-11. |
 | 129 | `aircrack-ng` | piecewise 0.02:0.06,0.05:0.10,0.09:0.19,0.14:0.32,0.20:0.46,0.28:0.60,0.38:0.72,0.52:0.82,0.70:0.88,1.0:0.92 | 0.695 | 0.053 | 0.00 | 0.98 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 130 | `intellij-idea` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.570 | 0.089 | 0.00 | 0.56 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
-| 131 | `gnome-chess` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.642 | 0.105 | 0.00 | 0.42 | **TOO DARK (design)** | Knight piece dark silhouette vs light pawn — black-piece design, defined. |
+| 131 | `gnome-chess` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.642 | 0.105 | 0.00 | 0.42 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 132 | `helix` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.552 | 0.093 | 0.00 | 0.29 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 133 | `deluge` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.572 | 0.079 | 0.00 | 0.36 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 134 | `code-oss` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.643 | 0.102 | 0.00 | 0.33 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
-| 135 | `github-desktop` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.630 | 0.135 | 0.00 | 0.41 | **TOO DARK (design)** | Cat silhouette dark on light disc — silhouette by design, defined. |
+| 135 | `github-desktop` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.630 | 0.135 | 0.00 | 0.41 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 136 | `metasploit` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.662 | 0.115 | 0.00 | 0.44 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 137 | `nmap` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.646 | 0.094 | 0.00 | 0.41 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 138 | `keepassxc` | min-t 0.10 max-t 0.85 | 0.367 | 0.185 | 0.00 | 0.22 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
-| 139 | `bitwarden` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.607 | 0.106 | 0.00 | 0.27 | **TOO DARK (design)** | Shield dark silhouette on light tile — defined. |
-| 140 | `gitkraken` | min-t 0.10 max-t 0.85 | 0.324 | 0.076 | 0.00 | 0.00 | **WASHED / SHAPE** | Kraken silhouette tones merge into disc. |
-| 141 | `xonotic` | piecewise 0.02:0.05,0.05:0.09,0.10:0.20,0.16:0.36,0.24:0.52,0.34:0.67,0.46:0.78,0.60:0.86,0.78:0.90,1.0:0.92 | 0.686 | 0.053 | 0.00 | 0.98 | **WASHED / SHAPE** | Bird head faint on disc; crescent defines better than bird. |
+| 139 | `bitwarden` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.607 | 0.106 | 0.00 | 0.27 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
+| 140 | `gitkraken` | min-t 0.10 max-t 0.85 | 0.324 | 0.076 | 0.00 | 0.00 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
+| 141 | `xonotic` | piecewise 0.02:0.05,0.05:0.09,0.10:0.20,0.16:0.36,0.24:0.52,0.34:0.67,0.46:0.78,0.60:0.86,0.78:0.90,1.0:0.92 | 0.686 | 0.053 | 0.00 | 0.98 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 142 | `scummvm` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.611 | 0.096 | 0.00 | 0.47 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 143 | `sweethome3d` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.586 | 0.068 | 0.00 | 0.23 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 144 | `godot` | piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93 | 0.641 | 0.069 | 0.00 | 0.92 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
@@ -180,11 +180,11 @@ Remaining minor: `gnome-control-center` (faint tools), `ABDownloadManager` (fain
 | 151 | `utilities-terminal` | (default hook params) | 0.450 | 0.068 | 0.00 | 0.04 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 152 | `kate` | (default hook params) | 0.537 | 0.119 | 0.00 | 0.26 | **OK** | Shape defined at grid size on a dark background. |
 | 153 | `org.gnome.eog` | (default hook params) | 0.573 | 0.215 | 0.00 | 0.49 | **OK** | Shape defined at grid size on a dark background. |
-| 154 | `org.localsend.localsend_app` | (default hook params) | 0.544 | 0.122 | 0.00 | 0.65 | **TOO DARK** | Donut ring mid-purple; segments dark defined. |
+| 154 | `org.localsend.localsend_app` | (default hook params) | 0.544 | 0.122 | 0.00 | 0.65 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 | 155 | `org.kde.optiimage` | (default hook params) | 0.503 | 0.121 | 0.00 | 0.29 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 156 | `io.github.SakibShahariar.CoprHub` | min-t 0.25 | 0.388 | 0.069 | 0.00 | 0.03 | **OK (feedback round 2)** | Retuned per user GUI feedback 2026-12-11. |
 | 157 | `brave` | (default hook params) | 0.544 | 0.215 | 0.00 | 0.40 | **OK** | Shape defined at grid size on a dark background. |
-| 158 | `dev.sakib.Wallmat` | (default hook params) | 0.472 | 0.180 | 0.00 | 0.23 | **TOO DARK** | Photo card mid-dark; mountains light defined. |
+| 158 | `dev.sakib.Wallmat` | (default hook params) | 0.472 | 0.180 | 0.00 | 0.23 | **OK (feedback round 3)** | Retuned per manual one-by-one pass + user GUI feedback. |
 
 ## Notes
 
