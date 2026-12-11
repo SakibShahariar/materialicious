@@ -17,7 +17,7 @@
   <title id='title9167'>Gnome Symbolic Icon Theme</title>
   <defs id='defs7386'>
     <linearGradient id='linearGradient7212' osb:paint='solid'>
-      <stop id='stop7214' offset='0' style='stop-color:#000000;stop-opacity:1;'/>
+      <stop id='stop7214' offset='0' style='stop-color:currentColor;stop-opacity:1;'/>
     </linearGradient>
   </defs>
   <g inkscape:groupmode='layer' id='layer9' inkscape:label='apps' style='display:inline' transform='translate(-343.00022,104.99999)'>

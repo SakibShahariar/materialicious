@@ -25,14 +25,14 @@
   <defs
      id="defs14" />
   <g
-     style="color:#000000;fill:#474747"
+     style="color:currentColor;fill:currentColor"
      transform="translate(0,-4.1)"
      id="g8">
     <path
        id="path2"
        overflow="visible"
        font-weight="400"
-       style="font-weight:400;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-feature-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:#000000;text-transform:none;text-orientation:mixed;white-space:normal;shape-padding:0;overflow:visible;isolation:auto;mix-blend-mode:normal;marker:none"
+       style="font-weight:400;line-height:normal;font-family:sans-serif;font-variant-ligatures:normal;font-variant-position:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-alternates:normal;font-feature-settings:normal;text-indent:0;text-align:start;text-decoration:none;text-decoration-line:none;text-decoration-style:solid;text-decoration-color:currentColor;text-transform:none;text-orientation:mixed;white-space:normal;shape-padding:0;overflow:visible;isolation:auto;mix-blend-mode:normal;marker:none"
        d="M 8,6.086 2.293,9.293 3.707,10.707 8,8.914 l 4.293,1.793 1.414,-1.414 z" />
     <path
        id="path4"

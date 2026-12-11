@@ -352,6 +352,21 @@ duotone_icons=(
     io.github.SakibShahariar.CoprHub
     brave
     dev.sakib.Wallmat
+    be.alexandervanhee.gradia
+    chrome-mcbgimfmfocbgcgpmaldlkfnabhlgbop-Default
+    com.pocoguy.Muse
+    fresh
+    gtk3-demo
+    gtk3-widget-factory
+    io.github.nolight132.sonora
+    org.gnome.Builder
+    org.gnome.Shell.CaptivePortal
+    org.gtk.PrintEditor4
+    org.gtk.WidgetFactory4
+    org.gtk.gtk4.NodeEditor
+    io.gitlab.ilshat_apps.manuscript
+    io.github.tommkotzu.Mako
+    ca.andyholmes.Valent
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -509,6 +524,19 @@ org.gnome.Characters) flags="invert max-t 0.82";;
             com.github.tchx84.Flatseal)flags="invert";;
             kwalletmanager)      flags="invert";;
             org.localsend.localsend_app)flags="invert";;
+            be.alexandervanhee.gradia)flags="invert";;
+            chrome-mcbgimfmfocbgcgpmaldlkfnabhlgbop-Default)flags="invert";;
+            com.pocoguy.Muse)    flags="invert";;
+            fresh)               flags="invert";;
+            gtk3-demo)           flags="invert";;
+            gtk3-widget-factory) flags="invert";;
+            io.github.nolight132.sonora)flags="invert";;
+            org.gnome.Builder)   flags="invert";;
+            org.gnome.Shell.CaptivePortal)flags="invert";;
+            org.gtk.PrintEditor4)flags="invert";;
+            org.gtk.WidgetFactory4)flags="invert";;
+            org.gtk.gtk4.NodeEditor)flags="invert";;
+            io.github.tommkotzu.Mako)flags="invert";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"

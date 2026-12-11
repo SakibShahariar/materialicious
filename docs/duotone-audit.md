@@ -193,3 +193,19 @@ Remaining minor: `gnome-control-center` (faint tools), `ABDownloadManager` (fain
   plus per-icon case flags, so this audit's verdicts are palette-specific.
 - `btop` and `com.belmoussaoui.Obfuscate` likely need redrawn/simplified
   source artwork rather than ramp tuning.
+
+## Other-apps round (2026-12-11)
+
+- Symbolic contexts (both themes, ~1,684 files): hardcoded dark fills
+  (`#2e3436` family) replaced with `currentColor` so symbolic icons follow
+  the UI foreground instead of rendering fixed dark grey.
+- Installed artwork apps converted to Grad duotones (registered):
+  Gradia, Muse, Fresh, Sonora, Builder, CaptivePortal, Gtk3 Demo,
+  Gtk3 Widget Factory, PrintEditor4, WidgetFactory4, Gtk4 NodeEditor,
+  and the kisskh Chrome-webapp icon.
+- Created missing icons: Manuscript, Mako, Valent (Grad duotone + Solo
+  flat), appointment-soon (both themes, from symbolic), ProtonVPN alias
+  (both themes, -> protonvpn-logo.svg).
+- Remaining artwork files in Grad contexts (status game icons, colored
+  folder variants, mimetype documents) retain upstream colors by design;
+  convert batch-wise as they surface in the grid.

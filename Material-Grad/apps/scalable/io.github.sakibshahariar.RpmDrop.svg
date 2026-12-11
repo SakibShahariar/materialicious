@@ -2,20 +2,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#82c0f0"/>
-      <stop offset="1" stop-color="#6daad7"/>
+      <stop offset="0" stop-color="#ceaaf5"/>
+      <stop offset="1" stop-color="#b88ee3"/>
     </linearGradient>
     <linearGradient id="boxFront" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#053955"/>
-      <stop offset="1" stop-color="#0c415d"/>
+      <stop offset="0" stop-color="#4c0688"/>
+      <stop offset="1" stop-color="#530f8e"/>
     </linearGradient>
     <linearGradient id="boxTop" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#063b57"/>
-      <stop offset="1" stop-color="#104563"/>
+      <stop offset="0" stop-color="#4d0889"/>
+      <stop offset="1" stop-color="#571592"/>
     </linearGradient>
     <linearGradient id="arrowGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#1d5372"/>
-      <stop offset="1" stop-color="#4781a7"/>
+      <stop offset="0" stop-color="#65259d"/>
+      <stop offset="1" stop-color="#915dc2"/>
     </linearGradient>
     <filter id="drop" x="-40%" y="-40%" width="180%" height="180%">
       <feDropShadow dx="0" dy="2.5" stdDeviation="2.5" flood-color="#0c2340" flood-opacity="0.35"/>
@@ -26,7 +26,7 @@
   <rect x="4" y="4" width="120" height="120" rx="27" fill="url(#bg)"/>
   <!-- Subtle top sheen -->
   <path d="M4 31 A27 27 0 0 1 31 4 H97 A27 27 0 0 1 124 31 V41 C96 31 32 31 4 41 Z"
-        fill="#053955" opacity="0.06"/>
+        fill="#4c0688" opacity="0.06"/>
 
   <!-- Package -->
   <g filter="url(#drop)">
@@ -35,9 +35,9 @@
     <!-- Front face -->
     <path d="M34 57 H94 V92 a5 5 0 0 1 -5 5 H39 a5 5 0 0 1 -5 -5 Z" fill="url(#boxFront)"/>
     <!-- Vertical tape seam -->
-    <rect x="61" y="57" width="6" height="40" fill="#1a5070" opacity="0.75"/>
+    <rect x="61" y="57" width="6" height="40" fill="#62229b" opacity="0.75"/>
     <!-- Horizontal band -->
-    <rect x="34" y="71" width="60" height="6" fill="#134967" opacity="0.85"/>
+    <rect x="34" y="71" width="60" height="6" fill="#5b1994" opacity="0.85"/>
   </g>
 
   <!-- Drop / install arrow -->

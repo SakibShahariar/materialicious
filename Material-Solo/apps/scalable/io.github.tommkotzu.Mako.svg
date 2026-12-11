@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs><style type="text/css">.ColorScheme-Text {color:#ffb77c} .ColorScheme-Highlight {color:#ffb77c}</style></defs>
+  <g class="ColorScheme-Text" fill="currentColor">
+    <path fill-rule="evenodd" d="M26 12h76a6 6 0 0 1 6 6v92a6 6 0 0 1-6 6H26a6 6 0 0 1-6-6V18a6 6 0 0 1 6-6zm24 22h28a5 5 0 0 1 0 10H50a5 5 0 0 1 0-10zm0 30h28a5 5 0 0 1 0 10H50a5 5 0 0 1 0-10zm0 30h28a5 5 0 0 1 0 10H50a5 5 0 0 1 0-10z"/>
+  </g>
+</svg>
