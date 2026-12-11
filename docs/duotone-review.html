@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Materialicious duotone review</title>
+<style>
+  :root { --bg:#14160e; --panel:#1e2115; --line:#3a3f28; --accent:#d0dd7f; --text:#e8ecd8; --dim:#9aa483; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px system-ui, sans-serif; }
+  header { position:sticky; top:0; z-index:5; background:#101208ee; border-bottom:1px solid var(--line); padding:12px 18px; }
+  h1 { font-size:17px; margin:0 0 4px; color:var(--accent); }
+  .sub { color:var(--dim); font-size:13px; margin-bottom:10px; }
+  .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
+  input[type=search] { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:7px 10px; min-width:220px; }
+  button { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:7px 12px; cursor:pointer; }
+  button:hover { border-color:var(--accent); }
+  button.primary { background:var(--accent); color:#14160e; font-weight:700; border-color:var(--accent); }
+  .chip { border-radius:999px; padding:5px 11px; font-size:13px; }
+  .chip.on { background:var(--accent); color:#14160e; border-color:var(--accent); font-weight:700; }
+  #stats { color:var(--dim); font-size:13px; margin-left:auto; }
+  #stats b { color:var(--accent); }
+  main { padding:16px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:10px; }
+  .card.flagged { border-color:var(--accent); box-shadow:0 0 0 1px var(--accent) inset; }
+  .card img { width:100%; height:132px; object-fit:contain; background:#1a1d12; border-radius:8px; }
+  .name { font-weight:700; font-size:13px; word-break:break-all; margin:8px 0 2px; }
+  .meta { color:var(--dim); font-size:11px; margin-bottom:6px; }
+  .tune { color:var(--accent); font-size:11px; font-family:monospace; word-break:break-all; }
+  .audit { font-size:11px; color:var(--dim); margin:4px 0 8px; }
+  .audit.bad { color:#ffb4ab; }
+  fieldset { border:0; padding:0; margin:0 0 8px; display:grid; grid-template-columns:1fr 1fr; gap:4px 8px; }
+  label { font-size:13px; display:flex; gap:6px; align-items:center; cursor:pointer; }
+  input[type=checkbox] { width:16px; height:16px; accent-color:var(--accent); }
+  .note { width:100%; background:#14160e; color:var(--text); border:1px solid var(--line); border-radius:8px; padding:6px 8px; font-size:13px; }
+  .help { color:var(--dim); font-size:13px; max-width:900px; margin:0 18px 14px; line-height:1.5; }
+  .help code { color:var(--accent); }
+  #toast { position:fixed; bottom:18px; left:50%; transform:translateX(-50%); background:var(--accent); color:#14160e; padding:10px 18px; border-radius:10px; font-weight:700; display:none; z-index:9; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Materialicious — duotone review (159 icons)</h1>
+  <div class="sub">Tick the issues you see on each icon, then export. Drop the JSON in the repo root or paste it in chat and I will work through exactly those.</div>
+  <div class="bar">
+    <input type="search" id="q" placeholder="Search icon name…">
+    <button class="chip on" data-filter="all">All</button>
+    <button class="chip" data-filter="flagged">Flagged</button>
+    <button class="chip" data-filter="unflagged">Unflagged</button>
+    <button class="chip" data-filter="too-dark">Too dark</button>
+    <button class="chip" data-filter="washed">Washed</button>
+    <button class="chip" data-filter="shape">Shape undefined</button>
+    <button class="chip" data-filter="off-palette">Off-palette</button>
+    <span id="stats"></span>
+  </div>
+  <div class="bar" style="margin-top:10px">
+    <button id="export" class="primary">Export JSON</button>
+    <button id="copy">Copy summary</button>
+    <button id="audit">Reset to audit flags</button>
+    <button id="clear">Clear all ticks</button>
+  </div>
+</header>
+<p class="help">Checks save automatically in this browser (localStorage) — reload-safe.
+Export downloads <code>duotone-feedback.json</code>; put it in
+<code>~/Projects/materialicious/</code> and tell the agent, or paste its contents in chat.
+Audit column shows the last automated audit verdict per icon (see <code>docs/duotone-audit.md</code>).</p>
+<main><div class="grid" id="grid"></div></main>
+<div id="toast"></div>
+<script>
+const ICONS = [{"name": "org.gnome.Calculator", "tune": "", "mean": 0.669, "std": 0.16, "prefill": [], "audit": "OK"}, {"name": "org.gnome.Nautilus", "tune": "min-t 0.35", "mean": 0.479, "std": 0.105, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "kitty", "tune": "piecewise 0.247:0.42,0.46:0.52,0.48:0.58,0.95:0.88,1.0:0.92", "mean": 0.61, "std": 0.069, "prefill": [], "audit": "OK"}, {"name": "firefox", "tune": "min-t 0.30", "mean": 0.51, "std": 0.131, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "gnome-control-center", "tune": "piecewise 0.40:0.50,0.46:0.60,0.89:0.80,1.0:0.95", "mean": 0.654, "std": 0.092, "prefill": ["washed"], "audit": "issue: washed"}, {"name": "org.gnome.Terminal", "tune": "piecewise 0.0:0.12,0.31:0.42,0.38:0.50,0.64:0.70,1.0:0.95", "mean": 0.567, "std": 0.066, "prefill": [], "audit": "OK"}, {"name": "libreoffice-calc", "tune": "min-t 0.30", "mean": 0.475, "std": 0.133, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "telegram", "tune": "", "mean": 0.442, "std": 0.161, "prefill": [], "audit": "OK"}, {"name": "spotify-client", "tune": "", "mean": 0.57, "std": 0.102, "prefill": [], "audit": "OK"}, {"name": "org.gnome.Weather", "tune": "min-t 0.35 linear", "mean": 0.622, "std": 0.175, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "com.google.Chrome", "tune": "min-t 0.30", "mean": 0.523, "std": 0.158, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "zen-browser", "tune": "", "mean": 0.601, "std": 0.172, "prefill": [], "audit": "OK"}, {"name": "firefox-nightly", "tune": "min-t 0.30", "mean": 0.491, "std": 0.116, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "dev.zed.Zed", "tune": "piecewise 0.247:0.35,0.31:0.45,0.45:0.60,0.89:0.90,1.0:0.95", "mean": 0.585, "std": 0.065, "prefill": [], "audit": "OK"}, {"name": "brave-origin-nightly", "tune": "piecewise 0.32:0.42,0.40:0.52,0.45:0.60,1.0:0.95", "mean": 0.673, "std": 0.1, "prefill": [], "audit": "OK"}, {"name": "dev.boxxy.BoxxyTerminal", "tune": "", "mean": 0.451, "std": 0.157, "prefill": [], "audit": "OK"}, {"name": "io.github.giantpinkrobots.varia", "tune": "", "mean": 0.763, "std": 0.109, "prefill": [], "audit": "OK"}, {"name": "nekobox", "tune": "", "mean": 0.657, "std": 0.109, "prefill": [], "audit": "OK"}, {"name": "wechat", "tune": "", "mean": 0.64, "std": 0.126, "prefill": [], "audit": "OK"}, {"name": "qbittorrent", "tune": "piecewise 0.0:0.08,0.5:0.45,1.0:0.95", "mean": 0.593, "std": 0.11, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "vlc", "tune": "min-t 0.30", "mean": 0.538, "std": 0.194, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "org.gnome.Software", "tune": "", "mean": 0.695, "std": 0.121, "prefill": [], "audit": "OK"}, {"name": "org.gnome.SystemMonitor", "tune": "", "mean": 0.516, "std": 0.111, "prefill": [], "audit": "OK"}, {"name": "org.gnome.Maps", "tune": "min-t 0.15", "mean": 0.555, "std": 0.231, "prefill": [], "audit": "OK"}, {"name": "org.gnome.Loupe", "tune": "", "mean": 0.665, "std": 0.122, "prefill": [], "audit": "OK"}, {"name": "org.gnome.Papers", "tune": "min-t 0.30", "mean": 0.618, "std": 0.177, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "org.gnome.TextEditor", "tune": "invert min-t 0.30 max-t 0.88", "mean": 0.494, "std": 0.115, "prefill": [], "audit": "OK"}, {"name": "org.gnome.Snapshot", "tune": "", "mean": 0.489, "std": 0.169, "prefill": [], "audit": "OK"}, {"name": "org.gnome.Screenshot", "tune": "min-t 0.40", "mean": 0.541, "std": 0.148, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "org.gnome.Meld", "tune": "piecewise 0.48:0.25,0.65:0.75,1.0:0.95", "mean": 0.593, "std": 0.117, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "org.gnome.SimpleScan", "tune": "", "mean": 0.518, "std": 0.175, "prefill": ["shape"], "audit": "issue: shape"}, {"name": "com.mattjakeman.ExtensionManager", "tune": "piecewise 0.03:0.08,0.50:0.35,1.0:0.95", "mean": 0.437, "std": 0.054, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "com.belmoussaoui.Obfuscate", "tune": "piecewise 0.13:0.08,0.40:0.30,0.60:0.50,0.78:0.72,1.0:0.95", "mean": 0.606, "std": 0.099, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "gparted", "tune": "min-t 0.30", "mean": 0.501, "std": 0.11, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "io.bassi.Amberol", "tune": "min-t 0.35 linear", "mean": 0.579, "std": 0.201, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "io.github.SakibShahariar.MediaGrab", "tune": "", "mean": 0.546, "std": 0.153, "prefill": [], "audit": "OK"}, {"name": "io.github.SakibShahariar.Viloja", "tune": "", "mean": 0.447, "std": 0.13, "prefill": [], "audit": "OK"}, {"name": "io.github.sakibshahariar.Faultline", "tune": "", "mean": 0.412, "std": 0.102, "prefill": [], "audit": "OK"}, {"name": "io.github.sakibshahariar.RpmDrop", "tune": "", "mean": 0.489, "std": 0.153, "prefill": [], "audit": "OK"}, {"name": "libreoffice-writer", "tune": "min-t 0.25", "mean": 0.445, "std": 0.159, "prefill": [], "audit": "OK"}, {"name": "org.gnome.Calendar", "tune": "", "mean": 0.639, "std": 0.17, "prefill": [], "audit": "OK"}, {"name": "org.gnome.DiskUtility", "tune": "min-t 0.10 max-t 0.85", "mean": 0.554, "std": 0.155, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "org.gnome.clocks", "tune": "", "mean": 0.745, "std": 0.091, "prefill": [], "audit": "OK"}, {"name": "org.gtk.Demo4", "tune": "", "mean": 0.656, "std": 0.156, "prefill": [], "audit": "OK"}, {"name": "org.gnome.tweaks", "tune": "min-t 0.10 max-t 0.85", "mean": 0.613, "std": 0.137, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "mpv", "tune": "piecewise 0.20:0.30,0.30:0.46,1.0:0.96", "mean": 0.615, "std": 0.105, "prefill": [], "audit": "OK"}, {"name": "org.gnome.Boxes", "tune": "piecewise 0.31:0.40,0.77:0.72,1.0:0.98", "mean": 0.59, "std": 0.085, "prefill": [], "audit": "OK"}, {"name": "org.gnome.baobab", "tune": "piecewise 0.0:0.08,0.5:0.45,1.0:0.95", "mean": 0.67, "std": 0.079, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "org.gnome.Settings", "tune": "piecewise 0.6:0.3,0.65:0.45,0.75:0.6,0.86:0.75,1.0:0.95", "mean": 0.698, "std": 0.053, "prefill": [], "audit": "OK"}, {"name": "org.gnome.Extensions", "tune": "", "mean": 0.499, "std": 0.163, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "libreoffice-impress", "tune": "min-t 0.30", "mean": 0.474, "std": 0.136, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "btop", "tune": "piecewise 0.0:0.30,0.25:0.85,1.0:0.98", "mean": 0.747, "std": 0.021, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "org.gnome.Logs", "tune": "min-t 0.10 max-t 0.85", "mean": 0.561, "std": 0.138, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "org.gnome.font-viewer", "tune": "piecewise 0.39:0.50,1.0:0.95", "mean": 0.609, "std": 0.063, "prefill": [], "audit": "OK"}, {"name": "org.gnome.Connections", "tune": "piecewise 0.0:0.08,0.5:0.45,1.0:0.95", "mean": 0.544, "std": 0.096, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "org.gnome.Characters", "tune": "piecewise 0.25:0.24,0.39:0.30,0.53:0.36,0.74:0.48,1.0:0.80", "mean": 0.64, "std": 0.054, "prefill": [], "audit": "OK"}, {"name": "org.gnome.Yelp", "tune": "piecewise 0.42:0.42,0.9:0.70,1.0:0.95", "mean": 0.597, "std": 0.063, "prefill": [], "audit": "OK"}, {"name": "org.gnome.Shell.Extensions", "tune": "", "mean": 0.499, "std": 0.163, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "libreoffice-base", "tune": "piecewise 0.27:0.32,0.34:0.50,0.48:0.65,0.65:0.80,1.0:0.95", "mean": 0.624, "std": 0.069, "prefill": [], "audit": "OK"}, {"name": "libreoffice-draw", "tune": "min-t 0.30", "mean": 0.492, "std": 0.151, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "libreoffice-math", "tune": "", "mean": 0.553, "std": 0.087, "prefill": [], "audit": "OK"}, {"name": "libreoffice-startcenter", "tune": "min-t 0.10 max-t 0.85", "mean": 0.51, "std": 0.208, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "qemu", "tune": "piecewise 0.31:0.45,0.38:0.50,0.53:0.78,1.0:0.95", "mean": 0.596, "std": 0.063, "prefill": [], "audit": "OK"}, {"name": "preferences-system", "tune": "piecewise 0.40:0.50,0.46:0.60,0.89:0.80,1.0:0.95", "mean": 0.654, "std": 0.092, "prefill": [], "audit": "OK"}, {"name": "balena-etcher", "tune": "", "mean": 0.56, "std": 0.182, "prefill": [], "audit": "OK"}, {"name": "ca.desrt.dconf-editor", "tune": "piecewise 0.48:0.30,0.51:0.40,0.80:0.55,0.89:0.66,1.0:0.92", "mean": 0.638, "std": 0.057, "prefill": [], "audit": "OK"}, {"name": "helium", "tune": "piecewise 0.28:0.45,0.36:0.55,1.0:0.95", "mean": 0.603, "std": 0.084, "prefill": [], "audit": "OK"}, {"name": "ibus-setup-hangul", "tune": "min-t 0.10 max-t 0.85", "mean": 0.429, "std": 0.174, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "org.fedoraproject.MediaWriter", "tune": "", "mean": 0.439, "std": 0.146, "prefill": [], "audit": "OK"}, {"name": "com.github.rafostar.Clapper", "tune": "piecewise 0.25:0.28,0.32:0.48,0.80:0.65,0.89:0.78,1.0:0.95", "mean": 0.616, "std": 0.063, "prefill": [], "audit": "OK"}, {"name": "ABDownloadManager", "tune": "min-t 0.30", "mean": 0.413, "std": 0.035, "prefill": ["washed"], "audit": "issue: washed"}, {"name": "actions-for-nautilus-configurator", "tune": "piecewise 0.4:0.3,0.5:0.42,0.6:0.55,0.7:0.7,0.8:0.8,0.9:0.9", "mean": 0.638, "std": 0.066, "prefill": [], "audit": "OK"}, {"name": "chatgpt", "tune": "min-t 0.10 max-t 0.85", "mean": 0.473, "std": 0.185, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "gnome-color-manager", "tune": "piecewise 0.08:0.05,0.3:0.3,0.5:0.6,0.72:0.85,1.0:0.95", "mean": 0.707, "std": 0.093, "prefill": [], "audit": "OK"}, {"name": "ibus", "tune": "piecewise 0.03:0.12,0.35:0.35,0.5:0.5,0.8:0.72,1.0:0.88", "mean": 0.551, "std": 0.093, "prefill": [], "audit": "OK"}, {"name": "ibus-anthy", "tune": "piecewise 0.51:0.35,1.0:0.95", "mean": 0.564, "std": 0.104, "prefill": [], "audit": "OK"}, {"name": "ibus-setup", "tune": "piecewise 0.08:0.05,0.3:0.3,0.5:0.6,0.72:0.85,1.0:0.95", "mean": 0.656, "std": 0.046, "prefill": [], "audit": "OK"}, {"name": "ibus-typing-booster", "tune": "piecewise 0.08:0.05,0.3:0.3,0.5:0.6,0.72:0.85,1.0:0.95", "mean": 0.668, "std": 0.103, "prefill": [], "audit": "OK"}, {"name": "material-screensaver", "tune": "piecewise 0.34:0.3,1.0:0.95", "mean": 0.525, "std": 0.096, "prefill": [], "audit": "OK"}, {"name": "orca", "tune": "piecewise 0.05:0.05,0.2:0.25,0.4:0.5,0.6:0.75,0.8:0.9,1.0:0.95", "mean": 0.57, "std": 0.079, "prefill": [], "audit": "OK"}, {"name": "org.freedesktop.IBus.Chewing.Setup", "tune": "piecewise 0.08:0.05,0.3:0.3,0.5:0.6,0.72:0.85,1.0:0.95", "mean": 0.651, "std": 0.058, "prefill": [], "audit": "OK"}, {"name": "org.freedesktop.MalcontentControl", "tune": "piecewise 0.28:0.35,0.40:0.48,0.55:0.62,1.0:0.85", "mean": 0.677, "std": 0.068, "prefill": [], "audit": "OK"}, {"name": "org.gnome.BrowserConnector", "tune": "piecewise 0.20:0.30,0.30:0.45,0.42:0.62,1.0:0.90", "mean": 0.641, "std": 0.071, "prefill": [], "audit": "OK"}, {"name": "org.gnome.Evolution-alarm-notify", "tune": "piecewise 0.05:0.05,0.25:0.28,0.45:0.55,0.7:0.85,1.0:0.95", "mean": 0.725, "std": 0.091, "prefill": [], "audit": "OK"}, {"name": "org.gnome.Tecla", "tune": "piecewise 0.25:0.38,0.32:0.52,0.42:0.68,1.0:0.95", "mean": 0.585, "std": 0.068, "prefill": [], "audit": "OK"}, {"name": "rygel", "tune": "piecewise 0.28:0.32,0.36:0.45,0.46:0.60,1.0:0.88", "mean": 0.664, "std": 0.068, "prefill": [], "audit": "OK"}, {"name": "gimp", "tune": "piecewise 0.25:0.28,0.36:0.45,0.54:0.65,0.65:0.75,1.0:0.92", "mean": 0.579, "std": 0.101, "prefill": [], "audit": "OK"}, {"name": "krita", "tune": "piecewise 0.25:0.32,0.34:0.45,0.46:0.60,1.0:0.88", "mean": 0.665, "std": 0.074, "prefill": [], "audit": "OK"}, {"name": "transmission", "tune": "piecewise 0.20:0.30,0.28:0.42,0.36:0.55,1.0:0.88", "mean": 0.681, "std": 0.067, "prefill": [], "audit": "OK"}, {"name": "freetube", "tune": "piecewise 0.05:0.05,0.3:0.35,0.55:0.55,0.8:0.7,1.0:0.85", "mean": 0.674, "std": 0.069, "prefill": [], "audit": "OK"}, {"name": "darktable", "tune": "piecewise 0.2:0.25,0.24:0.3,0.33:0.42,0.43:0.55,0.5:0.62,0.52:0.65,0.73:0.82,1.0:0.9", "mean": 0.575, "std": 0.093, "prefill": [], "audit": "OK"}, {"name": "gcolor3", "tune": "piecewise 0.25:0.28,0.36:0.4,0.39:0.45,0.48:0.52,0.55:0.6,0.66:0.68,0.81:0.8,1.0:0.9", "mean": 0.626, "std": 0.085, "prefill": [], "audit": "OK"}, {"name": "qalculate", "tune": "piecewise 0.1:0.08,0.3:0.3,0.5:0.55,0.7:0.78,1.0:0.95", "mean": 0.543, "std": 0.067, "prefill": [], "audit": "OK"}, {"name": "kdenlive", "tune": "piecewise 0.08:0.1,0.25:0.32,0.45:0.55,0.65:0.78,1.0:0.95", "mean": 0.561, "std": 0.059, "prefill": [], "audit": "OK"}, {"name": "obsidian", "tune": "min-t 0.10 max-t 0.85", "mean": 0.337, "std": 0.08, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "audacity", "tune": "piecewise 0.0:0.08,0.5:0.45,1.0:0.95", "mean": 0.542, "std": 0.062, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "android-studio", "tune": "piecewise 0.02:0.06,0.06:0.11,0.12:0.27,0.20:0.42,0.30:0.56,0.44:0.70,0.60:0.82,0.78:0.89,1.0:0.92", "mean": 0.675, "std": 0.07, "prefill": [], "audit": "OK"}, {"name": "arduino", "tune": "piecewise 0.3:0.15,0.35:0.35,0.45:0.45,0.55:0.6,0.8:0.75,1.0:0.85", "mean": 0.666, "std": 0.081, "prefill": [], "audit": "OK"}, {"name": "blender", "tune": "piecewise 0.5:0.15,0.55:0.3,0.7:0.5,0.8:0.65,0.9:0.85,1.0:0.95", "mean": 0.636, "std": 0.088, "prefill": [], "audit": "OK"}, {"name": "discord", "tune": "piecewise 0.05:0.12,0.5:0.45,0.55:0.6,0.85:0.8,1.0:0.95", "mean": 0.614, "std": 0.121, "prefill": [], "audit": "OK"}, {"name": "opera", "tune": "piecewise 0.2:0.3,0.28:0.45,0.35:0.6,0.55:0.75,1.0:0.92", "mean": 0.596, "std": 0.06, "prefill": [], "audit": "OK"}, {"name": "slack", "tune": "min-t 0.10 max-t 0.85", "mean": 0.61, "std": 0.126, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "steam", "tune": "piecewise 0.03:0.1,0.3:0.35,0.5:0.55,0.7:0.7,0.85:0.88,1.0:0.95", "mean": 0.596, "std": 0.124, "prefill": [], "audit": "OK"}, {"name": "vivaldi", "tune": "piecewise 0.3:0.15,0.33:0.35,0.5:0.55,0.6:0.7,0.85:0.9,1.0:0.95", "mean": 0.615, "std": 0.131, "prefill": [], "audit": "OK"}, {"name": "vscode", "tune": "min-t 0.10 max-t 0.85", "mean": 0.316, "std": 0.044, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "eclipse", "tune": "piecewise 0.08:0.12,0.2:0.3,0.35:0.5,0.6:0.68,0.8:0.82,1.0:0.9", "mean": 0.614, "std": 0.099, "prefill": [], "audit": "OK"}, {"name": "pycharm", "tune": "piecewise 0.05:0.15,0.2:0.3,0.35:0.5,0.6:0.66,0.75:0.82,1.0:0.92", "mean": 0.633, "std": 0.104, "prefill": [], "audit": "OK"}, {"name": "thunderbird", "tune": "piecewise 0.30:0.25,0.55:0.55,1.0:0.95", "mean": 0.596, "std": 0.091, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "lutris", "tune": "piecewise 0.30:0.25,0.55:0.55,0.85:0.95", "mean": 0.632, "std": 0.084, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "rawtherapee", "tune": "piecewise 0.05:0.12,0.25:0.3,0.4:0.45,0.6:0.6,0.75:0.75,0.9:0.88,1.0:0.92", "mean": 0.65, "std": 0.073, "prefill": [], "audit": "OK"}, {"name": "tenacity", "tune": "piecewise 0.05:0.1,0.3:0.3,0.5:0.5,0.7:0.68,0.9:0.85,1.0:0.92", "mean": 0.632, "std": 0.147, "prefill": [], "audit": "OK"}, {"name": "virtualbox", "tune": "piecewise 0.03:0.1,0.3:0.35,0.5:0.55,0.7:0.72,0.85:0.88,1.0:0.92", "mean": 0.606, "std": 0.091, "prefill": [], "audit": "OK"}, {"name": "inkscape", "tune": "piecewise 0.05:0.1,0.3:0.3,0.5:0.5,0.7:0.68,0.9:0.85,1.0:0.92", "mean": 0.523, "std": 0.084, "prefill": [], "audit": "OK"}, {"name": "flameshot", "tune": "piecewise 0.12:0.05,0.2:0.28,0.3:0.5,0.4:0.68,0.5:0.78,0.6:0.87,0.75:0.93", "mean": 0.615, "std": 0.071, "prefill": [], "audit": "OK"}, {"name": "digikam", "tune": "piecewise 0.20:0.15,0.45:0.50,0.65:0.80,1.0:0.95", "mean": 0.525, "std": 0.074, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "monero", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.642, "std": 0.096, "prefill": [], "audit": "OK"}, {"name": "freecad", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.652, "std": 0.08, "prefill": [], "audit": "OK"}, {"name": "jadx", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.568, "std": 0.108, "prefill": [], "audit": "OK"}, {"name": "wesnoth", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.613, "std": 0.127, "prefill": [], "audit": "OK"}, {"name": "warzone2100", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.58, "std": 0.089, "prefill": [], "audit": "OK"}, {"name": "burpsuite", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.572, "std": 0.097, "prefill": [], "audit": "OK"}, {"name": "appcode", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.611, "std": 0.114, "prefill": [], "audit": "OK"}, {"name": "dataspell", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.62, "std": 0.119, "prefill": [], "audit": "OK"}, {"name": "rubymine", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.584, "std": 0.111, "prefill": [], "audit": "OK"}, {"name": "kakoune", "tune": "min-t 0.10 max-t 0.85", "mean": 0.401, "std": 0.128, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "min", "tune": "min-t 0.10 max-t 0.85", "mean": 0.407, "std": 0.143, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "qutebrowser", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.65, "std": 0.124, "prefill": [], "audit": "OK"}, {"name": "ristretto", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.623, "std": 0.102, "prefill": [], "audit": "OK"}, {"name": "apktool", "tune": "min-t 0.10 max-t 0.85", "mean": 0.445, "std": 0.141, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "aircrack-ng", "tune": "piecewise 0.02:0.06,0.05:0.10,0.09:0.19,0.14:0.32,0.20:0.46,0.28:0.60,0.38:0.72,0.52:0.82,0.70:0.88,1.0:0.92", "mean": 0.695, "std": 0.053, "prefill": [], "audit": "OK"}, {"name": "intellij-idea", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.571, "std": 0.086, "prefill": [], "audit": "OK"}, {"name": "gnome-chess", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.641, "std": 0.104, "prefill": [], "audit": "OK"}, {"name": "helix", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.552, "std": 0.093, "prefill": [], "audit": "OK"}, {"name": "deluge", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.572, "std": 0.078, "prefill": [], "audit": "OK"}, {"name": "code-oss", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.643, "std": 0.099, "prefill": [], "audit": "OK"}, {"name": "github-desktop", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.63, "std": 0.135, "prefill": [], "audit": "OK"}, {"name": "metasploit", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.66, "std": 0.114, "prefill": [], "audit": "OK"}, {"name": "nmap", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.646, "std": 0.093, "prefill": [], "audit": "OK"}, {"name": "keepassxc", "tune": "min-t 0.10 max-t 0.85", "mean": 0.367, "std": 0.184, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "bitwarden", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.606, "std": 0.105, "prefill": [], "audit": "OK"}, {"name": "gitkraken", "tune": "min-t 0.10 max-t 0.85", "mean": 0.324, "std": 0.075, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "xonotic", "tune": "piecewise 0.20:0.15,0.35:0.45,0.50:0.65,1.0:0.95", "mean": 0.587, "std": 0.076, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "scummvm", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.611, "std": 0.096, "prefill": [], "audit": "OK"}, {"name": "sweethome3d", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.586, "std": 0.068, "prefill": [], "audit": "OK"}, {"name": "godot", "tune": "piecewise 0.15:0.15,0.3:0.35,0.45:0.55,0.6:0.7,0.8:0.85,1.0:0.93", "mean": 0.641, "std": 0.066, "prefill": [], "audit": "OK"}, {"name": "bloomee", "tune": "piecewise 0.31:0.12,0.51:0.55,0.86:0.95", "mean": 0.555, "std": 0.118, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "com.github.tchx84.Flatseal", "tune": "", "mean": 0.732, "std": 0.117, "prefill": [], "audit": "OK"}, {"name": "dialog-password", "tune": "", "mean": 0.494, "std": 0.204, "prefill": [], "audit": "OK"}, {"name": "io.github.kolunmi.Bazaar", "tune": "", "mean": 0.545, "std": 0.153, "prefill": [], "audit": "OK"}, {"name": "it.mijorus.gearlever", "tune": "piecewise 0.30:0.15,0.55:0.45,0.85:0.95", "mean": 0.635, "std": 0.072, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "kwalletmanager", "tune": "", "mean": 0.669, "std": 0.17, "prefill": [], "audit": "OK"}, {"name": "utilities-terminal", "tune": "", "mean": 0.45, "std": 0.068, "prefill": [], "audit": "OK"}, {"name": "kate", "tune": "", "mean": 0.537, "std": 0.118, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "org.gnome.eog", "tune": "", "mean": 0.573, "std": 0.215, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "org.localsend.localsend_app", "tune": "", "mean": 0.544, "std": 0.121, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "org.kde.optiimage", "tune": "", "mean": 0.503, "std": 0.118, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "io.github.SakibShahariar.CoprHub", "tune": "min-t 0.25", "mean": 0.388, "std": 0.069, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "brave", "tune": "", "mean": 0.544, "std": 0.214, "prefill": [], "audit": "fixed 2026-12-11"}, {"name": "dev.sakib.Wallmat", "tune": "", "mean": 0.473, "std": 0.179, "prefill": [], "audit": "fixed 2026-12-11"}];
+const ISSUES = [["too-dark","Too dark"],["washed","Washed"],["shape","Shape undefined"],["off-palette","Off-palette"]];
+const KEY = "duotone-review-v1";
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch(e) { state = {}; }
+function save() { localStorage.setItem(KEY, JSON.stringify(state)); }
+function entry(name) { return state[name] || {issues:[], note:""}; }
+function auditFlags(name) { const c = ICONS.find(i=>i.name===name); return c ? c.prefill : []; }
+function ensure(name) { if (!state[name]) state[name] = {issues:auditFlags(name).slice(), note:""}; return state[name]; }
+ICONS.forEach(c => ensure(c.name));
+save();
+
+const grid = document.getElementById("grid");
+function render(filter="all", q="") {
+  grid.innerHTML = "";
+  let shown = 0;
+  for (const c of ICONS) {
+    const e = ensure(c.name);
+    const flagged = e.issues.length > 0 || e.note.trim() !== "";
+    if (filter === "flagged" && !flagged) continue;
+    if (filter === "unflagged" && flagged) continue;
+    if (["too-dark","washed","shape","off-palette"].includes(filter) && !e.issues.includes(filter)) continue;
+    if (q && !c.name.toLowerCase().includes(q)) continue;
+    shown++;
+    const card = document.createElement("div");
+    card.className = "card" + (flagged ? " flagged" : "");
+    const img = document.createElement("img");
+    img.src = "../Material-Grad/apps/scalable/" + c.name + ".svg";
+    img.alt = c.name;
+    card.appendChild(img);
+    const nm = document.createElement("div"); nm.className = "name"; nm.textContent = c.name; card.appendChild(nm);
+    const meta = document.createElement("div"); meta.className = "meta";
+    meta.textContent = `mean ${c.mean ?? "?"} · std ${c.std ?? "?"}`; card.appendChild(meta);
+    if (c.tune) { const t = document.createElement("div"); t.className = "tune"; t.textContent = c.tune; card.appendChild(t); }
+    const au = document.createElement("div");
+    au.className = "audit" + (c.audit.startsWith("issue") ? " bad" : "");
+    au.textContent = "audit: " + c.audit; card.appendChild(au);
+    const fs = document.createElement("fieldset");
+    for (const [val,label] of ISSUES) {
+      const lab = document.createElement("label");
+      const cb = document.createElement("input"); cb.type = "checkbox"; cb.checked = e.issues.includes(val);
+      cb.onchange = () => {
+        const cur = ensure(c.name);
+        if (cb.checked) { if (!cur.issues.includes(val)) cur.issues.push(val); }
+        else { cur.issues = cur.issues.filter(x => x !== val); }
+        save(); render(currentFilter, currentQ);
+      };
+      lab.appendChild(cb); lab.appendChild(document.createTextNode(label));
+      fs.appendChild(lab);
+    }
+    card.appendChild(fs);
+    const note = document.createElement("input");
+    note.className = "note"; note.placeholder = "Note (optional)…"; note.value = e.note || "";
+    note.oninput = () => { ensure(c.name).note = note.value; save(); updateStats(); };
+    card.appendChild(note);
+    grid.appendChild(card);
+  }
+  updateStats(shown);
+}
+function flaggedList() {
+  return ICONS.filter(c => { const e = ensure(c.name); return e.issues.length || e.note.trim(); })
+    .map(c => ({icon:c.name, issues:ensure(c.name).issues, note:ensure(c.name).note.trim(), tune:c.tune}));
+}
+function updateStats(shown) {
+  const f = flaggedList().length;
+  document.getElementById("stats").innerHTML =
+    `showing <b>${shown ?? ICONS.length}</b> · flagged <b>${f}</b> / ${ICONS.length}`;
+}
+function toast(msg) {
+  const t = document.getElementById("toast"); t.textContent = msg; t.style.display = "block";
+  setTimeout(() => t.style.display = "none", 2400);
+}
+let currentFilter = "all", currentQ = "";
+document.querySelectorAll(".chip").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".chip").forEach(x => x.classList.remove("on"));
+  b.classList.add("on"); currentFilter = b.dataset.filter; render(currentFilter, currentQ);
+});
+document.getElementById("q").oninput = e => { currentQ = e.target.value.toLowerCase(); render(currentFilter, currentQ); };
+document.getElementById("export").onclick = () => {
+  const payload = {exported_at: new Date().toISOString(), palette:"primary #d0dd7f / on_primary #2d3400", selections: flaggedList()};
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], {type:"application/json"}));
+  a.download = "duotone-feedback.json"; a.click();
+  toast(`Exported ${payload.selections.length} flagged icons`);
+};
+document.getElementById("copy").onclick = async () => {
+  const lines = flaggedList().map(s => `- ${s.icon}: ${s.issues.join(", ") || "note"}${s.note ? " — " + s.note : ""}`);
+  await navigator.clipboard.writeText("Duotone issues to fix:\n" + (lines.join("\n") || "- (none flagged)"));
+  toast("Summary copied — paste it in chat");
+};
+document.getElementById("audit").onclick = () => {
+  ICONS.forEach(c => { state[c.name] = {issues: auditFlags(c.name).slice(), note:""}; });
+  save(); render(currentFilter, currentQ); toast("Reset to audit flags");
+};
+document.getElementById("clear").onclick = () => {
+  ICONS.forEach(c => { state[c.name] = {issues:[], note:""}; });
+  save(); render(currentFilter, currentQ); toast("Cleared");
+};
+render();
+</script>
+</body>
+</html>
