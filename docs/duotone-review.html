@@ -23,6 +23,9 @@
   .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px; }
   .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:10px; }
   .card.flagged { border-color:var(--accent); box-shadow:0 0 0 1px var(--accent) inset; }
+  .card.perfect { border-color:#7fb069; box-shadow:0 0 0 1px #7fb069 inset; }
+  .perfect-badge { position:relative; }
+  .perfect-badge::after { content:"✓ PERFECT"; position:absolute; top:8px; right:8px; background:#7fb069; color:#14160e; font-size:11px; font-weight:800; padding:3px 8px; border-radius:999px; }
   .card img { width:100%; height:132px; object-fit:contain; background:#1a1d12; border-radius:8px; }
   .name { font-weight:700; font-size:13px; word-break:break-all; margin:8px 0 2px; }
   .meta { color:var(--dim); font-size:11px; margin-bottom:6px; }
@@ -51,6 +54,7 @@
     <button class="chip" data-filter="washed">Washed</button>
     <button class="chip" data-filter="shape">Shape undefined</button>
     <button class="chip" data-filter="off-palette">Off-palette</button>
+    <button class="chip" data-filter="perfect">✓ Perfect</button>
     <span id="stats"></span>
   </div>
   <div class="bar" style="margin-top:10px">
@@ -73,9 +77,13 @@ const KEY = "duotone-review-v1";
 let state = {};
 try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch(e) { state = {}; }
 function save() { localStorage.setItem(KEY, JSON.stringify(state)); }
-function entry(name) { return state[name] || {issues:[], note:""}; }
+function entry(name) { return state[name] || {issues:[], note:"", perfect:false}; }
 function auditFlags(name) { const c = ICONS.find(i=>i.name===name); return c ? c.prefill : []; }
-function ensure(name) { if (!state[name]) state[name] = {issues:auditFlags(name).slice(), note:""}; return state[name]; }
+function ensure(name) {
+  if (!state[name]) state[name] = {issues:auditFlags(name).slice(), note:"", perfect:false};
+  if (state[name].perfect === undefined) state[name].perfect = false;
+  return state[name];
+}
 ICONS.forEach(c => ensure(c.name));
 save();
 
@@ -87,12 +95,13 @@ function render(filter="all", q="") {
     const e = ensure(c.name);
     const flagged = e.issues.length > 0 || e.note.trim() !== "";
     if (filter === "flagged" && !flagged) continue;
-    if (filter === "unflagged" && flagged) continue;
+    if (filter === "unflagged" && flagged && !e.perfect) continue;
+    if (filter === "perfect" && !e.perfect) continue;
     if (["too-dark","washed","shape","off-palette"].includes(filter) && !e.issues.includes(filter)) continue;
     if (q && !c.name.toLowerCase().includes(q)) continue;
     shown++;
     const card = document.createElement("div");
-    card.className = "card" + (flagged ? " flagged" : "");
+    card.className = "card" + (flagged ? " flagged" : "") + (e.perfect ? " perfect perfect-badge" : "");
     const img = document.createElement("img");
     img.src = "../Material-Grad/apps/scalable/" + c.name + ".svg";
     img.alt = c.name;
@@ -110,7 +119,7 @@ function render(filter="all", q="") {
       const cb = document.createElement("input"); cb.type = "checkbox"; cb.checked = e.issues.includes(val);
       cb.onchange = () => {
         const cur = ensure(c.name);
-        if (cb.checked) { if (!cur.issues.includes(val)) cur.issues.push(val); }
+        if (cb.checked) { if (!cur.issues.includes(val)) cur.issues.push(val); cur.perfect = false; }
         else { cur.issues = cur.issues.filter(x => x !== val); }
         save(); render(currentFilter, currentQ);
       };
@@ -118,6 +127,17 @@ function render(filter="all", q="") {
       fs.appendChild(lab);
     }
     card.appendChild(fs);
+    const plab = document.createElement("label");
+    plab.style.cssText = "font-weight:700; color:#7fb069; margin-bottom:8px; display:flex;";
+    const pcb = document.createElement("input"); pcb.type = "checkbox"; pcb.checked = !!e.perfect;
+    pcb.onchange = () => {
+      const cur = ensure(c.name);
+      cur.perfect = pcb.checked;
+      if (pcb.checked) cur.issues = [];
+      save(); render(currentFilter, currentQ);
+    };
+    plab.appendChild(pcb); plab.appendChild(document.createTextNode("✓ Perfect"));
+    card.appendChild(plab);
     const note = document.createElement("input");
     note.className = "note"; note.placeholder = "Note (optional)…"; note.value = e.note || "";
     note.oninput = () => { ensure(c.name).note = note.value; save(); updateStats(); };
@@ -130,10 +150,14 @@ function flaggedList() {
   return ICONS.filter(c => { const e = ensure(c.name); return e.issues.length || e.note.trim(); })
     .map(c => ({icon:c.name, issues:ensure(c.name).issues, note:ensure(c.name).note.trim(), tune:c.tune}));
 }
+function perfectList() {
+  return ICONS.filter(c => ensure(c.name).perfect).map(c => c.name);
+}
 function updateStats(shown) {
   const f = flaggedList().length;
+  const p = perfectList().length;
   document.getElementById("stats").innerHTML =
-    `showing <b>${shown ?? ICONS.length}</b> · flagged <b>${f}</b> / ${ICONS.length}`;
+    `showing <b>${shown ?? ICONS.length}</b> · flagged <b>${f}</b> · ✓ perfect <b>${p}</b> / ${ICONS.length}`;
 }
 function toast(msg) {
   const t = document.getElementById("toast"); t.textContent = msg; t.style.display = "block";
@@ -146,7 +170,7 @@ document.querySelectorAll(".chip").forEach(b => b.onclick = () => {
 });
 document.getElementById("q").oninput = e => { currentQ = e.target.value.toLowerCase(); render(currentFilter, currentQ); };
 document.getElementById("export").onclick = () => {
-  const payload = {exported_at: new Date().toISOString(), palette:"primary #d0dd7f / on_primary #2d3400", selections: flaggedList()};
+  const payload = {exported_at: new Date().toISOString(), palette:"primary #d0dd7f / on_primary #2d3400", selections: flaggedList(), perfect: perfectList()};
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], {type:"application/json"}));
   a.download = "duotone-feedback.json"; a.click();
@@ -154,15 +178,17 @@ document.getElementById("export").onclick = () => {
 };
 document.getElementById("copy").onclick = async () => {
   const lines = flaggedList().map(s => `- ${s.icon}: ${s.issues.join(", ") || "note"}${s.note ? " — " + s.note : ""}`);
-  await navigator.clipboard.writeText("Duotone issues to fix:\n" + (lines.join("\n") || "- (none flagged)"));
+  const perf = perfectList();
+  await navigator.clipboard.writeText("Duotone issues to fix:\n" + (lines.join("\n") || "- (none flagged)") +
+    "\n\n✓ Perfect (" + perf.length + "): " + (perf.join(", ") || "- (none)"));
   toast("Summary copied — paste it in chat");
 };
 document.getElementById("audit").onclick = () => {
-  ICONS.forEach(c => { state[c.name] = {issues: auditFlags(c.name).slice(), note:""}; });
+  ICONS.forEach(c => { state[c.name] = {issues: auditFlags(c.name).slice(), note:"", perfect:false}; });
   save(); render(currentFilter, currentQ); toast("Reset to audit flags");
 };
 document.getElementById("clear").onclick = () => {
-  ICONS.forEach(c => { state[c.name] = {issues:[], note:""}; });
+  ICONS.forEach(c => { state[c.name] = {issues:[], note:"", perfect:false}; });
   save(); render(currentFilter, currentQ); toast("Cleared");
 };
 render();
