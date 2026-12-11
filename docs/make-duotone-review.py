@@ -23,11 +23,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs" / "duotone-review.html"
 
 # Post-audit remaining issues (see docs/duotone-audit.md), pre-ticked.
-PREFILL = {
-    "gnome-control-center": ["washed"],
-    "ABDownloadManager": ["washed"],
-    "org.gnome.SimpleScan": ["shape"],
-}
+PREFILL = {}
 FIXED = {
     "btop", "com.belmoussaoui.Obfuscate", "org.gnome.Meld",
     "libreoffice-startcenter", "thunderbird", "lutris", "digikam",
@@ -45,6 +41,8 @@ FIXED = {
     "dev.sakib.Wallmat", "org.gnome.Weather", "io.bassi.Amberol",
     "org.gnome.Screenshot", "it.mijorus.gearlever", "bloomee",
 }
+
+FIXED.update({'org.gnome.baobab', 'gitkraken', 'burpsuite', 'com.belmoussaoui.Obfuscate', 'lutris', 'gnome-control-center', 'apktool', 'btop', 'keepassxc', 'kitty', 'brave-origin-nightly', 'org.freedesktop.IBus.Chewing.Setup', 'libreoffice-draw', 'vscode', 'gcolor3', 'ristretto', 'transmission', 'freetube', 'jadx', 'darktable', 'eclipse', 'ABDownloadManager', 'freecad', 'wesnoth', 'digikam', 'thunderbird', 'mpv', 'min', 'qalculate', 'libreoffice-base', 'org.gnome.BrowserConnector', 'rawtherapee', 'org.gnome.Characters', 'android-studio', 'flameshot', 'qbittorrent', 'gparted', 'dev.zed.Zed', 'io.github.SakibShahariar.CoprHub', 'actions-for-nautilus-configurator', 'org.gnome.Terminal', 'ibus-setup', 'ibus-anthy', 'warzone2100', 'chatgpt', 'helium', 'utilities-terminal', 'audacity', 'nekobox', 'material-screensaver', 'obsidian', 'org.gnome.Yelp', 'dev.sakib.Wallmat', 'org.gnome.font-viewer', 'kakoune', 'org.gnome.Evolution-alarm-notify', 'preferences-system', 'libreoffice-math', 'sweethome3d', 'qemu', 'com.github.rafostar.Clapper', 'org.gnome.Boxes', 'orca', 'xonotic', 'ibus', 'monero', 'aircrack-ng', 'org.gnome.Tecla', 'kdenlive', 'org.kde.optiimage', 'ca.desrt.dconf-editor', 'krita', 'rygel', 'org.freedesktop.MalcontentControl', 'discord', 'pycharm', 'com.mattjakeman.ExtensionManager', 'arduino'})
 
 
 def load_duotones():
