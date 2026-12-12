@@ -4,8 +4,8 @@
   <path d="M8 32a24 24 0 0 1 24-24h29v112H32a24 24 0 0 1-24-24z" fill="#baabd9"/>
   <path d="M67 8h29a24 24 0 0 1 24 24v64a24 24 0 0 1-24 24H67z" fill="#45395f"/>
   <path d="M44.5 26.4A16 16 0 1 0 44.5 53.6A14 14 0 1 1 44.5 26.4z" fill="#685b83"/>
-  <circle cx="88" cy="38" r="11" fill="#5c4f76"/>
+  <circle cx="88" cy="38" r="11" fill="#8e80ab"/>
   <path d="M67 104 94 62l27 34v12a12 12 0 0 1-12 12H67z" fill="#3e3257"/>
-  <path d="M14 94 36 68l22 22M14 110l22-24 22 22" fill="none" stroke="#4e4168" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14 94 36 68l22 22M14 110l22-24 22 22" fill="none" stroke="#5e5178" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M63 8v112" fill="none" stroke="#685b83" stroke-width="3"/>
 </svg>
