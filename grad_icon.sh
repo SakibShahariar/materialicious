@@ -483,6 +483,19 @@ duotone_icons=(
     waterfox
     webstorm
     youtube-music
+    dbeaver
+    evince
+    jupyter
+    kleopatra
+    kopete
+    octave
+    okular
+    org.gnome.Cheese
+    org.gnome.Evolution
+    org.gnome.Lollypop
+    org.gnome.gedit
+    pcsx2
+    zotero
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -758,6 +771,19 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             waterfox)            flags="linear";;
             webstorm)            flags="linear";;
             youtube-music)       flags="linear";;
+            dbeaver)             flags="piecewise 0.31:0.9,0.47:0.49,0.63:0.08";;
+            evince)              flags="piecewise 0.31:0.08,0.45:0.23,0.6:0.4";;
+            jupyter)             flags="piecewise 0.38:0.08,0.51:0.24,0.64:0.4";;
+            kleopatra)           flags="piecewise 0.31:0.08,0.47:0.24,0.63:0.4";;
+            kopete)              flags="piecewise 0.31:0.08,0.47:0.24,0.63:0.4";;
+            octave)              flags="piecewise 0.31:0.08,0.44:0.24,0.57:0.4";;
+            okular)              flags="piecewise 0.24:0.08,0.48:0.24,0.73:0.4";;
+            org.gnome.Cheese)    flags="piecewise 0.03:0.08,0.39:0.24,0.74:0.4";;
+            org.gnome.Evolution) flags="piecewise 0.31:0.08,0.45:0.23,0.6:0.4";;
+            org.gnome.Lollypop)  flags="piecewise 0.27:0.08,0.43:0.24,0.6:0.4";;
+            org.gnome.gedit)     flags="piecewise 0.31:0.08,0.44:0.24,0.57:0.4";;
+            pcsx2)               flags="piecewise 0.12:0.08,0.41:0.24,0.71:0.4";;
+            zotero)              flags="piecewise 0.27:0.08,0.46:0.24,0.65:0.4";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
