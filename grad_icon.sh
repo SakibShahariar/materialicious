@@ -467,6 +467,22 @@ duotone_icons=(
     postman
     protonmail
     revolt
+    rstudio
+    signal-desktop
+    spotify
+    strawberry
+    stremio
+    sublime-text
+    supertuxkart
+    synaptic
+    teams
+    telegram-desktop
+    timeshift
+    vesktop
+    vim
+    waterfox
+    webstorm
+    youtube-music
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -726,6 +742,22 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             postman)             flags="linear";;
             protonmail)          flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             revolt)              flags="linear";;
+            rstudio)             flags="linear";;
+            signal-desktop)      flags="linear";;
+            spotify)             flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            strawberry)          flags="linear";;
+            stremio)             flags="linear";;
+            sublime-text)        flags="linear";;
+            supertuxkart)        flags="linear";;
+            synaptic)            flags="linear";;
+            teams)               flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            telegram-desktop)    flags="linear";;
+            timeshift)           flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            vesktop)             flags="linear";;
+            vim)                 flags="linear";;
+            waterfox)            flags="linear";;
+            webstorm)            flags="linear";;
+            youtube-music)       flags="linear";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
