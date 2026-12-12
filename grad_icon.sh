@@ -509,7 +509,7 @@ if [[ "$need_sweep" == "1" ]]; then
         # written in --jobs flag syntax (whitespace-separated per source line).
         case "$icon" in
             com.mattjakeman.ExtensionManager) flags="piecewise 0.04:0.02,0.43:0.95,1.0:0.95";;
-            io.github.SakibShahariar.CoprHub) flags="piecewise 0.03:0.37,0.05:0.32,0.09:0.23,0.16:0.08,0.75:0.92";;
+            io.github.SakibShahariar.CoprHub) flags="piecewise 0.03:0.67,0.05:0.57,0.09:0.37,0.16:0.02,0.75:0.97";;
             org.gnome.Maps) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             org.gnome.Papers) flags="linear";;
             vlc) flags="linear";;
