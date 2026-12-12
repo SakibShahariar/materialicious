@@ -225,12 +225,11 @@ Remaining minor: `gnome-control-center` (faint tools), `ABDownloadManager` (fain
 
 ## Final verification (2026-12-12)
 
-- Registered duotones: 290 (159 original + artwork conversions in batches).
-- Primary-based dominance: 254/290 icons have a primary-dominant base color;
-  the remainder are mid-toned bodies (dominant pixel between endpoints),
-  checked individually in GUI feedback rounds.
-- Off-palette artwork remaining in Grad apps/scalable: 15 files, all
-  intentional keeps whose regenerated variants were worse (dbeaver, evince,
-  jupyter, kleopatra, kopete, octave, okular, Cheese, Evolution, Lollypop,
-  gedit, pcsx2, remmina, zotero, eog-duplicate).
+- Registered duotones: 303.
+- Off-palette artwork remaining in Grad apps/scalable: 2 files — remmina
+  (intentionally kept: light disc, dark arrows) and eog (duplicate stem of
+  the registered org.gnome.eog). No actionable off-palette artwork remains.
 - Stale palette hexes (previous primaries) remaining in apps/scalable: 0.
+- Primary-based dominance: 267/303 duotones have a primary-dominant base
+  color; the other 36 are mid-toned bodies (dominant pixel between the
+  ramp endpoints), each checked individually in GUI feedback rounds.
