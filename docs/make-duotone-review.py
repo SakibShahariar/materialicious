@@ -11,6 +11,8 @@ grad_icon.sh tune, luminance metrics, and per-issue checkboxes
 (too-dark / washed / shape / off-palette) plus a free-text note.
 Selections persist in localStorage and can be exported as JSON
 (duotone-feedback.json) for an agent/human to work through.
+Page colors follow the current Matugen palette
+(~/.config/matugen/matugen-colors.css) at generation time.
 """
 import json
 import pathlib
@@ -43,6 +45,47 @@ FIXED = {
 }
 
 FIXED.update({'org.gnome.baobab', 'gitkraken', 'burpsuite', 'com.belmoussaoui.Obfuscate', 'lutris', 'gnome-control-center', 'apktool', 'btop', 'keepassxc', 'kitty', 'brave-origin-nightly', 'org.freedesktop.IBus.Chewing.Setup', 'libreoffice-draw', 'vscode', 'gcolor3', 'ristretto', 'transmission', 'freetube', 'jadx', 'darktable', 'eclipse', 'ABDownloadManager', 'freecad', 'wesnoth', 'digikam', 'thunderbird', 'mpv', 'min', 'qalculate', 'libreoffice-base', 'org.gnome.BrowserConnector', 'rawtherapee', 'org.gnome.Characters', 'android-studio', 'flameshot', 'qbittorrent', 'gparted', 'dev.zed.Zed', 'io.github.SakibShahariar.CoprHub', 'actions-for-nautilus-configurator', 'org.gnome.Terminal', 'ibus-setup', 'ibus-anthy', 'warzone2100', 'chatgpt', 'helium', 'utilities-terminal', 'audacity', 'nekobox', 'material-screensaver', 'obsidian', 'org.gnome.Yelp', 'dev.sakib.Wallmat', 'org.gnome.font-viewer', 'kakoune', 'org.gnome.Evolution-alarm-notify', 'preferences-system', 'libreoffice-math', 'sweethome3d', 'qemu', 'com.github.rafostar.Clapper', 'org.gnome.Boxes', 'orca', 'xonotic', 'ibus', 'monero', 'aircrack-ng', 'org.gnome.Tecla', 'kdenlive', 'org.kde.optiimage', 'ca.desrt.dconf-editor', 'krita', 'rygel', 'org.freedesktop.MalcontentControl', 'discord', 'pycharm', 'com.mattjakeman.ExtensionManager', 'arduino'})
+
+
+def _hex_to_rgb(h):
+    h = h.lstrip("#")
+    return tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
+
+
+def _mix(a, b, t):
+    ca, cb = _hex_to_rgb(a), _hex_to_rgb(b)
+    return "#" + "".join(
+        f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
+
+
+def load_palette():
+    """Current Matugen palette (for GUI colors), with sane fallbacks."""
+    css_path = pathlib.Path.home() / ".config/matugen/matugen-colors.css"
+    vars_ = {}
+    if css_path.exists():
+        vars_ = dict(re.findall(r"--([\w-]+):\s*(#[0-9a-fA-F]{6})",
+                                css_path.read_text(errors="ignore")))
+    primary = vars_.get("primary", "#cfbfee")
+    on_primary = vars_.get("on_primary", "#362a4f")
+    background = vars_.get("background", _mix(on_primary, "#000000", 0.55))
+    text = vars_.get("on_surface", _mix(primary, "#ffffff", 0.55))
+    pal = {
+        "BG": background,
+        "PANEL": vars_.get("surface_container",
+                           _mix(on_primary, primary, 0.16)),
+        "PANEL2": vars_.get("surface_container_low",
+                            _mix(background, on_primary, 0.35)),
+        "LINE": vars_.get("surface_variant",
+                          _mix(vars_.get("primary_container", primary),
+                               on_primary, 0.4)),
+        "ACCENT": primary,
+        "TEXT": text,
+        "DIM": vars_.get("on_surface_variant", _mix(text, background, 0.45)),
+        "ONACCENT": on_primary,
+        "HEADERBG": background + "ee",
+        "PALETTE": f"primary {primary} / on_primary {on_primary}",
+    }
+    return pal
 
 
 def load_duotones():
@@ -92,6 +135,8 @@ def main():
         })
     html = TEMPLATE.replace("/*__DATA__*/", json.dumps(cards)).replace(
         "__COUNT__", str(len(cards)))
+    for key, value in load_palette().items():
+        html = html.replace(f"__{key}__", value)
     OUT.write_text(html)
     print(f"wrote {OUT} ({len(cards)} icons, {OUT.stat().st_size} bytes)")
 
@@ -102,19 +147,19 @@ TEMPLATE = r"""<!DOCTYPE html>
 <meta charset="utf-8">
 <title>Materialicious duotone review</title>
 <style>
-  :root { --bg:#14160e; --panel:#1e2115; --line:#3a3f28; --accent:#d0dd7f; --text:#e8ecd8; --dim:#9aa483; }
+  :root { --bg:__BG__; --panel:__PANEL__; --panel2:__PANEL2__; --line:__LINE__; --accent:__ACCENT__; --text:__TEXT__; --dim:__DIM__; --onaccent:__ONACCENT__; }
   * { box-sizing:border-box; }
   body { margin:0; background:var(--bg); color:var(--text); font:15px system-ui, sans-serif; }
-  header { position:sticky; top:0; z-index:5; background:#101208ee; border-bottom:1px solid var(--line); padding:12px 18px; }
+  header { position:sticky; top:0; z-index:5; background:__HEADERBG__; border-bottom:1px solid var(--line); padding:12px 18px; }
   h1 { font-size:17px; margin:0 0 4px; color:var(--accent); }
   .sub { color:var(--dim); font-size:13px; margin-bottom:10px; }
   .bar { display:flex; flex-wrap:wrap; gap:8px; align-items:center; }
   input[type=search] { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:7px 10px; min-width:220px; }
   button { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:7px 12px; cursor:pointer; }
   button:hover { border-color:var(--accent); }
-  button.primary { background:var(--accent); color:#14160e; font-weight:700; border-color:var(--accent); }
+  button.primary { background:var(--accent); color:var(--onaccent); font-weight:700; border-color:var(--accent); }
   .chip { border-radius:999px; padding:5px 11px; font-size:13px; }
-  .chip.on { background:var(--accent); color:#14160e; border-color:var(--accent); font-weight:700; }
+  .chip.on { background:var(--accent); color:var(--onaccent); border-color:var(--accent); font-weight:700; }
   #stats { color:var(--dim); font-size:13px; margin-left:auto; }
   #stats b { color:var(--accent); }
   main { padding:16px; }
@@ -124,7 +169,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   .card.perfect { border-color:#7fb069; box-shadow:0 0 0 1px #7fb069 inset; }
   .perfect-badge { position:relative; }
   .perfect-badge::after { content:"✓ PERFECT"; position:absolute; top:8px; right:8px; background:#7fb069; color:#14160e; font-size:11px; font-weight:800; padding:3px 8px; border-radius:999px; }
-  .card img { width:100%; height:132px; object-fit:contain; background:#1a1d12; border-radius:8px; }
+  .card img { width:100%; height:132px; object-fit:contain; background:var(--panel2); border-radius:8px; }
   .name { font-weight:700; font-size:13px; word-break:break-all; margin:8px 0 2px; }
   .meta { color:var(--dim); font-size:11px; margin-bottom:6px; }
   .tune { color:var(--accent); font-size:11px; font-family:monospace; word-break:break-all; }
@@ -133,10 +178,10 @@ TEMPLATE = r"""<!DOCTYPE html>
   fieldset { border:0; padding:0; margin:0 0 8px; display:grid; grid-template-columns:1fr 1fr; gap:4px 8px; }
   label { font-size:13px; display:flex; gap:6px; align-items:center; cursor:pointer; }
   input[type=checkbox] { width:16px; height:16px; accent-color:var(--accent); }
-  .note { width:100%; background:#14160e; color:var(--text); border:1px solid var(--line); border-radius:8px; padding:6px 8px; font-size:13px; }
+  .note { width:100%; background:var(--bg); color:var(--text); border:1px solid var(--line); border-radius:8px; padding:6px 8px; font-size:13px; }
   .help { color:var(--dim); font-size:13px; max-width:900px; margin:0 18px 14px; line-height:1.5; }
   .help code { color:var(--accent); }
-  #toast { position:fixed; bottom:18px; left:50%; transform:translateX(-50%); background:var(--accent); color:#14160e; padding:10px 18px; border-radius:10px; font-weight:700; display:none; z-index:9; }
+  #toast { position:fixed; bottom:18px; left:50%; transform:translateX(-50%); background:var(--accent); color:var(--onaccent); padding:10px 18px; border-radius:10px; font-weight:700; display:none; z-index:9; }
 </style>
 </head>
 <body>
@@ -268,7 +313,7 @@ document.querySelectorAll(".chip").forEach(b => b.onclick = () => {
 });
 document.getElementById("q").oninput = e => { currentQ = e.target.value.toLowerCase(); render(currentFilter, currentQ); };
 document.getElementById("export").onclick = () => {
-  const payload = {exported_at: new Date().toISOString(), palette:"primary #d0dd7f / on_primary #2d3400", selections: flaggedList(), perfect: perfectList()};
+  const payload = {exported_at: new Date().toISOString(), palette:"__PALETTE__", selections: flaggedList(), perfect: perfectList()};
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([JSON.stringify(payload, null, 2)], {type:"application/json"}));
   a.download = "duotone-feedback.json"; a.click();
