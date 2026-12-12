@@ -440,6 +440,21 @@ duotone_icons=(
     gwenview
     heroic
     insomnia
+    jellyfin
+    kcachegrind
+    kdeconnect
+    kicad
+    konversation
+    librewolf
+    mattermost
+    microsoft-edge
+    minigalaxy
+    mullvad-vpn
+    musescore
+    nextcloud
+    nheko
+    nvim
+    obs
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -672,6 +687,21 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             gwenview)            flags="linear";;
             heroic)              flags="linear";;
             insomnia)            flags="linear";;
+            jellyfin)            flags="linear";;
+            kcachegrind)         flags="linear";;
+            kdeconnect)          flags="linear";;
+            kicad)               flags="linear";;
+            konversation)        flags="linear";;
+            librewolf)           flags="linear";;
+            mattermost)          flags="linear";;
+            microsoft-edge)      flags="linear";;
+            minigalaxy)          flags="linear";;
+            mullvad-vpn)         flags="linear";;
+            musescore)           flags="linear";;
+            nextcloud)           flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            nheko)               flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            nvim)                flags="linear";;
+            obs)                 flags="linear";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
