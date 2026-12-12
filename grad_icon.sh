@@ -508,7 +508,7 @@ if [[ "$need_sweep" == "1" ]]; then
         # Per-icon ramp tweaks (mostly tone floors / inverse ramps decided by eye),
         # written in --jobs flag syntax (whitespace-separated per source line).
         case "$icon" in
-            com.mattjakeman.ExtensionManager) flags="piecewise 0.04:0.08,0.43:0.92,1.0:0.92";;
+            com.mattjakeman.ExtensionManager) flags="piecewise 0.04:0.02,0.43:0.55,1.0:0.55";;
             io.github.SakibShahariar.CoprHub) flags="piecewise 0.03:0.37,0.05:0.32,0.09:0.23,0.16:0.08,0.75:0.92";;
             org.gnome.Maps) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             org.gnome.Papers) flags="linear";;
@@ -526,7 +526,7 @@ if [[ "$need_sweep" == "1" ]]; then
             qbittorrent) flags="linear";;
             gnome-control-center) flags="min-t 0.05 max-t 0.85";;
             io.bassi.Amberol) flags="linear min-t 0 max-t 0.65";;
-            org.gnome.Meld) flags="piecewise 0.48:0.45,0.65:0.08,1.0:0.85";;
+            org.gnome.Meld) flags="piecewise 0.48:0.85,0.65:0.08,1.0:0.02";;
             brave-origin-nightly) flags="linear";;
             org.gnome.font-viewer) flags="linear";;
             org.gnome.Connections) flags="piecewise 0.25:0.08,0.36:0.32,0.52:0.67,0.62:0.89,1.0:0.92";;
@@ -553,7 +553,7 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             ibus) flags="min-t 0.05 max-t 0.85";;
             ibus-anthy) flags="min-t 0.05 max-t 0.85";;
             ibus-setup) flags="min-t 0.05 max-t 0.85";;
-            ibus-typing-booster) flags="piecewise 0.26:0.95,0.29:0.95,0.34:0.95,0.37:0.95,0.41:0.95,0.42:0.95,0.44:0.92,0.52:0.68,0.57:0.53,0.65:0.29,0.66:0.26,0.69:0.17,0.74:0.02,0.77:0.11,0.84:0.32,0.87:0.41,0.96:0.68";;
+            ibus-typing-booster) flags="piecewise 0.26:0.55,0.29:0.55,0.34:0.55,0.37:0.54,0.41:0.48,0.42:0.47,0.44:0.44,0.52:0.33,0.57:0.26,0.65:0.15,0.66:0.13,0.69:0.09,0.74:0.02,0.77:0.06,0.84:0.16,0.87:0.2,0.96:0.33";;
             material-screensaver) flags="min-t 0.05 max-t 0.85";;
             orca) flags="min-t 0.05 max-t 0.85";;
             org.freedesktop.IBus.Chewing.Setup) flags="min-t 0.05 max-t 0.85";;
@@ -615,7 +615,7 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             libreoffice-math) flags="piecewise 0.0:0.92,0.32:0.3,0.42:0.08,0.73:0.76,0.86:0.92,1.0:0.92";;
             utilities-terminal) flags="linear";;
             org.kde.optiimage) flags="piecewise 0.2:0.08,0.43:0.59,0.54:0.83,0.58:0.92,0.62:0.92,0.67:0.92,0.92:0.92";;
-            nekobox) flags="min-t 0.45 max-t 0.95";;
+            nekobox) flags="piecewise 0.13:0.55,0.23:0.5,0.38:0.29,0.44:0.2,0.56:0.03,0.6:0.06,0.63:0.1,0.66:0.15,0.69:0.19,0.72:0.23,0.78:0.31,0.85:0.41,0.91:0.5";;
             dialog-password) flags="linear";;
             org.gnome.Calculator) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             spotify-client)      flags="piecewise 0.25:0.95,0.66:0.02,1.0:0.95";;
@@ -648,7 +648,7 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             btop)                flags="piecewise 0.17:0.95,0.25:0.02,0.31:0.90,1.0:0.60";;
             ca.andyholmes.Valent)flags="linear";;
             org.gnome.Nautilus)  flags="linear";;
-            io.github.sakibshahariar.RpmDrop)flags="piecewise 0.27:0.45,0.48:0.17,0.62:0.48,0.78:0.83,0.79:0.85,0.83:0.92,0.86:0.92,0.89:0.92,0.97:0.92,1.0:0.92";;
+            io.github.sakibshahariar.RpmDrop)flags="piecewise 0.27:0.26,0.48:0.08,0.62:0.27,0.78:0.5,0.79:0.51,0.83:0.55,0.86:0.55,0.89:0.55,0.97:0.55,1.0:0.55";;
             org.gnome.SimpleScan) flags="linear";;
             org.fedoraproject.MediaWriter) flags="linear";;
             lutris)              flags="linear";;
