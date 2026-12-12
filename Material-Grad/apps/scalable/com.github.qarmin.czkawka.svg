@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 144 144" width="128" height="128">
-<g transform="rotate(-4 64 64)"><rect x="10" y="24" width="72" height="88" rx="4" fill="#658586"/></g>
+<g transform="rotate(-4 64 64)"><rect x="10" y="24" width="72" height="88" rx="4" fill="#728097"/></g>
 <g transform="rotate(3 64 64)">
-<rect x="38" y="14" width="76" height="92" rx="4" fill="#99babb"/>
-<polygon points="114,14 114,34 94,14" fill="#87a8a9"/>
-<rect x="48" y="36" width="26" height="20" fill="#476869"/>
-<rect x="48" y="64" width="56" height="5" rx="2.5" fill="#658586"/>
-<rect x="48" y="74" width="44" height="5" rx="2.5" fill="#658586"/>
-<rect x="48" y="84" width="56" height="5" rx="2.5" fill="#658586"/>
-<rect x="44" y="106" width="9" height="18" fill="#99babb"/>
-<rect x="62" y="106" width="9" height="14" fill="#99babb"/>
-<rect x="80" y="106" width="9" height="18" fill="#99babb"/>
-<rect x="98" y="106" width="9" height="14" fill="#99babb"/>
+<rect x="38" y="14" width="76" height="92" rx="4" fill="#a6b4cd"/>
+<polygon points="114,14 114,34 94,14" fill="#95a3bb"/>
+<rect x="48" y="36" width="26" height="20" fill="#566379"/>
+<rect x="48" y="64" width="56" height="5" rx="2.5" fill="#728097"/>
+<rect x="48" y="74" width="44" height="5" rx="2.5" fill="#728097"/>
+<rect x="48" y="84" width="56" height="5" rx="2.5" fill="#728097"/>
+<rect x="44" y="106" width="9" height="18" fill="#a6b4cd"/>
+<rect x="62" y="106" width="9" height="14" fill="#a6b4cd"/>
+<rect x="80" y="106" width="9" height="18" fill="#a6b4cd"/>
+<rect x="98" y="106" width="9" height="14" fill="#a6b4cd"/>
 </g>
 </svg>

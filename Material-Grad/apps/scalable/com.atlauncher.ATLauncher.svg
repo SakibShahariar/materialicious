@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 148 148" width="128" height="128">
-<path fill-rule="evenodd" fill="#9cbdbe" d="M36 10 L92 10 L118 64 L92 118 L36 118 L10 64 Z M36 26 L92 26 L106 64 L92 102 L36 102 L22 64 Z"/>
-<polygon points="36,26 92,26 64,64" fill="#81a2a3"/>
-<polygon points="30,98 44,70 58,98 52,98 48,88 40,88 36,98" fill="#2b4b4c"/>
-<polygon points="64,70 94,70 94,80 81,80 81,98 71,98 71,80 64,80" fill="#2b4b4c"/>
+<path fill-rule="evenodd" fill="#a9b7d0" d="M36 10 L92 10 L118 64 L92 118 L36 118 L10 64 Z M36 26 L92 26 L106 64 L92 102 L36 102 L22 64 Z"/>
+<polygon points="36,26 92,26 64,64" fill="#8f9db5"/>
+<polygon points="30,98 44,70 58,98 52,98 48,88 40,88 36,98" fill="#39465b"/>
+<polygon points="64,70 94,70 94,80 81,80 81,98 71,98 71,80 64,80" fill="#39465b"/>
 </svg>

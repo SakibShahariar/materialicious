@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128"><defs><linearGradient id="vshade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9dbebf" stop-opacity="0.85"/><stop offset="0.55" stop-color="#628283" stop-opacity="0.35"/><stop offset="1" stop-color="#1c3c3d" stop-opacity="0.7"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128"><defs><linearGradient id="vshade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#aab8d2" stop-opacity="0.85"/><stop offset="0.55" stop-color="#707d95" stop-opacity="0.35"/><stop offset="1" stop-color="#2b384c" stop-opacity="0.7"/></linearGradient></defs>
 <g transform="translate(64 64) scale(2.85628) translate(-31.9688 -31.9688)">
-  <path d="M13.3333 27.3333V36.6667" fill="none" stroke="#88a9aa" stroke-width="4" stroke-linecap="round"/>
-  <path d="M22.6667 20.3333V43.6667" fill="none" stroke="#88a9aa" stroke-width="4" stroke-linecap="round"/>
-  <path d="M32.0 13.3333V50.6667" fill="none" stroke="#88a9aa" stroke-width="4" stroke-linecap="round"/>
-  <path d="M41.3333 20.3333V43.6667" fill="none" stroke="#88a9aa" stroke-width="4" stroke-linecap="round"/>
-  <path d="M50.6667 27.3333V36.6667" fill="none" stroke="#88a9aa" stroke-width="4" stroke-linecap="round"/>
+  <path d="M13.3333 27.3333V36.6667" fill="none" stroke="#95a3bc" stroke-width="4" stroke-linecap="round"/>
+  <path d="M22.6667 20.3333V43.6667" fill="none" stroke="#95a3bc" stroke-width="4" stroke-linecap="round"/>
+  <path d="M32.0 13.3333V50.6667" fill="none" stroke="#95a3bc" stroke-width="4" stroke-linecap="round"/>
+  <path d="M41.3333 20.3333V43.6667" fill="none" stroke="#95a3bc" stroke-width="4" stroke-linecap="round"/>
+  <path d="M50.6667 27.3333V36.6667" fill="none" stroke="#95a3bc" stroke-width="4" stroke-linecap="round"/>
 </g>
 <g fill="url(#vshade)">
 <g transform="translate(64 64) scale(2.85628) translate(-31.9688 -31.9688)">
