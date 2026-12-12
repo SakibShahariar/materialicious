@@ -404,6 +404,25 @@ duotone_icons=(
     com.feaneron.Boatswain
     com.fightcade.Fightcade
     com.freerdp.FreeRDP
+    com.geeks3d.furmark
+    com.github.KRTirtho.Spotube
+    com.github.Matoking.protontricks
+    com.github.Rosalie241.RMG
+    com.github.d4nj1.tlpui
+    com.github.hugolabe.Wike
+    com.github.huluti.Curtail
+    com.github.jeromerobert.pdfarranger
+    com.github.jkotra.eovpn
+    com.github.k4zmu2a.spacecadetpinball
+    com.github.marhkb.Pods
+    com.github.marktext.marktext
+    com.github.mtkennerly.ludusavi
+    com.github.qarmin.czkawka
+    com.github.tenderowl.frog
+    com.github.zocker_160.SyncThingy
+    com.google.ChromeDev
+    com.indomitusgroup.indipdf
+    com.keepsolid.VpnUnlimited
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -600,6 +619,25 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             com.feaneron.Boatswain) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             com.fightcade.Fightcade) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             com.freerdp.FreeRDP) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.geeks3d.furmark) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.github.KRTirtho.Spotube) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.github.Matoking.protontricks) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.github.Rosalie241.RMG) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.github.d4nj1.tlpui) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.github.hugolabe.Wike) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.github.huluti.Curtail) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.github.jeromerobert.pdfarranger) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.github.jkotra.eovpn) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.github.k4zmu2a.spacecadetpinball) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.github.marhkb.Pods) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.github.marktext.marktext) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.github.mtkennerly.ludusavi) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.github.qarmin.czkawka) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.github.tenderowl.frog) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.github.zocker_160.SyncThingy) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.google.ChromeDev) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.indomitusgroup.indipdf) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.keepsolid.VpnUnlimited) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
