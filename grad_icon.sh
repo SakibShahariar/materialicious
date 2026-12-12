@@ -429,7 +429,6 @@ duotone_icons=(
     dosbox
     duckstation
     elisa
-    eog
     etcher
     falkon
     filezilla
@@ -662,7 +661,6 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             dosbox)              flags="linear";;
             duckstation)         flags="linear";;
             elisa)               flags="linear";;
-            eog)                 flags="linear";;
             etcher)              flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             falkon)              flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             filezilla)           flags="linear";;
