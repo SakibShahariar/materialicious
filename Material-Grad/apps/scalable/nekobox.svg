@@ -1,26 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
   <!-- box back flaps -->
-  <path d="M18 70 4 54l30-6 12 22z" fill="#a17534"/>
-  <path d="M110 70 124 54 94 48l-12 22z" fill="#a67836"/>
+  <path d="M18 70 4 54l30-6 12 22z" fill="#864997"/>
+  <path d="M110 70 124 54 94 48l-12 22z" fill="#8a4d9c"/>
   <!-- ears -->
-  <path d="M34 38 24 8l32 20z" fill="#e3a958"/>
-  <path d="M88 28 114 8l-10 24z" fill="#e3a958"/>
+  <path d="M34 38 24 8l32 20z" fill="#d594e4"/>
+  <path d="M88 28 114 8l-10 24z" fill="#d594e4"/>
   <!-- face -->
-  <circle cx="64" cy="50" r="26" fill="#886025"/>
+  <circle cx="64" cy="50" r="26" fill="#4e1461"/>
   <!-- hair -->
-  <path d="M38 46c0-18 11-30 26-30s26 12 26 30c-8-9-16-12-26-12s-18 3-26 12z" fill="#946a2c"/>
-  <path d="M36 44c-2 12 0 22 6 28l8-8-6-20z" fill="#9c7031"/>
-  <circle cx="99" cy="52" r="10" fill="#986d2e"/>
-  <path d="M44 30l7 14M58 24l4 16M76 25l-5 15" fill="none" stroke="#8a6227" stroke-width="3" stroke-linecap="round"/>
+  <path d="M38 46c0-18 11-30 26-30s26 12 26 30c-8-9-16-12-26-12s-18 3-26 12z" fill="#733785"/>
+  <path d="M36 44c-2 12 0 22 6 28l8-8-6-20z" fill="#804391"/>
+  <circle cx="99" cy="52" r="10" fill="#793d8b"/>
+  <path d="M44 30l7 14M58 24l4 16M76 25l-5 15" fill="none" stroke="#5a206d" stroke-width="3" stroke-linecap="round"/>
   <!-- eyes and blush -->
-  <ellipse cx="52" cy="53" rx="5" ry="7" fill="#e8ad5b"/>
-  <ellipse cx="76" cy="53" rx="5" ry="7" fill="#e8ad5b"/>
-  <circle cx="46" cy="62" r="3" fill="#8e6529"/>
-  <circle cx="82" cy="62" r="3" fill="#8e6529"/>
-  <path d="M59 66q5 4 10 0" fill="none" stroke="#c99449" stroke-width="2" stroke-linecap="round"/>
+  <ellipse cx="52" cy="53" rx="5" ry="7" fill="#e9a7f7"/>
+  <ellipse cx="76" cy="53" rx="5" ry="7" fill="#e9a7f7"/>
+  <circle cx="46" cy="62" r="3" fill="#672c79"/>
+  <circle cx="82" cy="62" r="3" fill="#672c79"/>
+  <path d="M59 66q5 4 10 0" fill="none" stroke="#ab6cbb" stroke-width="2" stroke-linecap="round"/>
   <!-- box front -->
-  <rect x="18" y="68" width="92" height="46" rx="4" fill="#ae7e3a"/>
-  <path d="M64 68v46" fill="none" stroke="#d49c50" stroke-width="2"/>
-  <path d="M96 88l4-6 4 6-4 4z" fill="#c99449"/>
+  <rect x="18" y="68" width="92" height="46" rx="4" fill="#9255a3"/>
+  <path d="M64 68v46" fill="none" stroke="#b778c7" stroke-width="2"/>
+  <path d="M96 88l4-6 4 6-4 4z" fill="#ab6cbb"/>
 </svg>

@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#fabb65">
- <g transform="translate(64 64) scale(4.92308) translate(-15.98438 -15.98438)" style="color:#fabb65">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#f1afff">
+ <g transform="translate(64 64) scale(4.92308) translate(-15.98438 -15.98438)" style="color:#f1afff">
 
     <style type="text/css" id="current-color-scheme">
       .ColorScheme-Text {
-        color:#fabb65;
+        color:#f1afff;
       }
       </style>
     <g id="akonadi" transform="translate(-22,0)">
