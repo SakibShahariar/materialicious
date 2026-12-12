@@ -222,3 +222,15 @@ Remaining minor: `gnome-control-center` (faint tools), `ABDownloadManager` (fain
 - All other appended icons (Gradia, Muse, Sonora, Builder, GTK demo apps,
   kisskh webapp, PrintEditor4, NodeEditor, Valent) judged OK: primary base,
   shapes defined at grid size.
+
+## Final verification (2026-12-12)
+
+- Registered duotones: 290 (159 original + artwork conversions in batches).
+- Primary-based dominance: 254/290 icons have a primary-dominant base color;
+  the remainder are mid-toned bodies (dominant pixel between endpoints),
+  checked individually in GUI feedback rounds.
+- Off-palette artwork remaining in Grad apps/scalable: 15 files, all
+  intentional keeps whose regenerated variants were worse (dbeaver, evince,
+  jupyter, kleopatra, kopete, octave, okular, Cheese, Evolution, Lollypop,
+  gedit, pcsx2, remmina, zotero, eog-duplicate).
+- Stale palette hexes (previous primaries) remaining in apps/scalable: 0.
