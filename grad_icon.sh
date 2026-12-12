@@ -385,7 +385,6 @@ duotone_icons=(
     app.ytmdesktop.ytmdesktop
     ardour
     at.vintagestory.VintageStory
-    ca.desrt.dconf-editor.Devel
     cc.arduino.IDE2
     ch.openboard.OpenBoard
     chat.simplex.simplex
@@ -658,9 +657,9 @@ org.gnome.Characters) flags="max-t 0.82";;
             ai.jan.Jan)          flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             ai.lmstudio.lm-studio) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             ai.opencode.opencode) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
-            amarok)              flags="min-t 0.45 max-t 0.95";;
+            amarok)              flags="linear";;
             anki)                flags="piecewise 0.0:0.92,0.3:0.80,0.5:0.55,0.75:0.30,1.0:0.10";;
-            anydesk)             flags="piecewise 0.0:0.92,0.3:0.80,0.5:0.55,0.75:0.30,1.0:0.10";;
+            anydesk)             flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             app.comaps.comaps)   flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             app.drey.Biblioteca) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             app.drey.EarTag)     flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
@@ -673,7 +672,6 @@ org.gnome.Characters) flags="max-t 0.82";;
             app.ytmdesktop.ytmdesktop) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             ardour)              flags="min-t 0.45 max-t 0.95";;
             at.vintagestory.VintageStory) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
-            ca.desrt.dconf-editor.Devel) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             cc.arduino.IDE2)     flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             ch.openboard.OpenBoard) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             chat.simplex.simplex) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
