@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 144 144" width="128" height="128">
-<path d="M10 48 L64 36 L64 110 L10 100 Z" fill="#be785d"/>
-<path d="M118 48 L64 36 L64 110 L118 100 Z" fill="#be785d"/>
-<path d="M14 44 L64 33 L64 104 L14 94 Z" fill="#efa68b"/>
-<path d="M114 44 L64 33 L64 104 L114 94 Z" fill="#eaa287"/>
-<rect x="22" y="58" width="30" height="5" rx="2.5" fill="#d0896e"/>
-<rect x="22" y="70" width="30" height="5" rx="2.5" fill="#d0896e"/>
-<rect x="22" y="82" width="22" height="5" rx="2.5" fill="#d0896e"/>
-<rect x="76" y="58" width="30" height="5" rx="2.5" fill="#d0896e"/>
-<rect x="76" y="70" width="30" height="5" rx="2.5" fill="#d0896e"/>
-<rect x="76" y="82" width="22" height="5" rx="2.5" fill="#d0896e"/>
-<circle cx="64" cy="40" r="29" fill="#a35e43"/>
-<ellipse cx="52" cy="34" rx="12" ry="7" fill="#d0896e"/>
-<ellipse cx="76" cy="48" rx="10" ry="6" fill="#d0896e"/>
-<circle cx="70" cy="60" r="4" fill="#d0896e"/>
+<path d="M10 48 L64 36 L64 110 L10 100 Z" fill="#709091"/>
+<path d="M118 48 L64 36 L64 110 L118 100 Z" fill="#709091"/>
+<path d="M14 44 L64 33 L64 104 L14 94 Z" fill="#9dbebf"/>
+<path d="M114 44 L64 33 L64 104 L114 94 Z" fill="#99babb"/>
+<rect x="22" y="58" width="30" height="5" rx="2.5" fill="#81a2a3"/>
+<rect x="22" y="70" width="30" height="5" rx="2.5" fill="#81a2a3"/>
+<rect x="22" y="82" width="22" height="5" rx="2.5" fill="#81a2a3"/>
+<rect x="76" y="58" width="30" height="5" rx="2.5" fill="#81a2a3"/>
+<rect x="76" y="70" width="30" height="5" rx="2.5" fill="#81a2a3"/>
+<rect x="76" y="82" width="22" height="5" rx="2.5" fill="#81a2a3"/>
+<circle cx="64" cy="40" r="29" fill="#577879"/>
+<ellipse cx="52" cy="34" rx="12" ry="7" fill="#81a2a3"/>
+<ellipse cx="76" cy="48" rx="10" ry="6" fill="#81a2a3"/>
+<circle cx="70" cy="60" r="4" fill="#81a2a3"/>
 </svg>
