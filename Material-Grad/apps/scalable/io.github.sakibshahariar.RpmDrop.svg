@@ -14,8 +14,8 @@
       <stop offset="1" stop-color="#4e6f70"/>
     </linearGradient>
     <linearGradient id="arrowGrad" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#4f6f70"/>
-      <stop offset="1" stop-color="#7d9e9f"/>
+      <stop offset="0" stop-color="#4e6f70"/>
+      <stop offset="1" stop-color="#4e6f70"/>
     </linearGradient>
     <filter id="drop" x="-40%" y="-40%" width="180%" height="180%">
       <feDropShadow dx="0" dy="2.5" stdDeviation="2.5" flood-color="#0c2340" flood-opacity="0.35"/>
