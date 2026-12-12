@@ -1,9 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128"><defs><linearGradient id="shadeGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.75"/><stop offset="0.5" stop-color="#808080" stop-opacity="0.35"/><stop offset="1" stop-color="#000000" stop-opacity="0.65"/></linearGradient></defs><g transform="translate(64 64) scale(1.06306) translate(-65.5 -67.9375)"><g transform="translate(10 10)"><g transform="translate(0.000000,108.000000) scale(0.100000,-0.100000)"><path d="M261 974 c-20 -26 -21 -38 -21 -366 l0 -339 25 -24 24 -25 341 0 341
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128"><g transform="translate(64 64) scale(1.06306) translate(-65.5 -67.9375)"><g transform="translate(10 10)"><g transform="translate(0.000000,108.000000) scale(0.100000,-0.100000)"><path d="M261 974 c-20 -26 -21 -38 -21 -366 l0 -339 25 -24 24 -25 341 0 341
 0 24 25 25 24 0 341 0 341 -25 24 -24 25 -345 0 -345 0 -20 -26z m639 -364 l0
 -270 -270 0 -270 0 0 270 0 270 270 0 270 0 0 -270z" fill="#cfbfee"/><path d="M17 572 c-15 -16 -17 -50 -17 -273 0 -214 2 -258 16 -277 l15 -22
 524 0 c574 0 555 -2 555 59 0 60 10 59 -512 67 l-478 7 0 213 c0 209 0 213
--22 228 -30 21 -61 20 -81 -2z" fill="#cfbfee"/></g></g></g><g fill="url(#shadeGrad)"><g transform="translate(64 64) scale(1.06306) translate(-65.5 -67.9375)"><g transform="translate(10 10)"><g transform="translate(0.000000,108.000000) scale(0.100000,-0.100000)"><path d="M261 974 c-20 -26 -21 -38 -21 -366 l0 -339 25 -24 24 -25 341 0 341
-0 24 25 25 24 0 341 0 341 -25 24 -24 25 -345 0 -345 0 -20 -26z m639 -364 l0
--270 -270 0 -270 0 0 270 0 270 270 0 270 0 0 -270z"/><path d="M17 572 c-15 -16 -17 -50 -17 -273 0 -214 2 -258 16 -277 l15 -22
-524 0 c574 0 555 -2 555 59 0 60 10 59 -512 67 l-478 7 0 213 c0 209 0 213
--22 228 -30 21 -61 20 -81 -2z"/></g></g></g></g></svg>
+-22 228 -30 21 -61 20 -81 -2z" fill="#cfbfee"/></g></g></g><circle cx="51.2" cy="51.2" r="5.8" fill="#ffffff"/><circle cx="76.8" cy="51.2" r="5.8" fill="#ffffff"/><circle cx="51.2" cy="76.8" r="5.8" fill="#ffffff"/><circle cx="76.8" cy="76.8" r="5.8" fill="#ffffff"/><circle cx="17.9" cy="12.8" r="5.1" fill="#ff8fc7"/><circle cx="17.9" cy="35.8" r="5.1" fill="#ff8fc7"/></svg>
