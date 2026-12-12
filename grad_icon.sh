@@ -385,6 +385,25 @@ duotone_icons=(
     app.ytmdesktop.ytmdesktop
     ardour
     at.vintagestory.VintageStory
+    ca.desrt.dconf-editor.Devel
+    cc.arduino.IDE2
+    ch.openboard.OpenBoard
+    chat.simplex.simplex
+    chromium
+    cinny
+    clementine
+    clion
+    com.adamcake.Bolt
+    com.adobe.Reader
+    com.atlauncher.ATLauncher
+    com.bilingify.readest
+    com.calibre_ebook.calibre
+    com.cassidyjames.clairvoyant
+    com.collaboraoffice.Office
+    com.dosbox_x.DOSBox-X
+    com.feaneron.Boatswain
+    com.fightcade.Fightcade
+    com.freerdp.FreeRDP
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -562,6 +581,25 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             app.ytmdesktop.ytmdesktop) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             ardour)              flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             at.vintagestory.VintageStory) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            ca.desrt.dconf-editor.Devel) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            cc.arduino.IDE2)     flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            ch.openboard.OpenBoard) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            chat.simplex.simplex) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            chromium)            flags="linear";;
+            cinny)               flags="linear";;
+            clementine)          flags="linear";;
+            clion)               flags="linear";;
+            com.adamcake.Bolt)   flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.adobe.Reader)    flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.atlauncher.ATLauncher) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.bilingify.readest) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.calibre_ebook.calibre) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.cassidyjames.clairvoyant) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.collaboraoffice.Office) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.dosbox_x.DOSBox-X) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.feaneron.Boatswain) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.fightcade.Fightcade) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            com.freerdp.FreeRDP) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
