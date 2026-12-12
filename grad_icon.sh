@@ -366,6 +366,25 @@ duotone_icons=(
     io.gitlab.ilshat_apps.manuscript
     io.github.tommkotzu.Mako
     ca.andyholmes.Valent
+    abiword
+    ai.jan.Jan
+    ai.lmstudio.lm-studio
+    ai.opencode.opencode
+    amarok
+    anki
+    anydesk
+    app.comaps.comaps
+    app.drey.Biblioteca
+    app.drey.EarTag
+    app.drey.Elastic
+    app.organicmaps.desktop
+    app.polychromatic.controller
+    app.twintaillauncher.ttl
+    app.xemu.xemu
+    app.xmcl.voxelum
+    app.ytmdesktop.ytmdesktop
+    ardour
+    at.vintagestory.VintageStory
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -524,6 +543,25 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             org.fedoraproject.MediaWriter) flags="linear";;
             lutris)              flags="linear";;
             dev.boxxy.BoxxyTerminal) flags="linear";;
+            abiword)             flags="linear";;
+            ai.jan.Jan)          flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            ai.lmstudio.lm-studio) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            ai.opencode.opencode) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            amarok)              flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            anki)                flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            anydesk)             flags="linear";;
+            app.comaps.comaps)   flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            app.drey.Biblioteca) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            app.drey.EarTag)     flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            app.drey.Elastic)    flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            app.organicmaps.desktop) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            app.polychromatic.controller) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            app.twintaillauncher.ttl) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            app.xemu.xemu)       flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            app.xmcl.voxelum)    flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            app.ytmdesktop.ytmdesktop) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            ardour)              flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            at.vintagestory.VintageStory) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
