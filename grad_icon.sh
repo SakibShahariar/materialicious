@@ -423,6 +423,24 @@ duotone_icons=(
     com.google.ChromeDev
     com.indomitusgroup.indipdf
     com.keepsolid.VpnUnlimited
+    datagrip
+    dino
+    dolphin-emu
+    dosbox
+    duckstation
+    elisa
+    eog
+    etcher
+    falkon
+    filezilla
+    geany
+    gnumeric
+    goland
+    gthumb
+    gufw
+    gwenview
+    heroic
+    insomnia
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -638,6 +656,24 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             com.google.ChromeDev) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             com.indomitusgroup.indipdf) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             com.keepsolid.VpnUnlimited) flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            datagrip)            flags="linear";;
+            dino)                flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            dolphin-emu)         flags="linear";;
+            dosbox)              flags="linear";;
+            duckstation)         flags="linear";;
+            elisa)               flags="linear";;
+            eog)                 flags="linear";;
+            etcher)              flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            falkon)              flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            filezilla)           flags="linear";;
+            geany)               flags="linear";;
+            gnumeric)            flags="linear";;
+            goland)              flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            gthumb)              flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            gufw)                flags="linear";;
+            gwenview)            flags="linear";;
+            heroic)              flags="linear";;
+            insomnia)            flags="linear";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
