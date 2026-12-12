@@ -379,8 +379,8 @@ if [[ "$need_sweep" == "1" ]]; then
         # Per-icon ramp tweaks (mostly tone floors / inverse ramps decided by eye),
         # written in --jobs flag syntax (whitespace-separated per source line).
         case "$icon" in
-            com.mattjakeman.ExtensionManager) flags="min-t 0.08 max-t 0.65";;
-            io.github.SakibShahariar.CoprHub) flags="min-t 0.08 max-t 0.65";;
+            com.mattjakeman.ExtensionManager) flags="linear";;
+            io.github.SakibShahariar.CoprHub) flags="linear";;
             org.gnome.Maps) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             org.gnome.Papers) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             vlc) flags="linear";;
@@ -431,7 +431,7 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             org.freedesktop.MalcontentControl) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             org.gnome.BrowserConnector) flags="min-t 0.08 max-t 0.65";;
             org.gnome.Evolution-alarm-notify) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
-            org.gnome.Tecla) flags="min-t 0.08 max-t 0.65";;
+            org.gnome.Tecla) flags="linear";;
             rygel) flags="min-t 0.05 max-t 0.85";;
             gimp) flags="linear";;
             darktable) flags="linear";;
@@ -472,20 +472,20 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             aircrack-ng) flags="linear";;
             intellij-idea) flags="linear";;
             helix) flags="min-t 0.08 max-t 0.65";;
-            deluge) flags="min-t 0.08 max-t 0.65";;
+            deluge) flags="linear";;
             code-oss) flags="min-t 0.08 max-t 0.65";;
             metasploit) flags="min-t 0.08 max-t 0.65";;
             nmap) flags="min-t 0.08 max-t 0.65";;
             keepassxc) flags="min-t 0.08 max-t 0.65";;
-            scummvm) flags="min-t 0.08 max-t 0.65";;
+            scummvm) flags="linear";;
             sweethome3d) flags="piecewise 0.0:0.08,0.5:0.45,1.0:0.85";;
             godot) flags="min-t 0.08 max-t 0.65";;
             it.mijorus.gearlever) flags="piecewise 0.30:0.85,0.55:0.55,0.85:0.05";;
-            com.belmoussaoui.Obfuscate) flags="piecewise 0.0:0.85,0.5:0.5,1.0:0.08";;
+            com.belmoussaoui.Obfuscate) flags="linear";;
             org.gnome.baobab) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             libreoffice-math) flags="linear";;
             utilities-terminal) flags="min-t 0.08 max-t 0.65";;
-            org.kde.optiimage) flags="min-t 0.08 max-t 0.65";;
+            org.kde.optiimage) flags="linear";;
             nekobox) flags="min-t 0.08 max-t 0.65";;
             dialog-password) flags="min-t 0.08 max-t 0.65";;
             org.gnome.Calculator) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
@@ -520,6 +520,9 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             ca.andyholmes.Valent)flags="linear";;
             org.gnome.Nautilus)  flags="linear";;
             io.github.sakibshahariar.RpmDrop)flags="linear";;
+            org.gnome.SimpleScan) flags="linear";;
+            org.fedoraproject.MediaWriter) flags="linear";;
+            lutris)              flags="linear";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
