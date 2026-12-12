@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#f1afff">
- <g transform="translate(64 64) scale(7.87487) translate(-7.49219 -7.49219)" style="color:#f1afff">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#b3c5ff">
+ <g transform="translate(64 64) scale(7.87487) translate(-7.49219 -7.49219)" style="color:#b3c5ff">
 
  <defs>
   <style id="current-color-scheme" type="text/css">
-   .ColorScheme-Text { color:#f1afff; } .ColorScheme-Highlight { color:#f1afff; } .ColorScheme-NeutralText { color:#f1afff; } .ColorScheme-PositiveText { color:#f1afff; } .ColorScheme-NegativeText { color:#f1afff; }
+   .ColorScheme-Text { color:#b3c5ff; } .ColorScheme-Highlight { color:#b3c5ff; } .ColorScheme-NeutralText { color:#b3c5ff; } .ColorScheme-PositiveText { color:#b3c5ff; } .ColorScheme-NegativeText { color:#b3c5ff; }
   </style>
  </defs>
  <path style="opacity:.35;fill:none" d="M 0.5,1 H 6.5 C 6.777,1 7,1.223 7,1.5 V 6.5 C 7,6.777 6.777,7 6.5,7 H 0.5 C 0.223,7 0,6.777 0,6.5 V 1.5 C 0,1.223 0.223,1 0.5,1 Z"/>

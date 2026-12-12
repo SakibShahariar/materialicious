@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" style="color:#f1afff">
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" style="color:#b3c5ff">
     <defs id="defs1">
         <style id="current-color-scheme" type="text/css">
         .ColorScheme-Text {
-            color:#f1afff;
+            color:#b3c5ff;
         }
         .ColorScheme-Background {
-            color:#f1afff;
+            color:#b3c5ff;
         }
         .ColorScheme-PositiveText {
-            color:#f1afff;
+            color:#b3c5ff;
         }
         .ColorScheme-NeutralText {
-            color:#f1afff;
+            color:#b3c5ff;
         }
         .ColorScheme-NegativeText {
-            color:#f1afff;
+            color:#b3c5ff;
         }
         </style>
     </defs>
