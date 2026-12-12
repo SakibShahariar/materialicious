@@ -1,17 +1,17 @@
 <svg width="64" height="64" version="1.1" xmlns="http://www.w3.org/2000/svg">
- <path d="m4 33v6h8v22h48v-6h-8v-22h-28z" style="opacity:.2" fill="#c7b8e6"/>
- <path d="m4 32v6h8v22h6v-22h6v-6z" style="fill:#9182ad"/>
- <path d="m18 38v22h14v-28h-8v6z" style="fill:#a596c2"/>
- <path d="m32 32v28h14v-28z" style="fill:#b9aad7"/>
- <path d="m46 32v28h14v-6h-8v-22z" style="fill:#c7b8e6"/>
- <path d="m4 5v28h56v-7l-7-7 7-7v-7h-36z" style="opacity:.2" fill="#c7b8e6"/>
- <path d="m4 32h20v-28h-20z" style="fill:#61547c"/>
- <path d="m24 32h11v-7h11v-21h-22z" style="fill:#7b6d96"/>
- <path d="m35 25v7h25v-7l-7-7 7-7v-7h-14v21z" style="fill:#9283ae"/>
- <path d="m12 11v11h3v-11zm22 0v11h3v-11zm-22 14v8h3v-8z" style="opacity:.2" fill="#c7b8e6"/>
- <path d="m12 10v11h3v-11zm22 0v11h3v-11zm-22 14v8h3v-8z" style="fill:#362a4f"/>
- <path d="m24 41v12h3v-12h-3zm14 0v12h3v-12h-3z" style="opacity:.2" fill="#c7b8e6"/>
- <rect x="24" y="40" width="3" height="12" style="fill:#362a4f"/>
- <rect x="38" y="40" width="3" height="12" style="fill:#362a4f"/>
- <path d="m4 4v1h20 22 14v-1h-14-22-20zm49.5 14.5-0.5 0.5 7 7v-1l-6.5-6.5z" style="fill:#362a4f;opacity:.2"/>
+ <path d="m4 33v6h8v22h48v-6h-8v-22h-28z" style="opacity:.2" fill="#f7ad92"/>
+ <path d="m4 32v6h8v22h6v-22h6v-6z" style="fill:#bc765b"/>
+ <path d="m18 38v22h14v-28h-8v6z" style="fill:#d28a6f"/>
+ <path d="m32 32v28h14v-28z" style="fill:#e89f84"/>
+ <path d="m46 32v28h14v-6h-8v-22z" style="fill:#f7ad92"/>
+ <path d="m4 5v28h56v-7l-7-7 7-7v-7h-36z" style="opacity:.2" fill="#f7ad92"/>
+ <path d="m4 32h20v-28h-20z" style="fill:#89472c"/>
+ <path d="m24 32h11v-7h11v-21h-22z" style="fill:#a56045"/>
+ <path d="m35 25v7h25v-7l-7-7 7-7v-7h-14v21z" style="fill:#bd775c"/>
+ <path d="m12 11v11h3v-11zm22 0v11h3v-11zm-22 14v8h3v-8z" style="opacity:.2" fill="#f7ad92"/>
+ <path d="m12 10v11h3v-11zm22 0v11h3v-11zm-22 14v8h3v-8z" style="fill:#5b1b00"/>
+ <path d="m24 41v12h3v-12h-3zm14 0v12h3v-12h-3z" style="opacity:.2" fill="#f7ad92"/>
+ <rect x="24" y="40" width="3" height="12" style="fill:#5b1b00"/>
+ <rect x="38" y="40" width="3" height="12" style="fill:#5b1b00"/>
+ <path d="m4 4v1h20 22 14v-1h-14-22-20zm49.5 14.5-0.5 0.5 7 7v-1l-6.5-6.5z" style="fill:#5b1b00;opacity:.2"/>
 </svg>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="-1.28 -1.28 18.56 18.56"><defs><linearGradient id="shadeGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c0b0de" stop-opacity="0.9"/><stop offset="0.5" stop-color="#7f719b" stop-opacity="0.5"/><stop offset="1" stop-color="#3d3157" stop-opacity="0.85"/></linearGradient></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="-1.28 -1.28 18.56 18.56"><defs><linearGradient id="shadeGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efa68b" stop-opacity="0.9"/><stop offset="0.5" stop-color="#a96449" stop-opacity="0.5"/><stop offset="1" stop-color="#632207" stop-opacity="0.85"/></linearGradient></defs>
 <g transform="translate(0.500000 15.516026) scale(0.001603 -0.001603)">
-    <path style="fill:#a293bf;paint-order:fill markers stroke" d="M900 9350 c-153 -33 -261 -78 -396 -165 -266 -173 -452 -471 -494
+    <path style="fill:#cf886d;paint-order:fill markers stroke" d="M900 9350 c-153 -33 -261 -78 -396 -165 -266 -173 -452 -471 -494
 -795 -6 -47 -9 -977 -10 -2455 0 -2614 -3 -2479 60 -2668 55 -164 138 -298
 263 -426 215 -221 505 -341 830 -341 l97 0 0 -97 c0 -256 78 -505 216 -690
 189 -252 467 -415 774 -453 70 -8 723 -10 2510 -8 2207 4 2421 5 2480 20 447
