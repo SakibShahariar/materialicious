@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="-15.36 -15.36 158.72 158.72"><defs><linearGradient id="shadeGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#efa68b" stop-opacity="0.75"/><stop offset="0.5" stop-color="#a96449" stop-opacity="0.35"/><stop offset="1" stop-color="#632207" stop-opacity="0.65"/></linearGradient></defs><g transform="translate(64 64) scale(1.34282) translate(-63.9375 -63.9375)"><g transform="translate(20 8)"><g transform="translate(0.000000,112.000000) scale(0.100000,-0.100000)"><path d="M22 1097 l-22 -23 0 -515 0 -516 23 -21 c23 -22 26 -22 418 -22 l396
-0 21 23 22 23 0 515 0 516 -23 21 c-23 22 -26 22 -418 22 l-396 0 -21 -23z
-m98 -808 c0 -134 -6 -129 160 -129 165 0 160 -4 160 119 0 74 2 81 20 81 19 0
-20 -7 20 -101 0 -143 -4 -139 140 -139 108 0 120 2 130 19 5 11 10 69 10 130
-0 104 1 111 20 111 19 0 20 -7 20 -138 0 -94 -4 -142 -12 -150 -17 -17 -679
--17 -696 0 -8 8 -12 56 -12 150 0 131 1 138 20 138 19 0 20 -7 20 -91z" fill="#cf886d"/></g></g></g><g fill="url(#shadeGrad)"><g transform="translate(64 64) scale(1.34282) translate(-63.9375 -63.9375)"><g transform="translate(20 8)"><g transform="translate(0.000000,112.000000) scale(0.100000,-0.100000)"><path d="M22 1097 l-22 -23 0 -515 0 -516 23 -21 c23 -22 26 -22 418 -22 l396
-0 21 23 22 23 0 515 0 516 -23 21 c-23 22 -26 22 -418 22 l-396 0 -21 -23z
-m98 -808 c0 -134 -6 -129 160 -129 165 0 160 -4 160 119 0 74 2 81 20 81 19 0
-20 -7 20 -101 0 -143 -4 -139 140 -139 108 0 120 2 130 19 5 11 10 69 10 130
-0 104 1 111 20 111 19 0 20 -7 20 -138 0 -94 -4 -142 -12 -150 -17 -17 -679
--17 -696 0 -8 8 -12 56 -12 150 0 131 1 138 20 138 19 0 20 -7 20 -91z"/></g></g></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 144 144" width="128" height="128">
+<rect x="26" y="14" width="76" height="100" rx="8" fill="#c17b60"/>
+<rect x="26" y="14" width="76" height="22" rx="8" fill="#eaa186"/>
+<rect x="36" y="42" width="56" height="24" fill="#a56045"/>
+<rect x="36" y="48" width="56" height="3" fill="#702f14"/>
+<rect x="36" y="55" width="56" height="3" fill="#702f14"/>
+<rect x="36" y="62" width="56" height="3" fill="#702f14"/>
+<rect x="36" y="76" width="56" height="30" fill="#723116"/>
+<rect x="40" y="82" width="20" height="20" fill="#b26d52"/>
+<rect x="68" y="82" width="20" height="20" fill="#c07a5f"/>
+<rect x="56" y="70" width="16" height="4" rx="2" fill="#6b2a0f"/>
+</svg>
