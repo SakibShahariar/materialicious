@@ -455,6 +455,18 @@ duotone_icons=(
     nheko
     nvim
     obs
+    org.gnome.Console
+    org.gnome.Epiphany
+    org.gnome.Music
+    org.gnome.SoundRecorder
+    org.gnome.Totem
+    phpstorm
+    pidgin
+    pitivi
+    plex
+    postman
+    protonmail
+    revolt
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -702,6 +714,18 @@ org.gnome.Characters) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:
             nheko)               flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
             nvim)                flags="linear";;
             obs)                 flags="linear";;
+            org.gnome.Console)   flags="linear";;
+            org.gnome.Epiphany)  flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            org.gnome.Music)     flags="linear";;
+            org.gnome.SoundRecorder) flags="linear";;
+            org.gnome.Totem)     flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            phpstorm)            flags="linear";;
+            pidgin)              flags="linear";;
+            pitivi)              flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            plex)                flags="linear";;
+            postman)             flags="linear";;
+            protonmail)          flags="piecewise 0.0:0.95,0.25:0.72,0.5:0.50,0.75:0.28,1.0:0.05";;
+            revolt)              flags="linear";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
