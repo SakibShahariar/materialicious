@@ -4,10 +4,10 @@
         color:#333333;
       }
       .ColorScheme-Background{
-        color:#002b74;
+        color:#362a4f;
       }
       .ColorScheme-Highlight {
-        color:#b3c5ff;
+        color:#cfbfee;
       }</style>
  </defs>
  <rect class="ColorScheme-Highlight" transform="rotate(90)" x="13" y="-37" width="38" height="10" ry="2" fill="currentColor"/>
