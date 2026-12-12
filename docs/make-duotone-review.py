@@ -8,7 +8,7 @@ Run from the repository root after regenerating icons:
 The page embeds one card per registered duotone (from grad_icon.sh),
 each with the icon rendered live from Material-Grad/, its current
 grad_icon.sh tune, luminance metrics, and per-issue checkboxes
-(too-dark / washed / shape / off-palette) plus a free-text note.
+(too-dark / washed / shape / not-an-icon) plus a free-text note.
 Selections persist in localStorage and can be exported as JSON
 (duotone-feedback.json) for an agent/human to work through.
 Page colors follow the current Matugen palette
@@ -196,7 +196,7 @@ TEMPLATE = r"""<!DOCTYPE html>
     <button class="chip" data-filter="too-dark">Too dark</button>
     <button class="chip" data-filter="washed">Washed</button>
     <button class="chip" data-filter="shape">Shape undefined</button>
-    <button class="chip" data-filter="off-palette">Off-palette</button>
+    <button class="chip" data-filter="not-an-icon">Not an icon</button>
     <button class="chip" data-filter="perfect">✓ Perfect</button>
     <span id="stats"></span>
   </div>
@@ -215,16 +215,18 @@ Audit column shows the last automated audit verdict per icon (see <code>docs/duo
 <div id="toast"></div>
 <script>
 const ICONS = /*__DATA__*/;
-const ISSUES = [["too-dark","Too dark"],["washed","Washed"],["shape","Shape undefined"],["off-palette","Off-palette"]];
+const ISSUES = [["too-dark","Too dark"],["washed","Washed"],["shape","Shape undefined"],["not-an-icon","Doesn't look like icon"]];
 const KEY = "duotone-review-v1";
 let state = {};
 try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch(e) { state = {}; }
 function save() { localStorage.setItem(KEY, JSON.stringify(state)); }
 function entry(name) { return state[name] || {issues:[], note:"", perfect:false}; }
 function auditFlags(name) { const c = ICONS.find(i=>i.name===name); return c ? c.prefill : []; }
+const ISSUE_KEYS = ISSUES.map(i => i[0]);
 function ensure(name) {
   if (!state[name]) state[name] = {issues:auditFlags(name).slice(), note:"", perfect:false};
   if (state[name].perfect === undefined) state[name].perfect = false;
+  state[name].issues = (state[name].issues || []).filter(x => ISSUE_KEYS.includes(x));
   return state[name];
 }
 ICONS.forEach(c => ensure(c.name));
@@ -240,7 +242,7 @@ function render(filter="all", q="") {
     if (filter === "flagged" && !flagged) continue;
     if (filter === "unflagged" && flagged && !e.perfect) continue;
     if (filter === "perfect" && !e.perfect) continue;
-    if (["too-dark","washed","shape","off-palette"].includes(filter) && !e.issues.includes(filter)) continue;
+    if (["too-dark","washed","shape","not-an-icon"].includes(filter) && !e.issues.includes(filter)) continue;
     if (q && !c.name.toLowerCase().includes(q)) continue;
     shown++;
     const card = document.createElement("div");
