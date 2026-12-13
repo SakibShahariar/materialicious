@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 144 144" width="128" height="128">
-<rect x="22" y="100" width="84" height="20" rx="4" fill="#b0b5d5"/>
-<polygon points="58,100 70,100 64,113" fill="#777c99"/>
-<rect x="14" y="84" width="100" height="13" rx="4" fill="#a7accc"/>
-<rect x="58" y="60" width="12" height="26" fill="#717694"/>
-<rect x="18" y="44" width="92" height="16" rx="4" fill="#a7accc"/>
-<line x1="64" y1="32" x2="40" y2="12" stroke="#9fa4c4" stroke-width="6" stroke-linecap="round"/>
-<line x1="64" y1="32" x2="88" y2="12" stroke="#9fa4c4" stroke-width="6" stroke-linecap="round"/>
-<line x1="64" y1="32" x2="42" y2="50" stroke="#9fa4c4" stroke-width="6" stroke-linecap="round"/>
-<line x1="64" y1="32" x2="86" y2="50" stroke="#9fa4c4" stroke-width="6" stroke-linecap="round"/>
-<circle cx="40" cy="12" r="5" fill="#8e93b2"/><circle cx="88" cy="12" r="5" fill="#8e93b2"/>
-<circle cx="42" cy="50" r="5" fill="#8e93b2"/><circle cx="86" cy="50" r="5" fill="#8e93b2"/>
-<circle cx="64" cy="32" r="11" fill="#8e93b2"/>
+<rect x="22" y="100" width="84" height="20" rx="4" fill="#98c18a"/>
+<polygon points="58,100 70,100 64,113" fill="#608756"/>
+<rect x="14" y="84" width="100" height="13" rx="4" fill="#8fb882"/>
+<rect x="58" y="60" width="12" height="26" fill="#5a8151"/>
+<rect x="18" y="44" width="92" height="16" rx="4" fill="#8fb882"/>
+<line x1="64" y1="32" x2="40" y2="12" stroke="#88b07b" stroke-width="6" stroke-linecap="round"/>
+<line x1="64" y1="32" x2="88" y2="12" stroke="#88b07b" stroke-width="6" stroke-linecap="round"/>
+<line x1="64" y1="32" x2="42" y2="50" stroke="#88b07b" stroke-width="6" stroke-linecap="round"/>
+<line x1="64" y1="32" x2="86" y2="50" stroke="#88b07b" stroke-width="6" stroke-linecap="round"/>
+<circle cx="40" cy="12" r="5" fill="#779f6b"/><circle cx="88" cy="12" r="5" fill="#779f6b"/>
+<circle cx="42" cy="50" r="5" fill="#779f6b"/><circle cx="86" cy="50" r="5" fill="#779f6b"/>
+<circle cx="64" cy="32" r="11" fill="#779f6b"/>
 </svg>
