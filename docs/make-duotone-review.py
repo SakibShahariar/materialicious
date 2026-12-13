@@ -58,30 +58,30 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
-# GUI scope: newest conversion batch (first 100 of the remaining Solo icons
+# GUI scope: conversion batch 2 (next 100 Papirus-sourced Solo icons
 # converted to duotone). Replace with later batches to continue.
 # Remove this filter to restore the full list.
 NEW_ICONS = frozenset({
-    '7zip', 'Blender', 'CMakeSetup', 'Cider', 'DV_Resolve',
-    'Geogebra', 'Gitter', 'Nextcloud', 'NoMachine-icon', 'OpenRGB',
-    'PCSX2', 'PrusaSlicer', 'Studio-3T', 'Thunar', 'app.zen_browser.zen',
-    'appimagekit-1password', 'appimagekit-bitwarden', 'appimagekit-com.github.coslyk.MoonPlayer', 'appimagekit-cura-icon', 'appimagekit-deltachat-desktop',
-    'appimagekit-draw.io', 'appimagekit-github-desktop', 'appimagekit-heroic', 'appimagekit-nuclear', 'appimagekit-obsidian',
-    'appimagekit-turbowarp-desktop', 'appimagekit-tutanota-desktop', 'appimagekit-unityhub', 'ardour8', 'arduino-icon-small',
-    'arduino-ide', 'assistant', 'brave-browser', 'brave-browser-nightly', 'brave-desktop',
-    'breeze-settings', 'ca.edestcroix.Recordbox', 'calc', 'cc.arduino.arduinoide', 'ch.tlaun.TL',
-    'chat.delta.desktop', 'clamtk', 'com.abisource.AbiWord', 'com.alacritty.Alacritty', 'com.alientrap.nexuiz-classic',
-    'com.anydesk.Anydesk', 'com.bitwarden.desktop', 'com.bitwig.BitwigStudio', 'com.brave.Browser', 'com.discordapp.Discord',
-    'com.discordapp.DiscordCanary', 'com.getmailspring.Mailspring', 'com.getpostman.Postman', 'com.github.IsmaelMartinez.teams_for_linux', 'com.github.PintaProject.Pinta',
-    'com.github.alainm23.byte', 'com.github.coslyk.MoonPlayer', 'com.github.dail8859.NotepadNext', 'com.github.geigi.cozy', 'com.github.hluk.copyq',
-    'com.github.iwalton3.jellyfin-media-player', 'com.github.iwalton3.jellyfin-mpv-shim', 'com.github.johnfactotum.Foliate', 'com.github.wwmm.easyeffects', 'com.github.wwmm.pulseeffects',
-    'com.github.xournalpp.xournalpp', 'com.gitlab.davem.ClamTk', 'com.google.AndroidStudio', 'com.google.EarthPro', 'com.heroicgameslauncher.hgl',
-    'com.jetbrains.CLion', 'com.jetbrains.DataGrip', 'com.jetbrains.GoLand', 'com.jetbrains.IntelliJ-IDEA-Community', 'com.jetbrains.IntelliJ-IDEA-Ultimate',
-    'com.jetbrains.PhpStorm', 'com.jetbrains.PyCharm-Community', 'com.jetbrains.PyCharm-Professional', 'com.jetbrains.Rider', 'com.jetbrains.RubyMine',
-    'com.jetbrains.RustRover', 'com.jetbrains.WebStorm', 'com.jetbrains.dataspell', 'com.jgraph.drawio.desktop', 'com.logseq.Logseq',
-    'com.mattermost.Desktop', 'com.microsoft.Edge', 'com.nextcloud.desktopclient.nextcloud', 'com.notepadqq.Notepadqq', 'com.obsproject.Studio',
-    'com.opera.Opera', 'com.protonvpn.www', 'com.prusa3d.PrusaSlicer', 'com.simplenote.Simplenote', 'com.slack.Slack',
-    'com.spotify.Client', 'com.stremio.Stremio', 'com.sublimemerge.App', 'com.sublimetext.three', 'com.teamspeak.TeamSpeak',
+    'com.teamspeak.TeamSpeak3', 'com.tutanota.Tutanota', 'com.ultimaker.cura', 'com.unity.UnityHub', 'com.usebottles.bottles',
+    'com.valvesoftware.Steam', 'com.viber.Viber', 'com.visualstudio.code', 'com.visualstudio.code-oss', 'com.visualstudio.code.oss',
+    'com.vivaldi.Vivaldi', 'com.vscodium.codium', 'com.vscodium.codium-insiders', 'com.xnview.XnConvert', 'com.xnview.XnViewMP',
+    'com.ylsoftware.qmmp.Qmmp', 'conky-logomark-violet', 'davinci-resolve', 'dbeaver-ee', 'deltachat-desktop',
+    'designer', 'dev.vencord.Vesktop', 'discord-bin', 'discord-canary', 'discord-ptb',
+    'display-im6.Q16', 'display-im6.q16', 'dog.unix.cantata.Cantata', 'draw.io', 'duckstation-qt',
+    'duckstation-sdl', 'electron34', 'electron35', 'electron37', 'fr.handbrake.ghb',
+    'fr.natron.Natron', 'freetube-bin', 'fs-uae-launcher', 'galculator', 'gdlauncher-bin',
+    'gedit', 'gedit-icon', 'gedit-logo', 'geogebra-classic', 'gnome-gnumeric',
+    'gnome-info', 'goa-account-google', 'goa-account-owncloud', 'goa-panel', 'godot-mono',
+    'google-chrome', 'google-earth', 'google-earth-pro', 'gtk3-icon-browser', 'hardinfo',
+    'hb-icon', 'ibus-bopomofo', 'ibus-pinyin', 'idea-community', 'idea-ultimate',
+    'im.gitter.Gitter', 'im.pidgin.Pidgin', 'in.cinny.Cinny', 'info.mumble.Mumble', 'intellij-idea-ce',
+    'intellij-idea-community', 'intellij-idea-ue-bundled-jre', 'intellij-idea-ultimate', 'intellij-idea-ultimate-edition', 'intellij_idea',
+    'io.atom.Atom', 'io.dbeaver.DBeaverCommunity', 'io.freetubeapp.FreeTube', 'io.gdevs.GDLauncher', 'io.github.NhekoReborn.Nheko',
+    'io.github.Qalculate.qalculate-qt', 'io.github.ec_.Quake3e.OpenArena', 'io.github.gtkwave.GTKWave', 'io.github.maurycyliebner.enve', 'io.github.purplehorrorrus.Meridius',
+    'io.github.sharkwouter.Minigalaxy', 'io.github.stella_emu.Stella', 'io.github.webcamoid.Webcamoid', 'io.github.zen_browser.zen', 'io.wavebox.Wavebox',
+    'jetbrains-dataspell', 'jetbrains-rustrover', 'jupyterlab-desktop', 'kid3-qt', 'klassy-settings',
+    'kompare', 'linguist', 'liteinfo', 'localsend', 'lxqt-archiver',
+    'masterpdfeditor4', 'masterpdfeditor5', 'mattermost-desktop', 'mattermost-desktop-bin', 'md.obsidian.Obsidian',
 })
 
 
