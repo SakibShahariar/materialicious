@@ -1,58 +1,14 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
-   width="64"
-   height="64"
-   version="1.1"
-   viewBox="0 0 16.933 16.933"
-   id="svg7"
-   sodipodi:docname="system-config-samba.svg"
-   inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:dc="http://purl.org/dc/elements/1.1/">
-  <sodipodi:namedview
-     id="namedview7"
-     pagecolor="#9c4444"
-     bordercolor="#000000"
-     borderopacity="0.25"
-     inkscape:showpageshadow="2"
-     inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="6.15625"
-     inkscape:cx="16"
-     inkscape:cy="27.28934"
-     inkscape:window-width="2560"
-     inkscape:window-height="1392"
-     inkscape:window-x="0"
-     inkscape:window-y="0"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="svg7"
-     showgrid="false" />
-  <defs
-     id="defs2">
-    <style
-       id="current-color-scheme"
-       type="text/css">.ColorScheme-Text {color:#80d4d6} .ColorScheme-Highlight {color:#80d4d6}</style>
-  </defs>
-  <metadata
-     id="metadata2">
-    <rdf:RDF>
-      <cc:Work
-         rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type
-           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <path
-     id="path5"
-     style="fill:#80d4d6;fill-opacity:1;stroke-width:0.876415"
-     d="M 8.4665003,1.4551797 A 7.0113205,7.0113205 0 0 0 1.4551798,8.4665002 7.0113205,7.0113205 0 0 0 8.4665003,15.47782 7.0113205,7.0113205 0 0 0 15.47782,8.4665002 7.0113205,7.0113205 0 0 0 8.4665003,1.4551797 Z m -2.2167141,3.505659 a 0.48590832,0.3254688 0 0 1 0.4467664,0.16261 L 8.4014538,7.1022305 A 0.48590832,0.3254688 0 0 1 7.9803637,7.5900789 H 6.71367 v 3.9438661 c 0,0.242773 -0.1954408,0.438207 -0.4382073,0.438207 -0.2427665,0 -0.4382077,-0.195437 -0.4382077,-0.438207 V 7.5900789 H 4.5705613 A 0.48590832,0.3254688 0 0 1 4.1494713,7.1022371 L 5.8543724,5.1234557 a 0.48590832,0.3254688 0 0 1 0.3954138,-0.162611 z m 4.4077518,0 c 0.242766,0 0.438207,0.195437 0.438207,0.4382102 v 3.9438659 h 1.266694 a 0.48590832,0.3254688 0 0 1 0.421089,0.4878485 l -1.7049,1.9787817 a 0.48590832,0.3254688 0 0 1 -0.446767,0.16261 0.48590832,0.3254688 0 0 1 -0.395414,-0.16261 L 8.5315465,9.8307633 a 0.48590832,0.3254688 0 0 1 0.42109,-0.4878485 H 10.21933 V 5.3990489 c 0,-0.2427732 0.195441,-0.4382102 0.438208,-0.4382102 z"
-     class="ColorScheme-Text" />
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" version="1.1">
+ <path style="opacity:0.2" d="M 32,5 A 28,28 0 0 0 4,33 28,28 0 0 0 32,61 28,28 0 0 0 60,33 28,28 0 0 0 32,5 Z" fill="#70c0c2"/>
+ <path style="fill:#70c0c2" d="M 32,4 A 28,28 0 0 0 4,32 28,28 0 0 0 32,60 28,28 0 0 0 60,32 28,28 0 0 0 32,4 Z"/>
+ <path style="opacity:0.2" d="m 23.09375,19 a 1.995938,1.4854551 0 0 0 -0.19922,0.004 1.995938,1.4854551 0 0 0 -1.621094,0.738282 l -7.003905,9.02725 A 1.995938,1.4854551 0 0 0 15.996094,31 H 20 V 44.109376 C 20,45.70982 21.29018,47 22.890624,47 h 0.218752 C 24.70982,47 26,45.70982 26,44.109376 V 31 h 4.003906 a 1.995938,1.4854551 0 0 0 1.726562,-2.230468 L 24.726562,19.742188 A 1.995938,1.4854551 0 0 0 23.09375,19 Z m 17.796874,0 C 39.29018,19 38,20.29018 38,21.890624 V 35 h -4.003906 a 1.995938,1.4854551 0 0 0 -1.726562,2.230468 l 7.003906,9.027344 a 1.995938,1.4854551 0 0 0 1.621094,0.738282 1.995938,1.4854551 0 0 0 1.83203,-0.738282 l 7.003906,-9.027344 A 1.995938,1.4854551 0 0 0 48.003906,35 H 44 V 21.890624 C 44,20.29018 42.70982,19 41.109376,19 Z" fill="#70c0c2"/>
+ <g transform="scale(2)">
+  <rect style="fill:#185556" width="3" height="13" x="10" y="10" ry="1.444"/>
+  <path style="fill:#185556" d="M 11.44642,9.0010645 A 0.99796898,0.74272755 0 0 0 10.635886,9.371383 L 7.1338342,13.885739 A 0.99796898,0.74272755 0 0 0 7.9979474,15 h 7.0041046 a 0.99796898,0.74272755 0 0 0 0.864114,-1.114261 L 12.364114,9.371383 A 0.99796898,0.74272755 0 0 0 11.44642,9.0010645 Z"/>
+ </g>
+ <g transform="matrix(2,0,0,-2,18,64)">
+  <rect style="fill:#185556" width="3" height="13" x="10" y="10" ry="1.444"/>
+  <path style="fill:#185556" d="M 11.44642,9.0010645 A 0.99796898,0.74272755 0 0 0 10.635886,9.371383 L 7.1338342,13.885739 A 0.99796898,0.74272755 0 0 0 7.9979474,15 h 7.0041046 a 0.99796898,0.74272755 0 0 0 0.864114,-1.114261 L 12.364114,9.371383 A 0.99796898,0.74272755 0 0 0 11.44642,9.0010645 Z"/>
+ </g>
+ <path style="opacity:0.2;fill:#185556" d="M 32 4 A 28 28 0 0 0 4 32 A 28 28 0 0 0 4.0214844 32.40625 A 28 28 0 0 1 32 5 A 28 28 0 0 1 59.978516 32.578125 A 28 28 0 0 0 60 32 A 28 28 0 0 0 32 4 z"/>
 </svg>

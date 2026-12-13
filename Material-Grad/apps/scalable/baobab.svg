@@ -1,15 +1,10 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" width="64" height="64" version="1.1" viewBox="0 0 16.933 16.933" id="svg7" sodipodi:docname="baobab.svg" inkscape:version="1.4 (e7c3feb100, 2024-10-09)">
-  <sodipodi:namedview id="namedview7" pagecolor="#9c4444" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="4.3531261" inkscape:cx="15.735818" inkscape:cy="53.295033" inkscape:window-width="1183" inkscape:window-height="941" inkscape:window-x="35" inkscape:window-y="32" inkscape:window-maximized="0" inkscape:current-layer="svg7" showgrid="false"/>
-  <defs id="defs2">
-    <style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#80d4d6} .ColorScheme-Highlight {color:#80d4d6}</style></defs>
-  <metadata id="metadata2">
-    <rdf:RDF>
-      <cc:Work rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <path style="fill:#80d4d6;fill-opacity:1;stroke:none;stroke-width:0.438993;stroke-dasharray:none;stroke-opacity:0.3" d="m 8.6137117,1.7575553 c -3.6594047,0 -6.6259281,2.9665228 -6.6259281,6.6259283 v 6.6259284 h 6.6259281 c 3.6594073,0 6.6259263,-2.96652 6.6259263,-6.6259284 0,-3.6594055 -2.966519,-6.6259283 -6.6259263,-6.6259283 z m 0,3.7862445 A 2.8396834,2.8396834 0 0 1 11.453396,8.3834836 2.8396834,2.8396834 0 0 1 8.6137117,11.223168 2.8396834,2.8396834 0 0 1 5.7740285,8.3834836 2.8396834,2.8396834 0 0 1 8.6137117,5.5437998 Z" id="path2072" class="ColorScheme-Text"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" version="1.1">
+ <circle style="opacity:0.2" cx="32" cy="33" r="28" fill="#0c4647"/>
+ <path style="fill:#6ebec0" d="M 60,32 C 60,47.463972 47.463972,60 32,60 24.04778,60 16.86984,56.684916 11.772766,51.361336 6.958015,46.332624 7.7275542,41.332188 7.7275542,33.820434 7.7275542,18.356461 16.362652,8.3343652 31.826626,8.3343652 47.290598,8.3343652 60,16.536027 60,32 Z"/>
+ <path style="opacity:0.1" d="m 32,5.000844 c -15.463973,0 -28,12.536027 -28,28 0.00692,7.423412 2.9622358,14.539472 8.214844,19.785156 L 32,33.000844 h 28 c 0,-15.463973 -12.536028,-28 -28,-28 z" fill="#0c4647"/>
+ <path style="fill:#1a5758" d="M 60,32 H 32 V 4 c 15.463972,0 28,12.536027 28,28 z"/>
+ <path style="fill:#36797b" d="M 32,4 C 16.536027,4 4,16.536027 4,32 4.00692,39.423412 6.9614544,46.540252 12.214062,51.785936 L 32,32 Z"/>
+ <path style="fill:#104a4b" d="M 32,27.8 12.214062,47.585936 C 7.455747,42.818652 4.575396,36.495858 4.1011718,29.776952 4.0380028,30.516334 4.0042522,31.257936 4,32 4.00692,39.423412 6.9614544,46.540252 12.214062,51.785936 L 32,32 Z"/>
+ <path style="fill:#0c4647" d="m 32,26 v 6 h 28 c 0,-2.060914 -0.237584,-4.065838 -0.660156,-6 z"/>
+ <path style="opacity:0.2;fill:#5fabad" d="M 32 4 A 28 28 0 0 0 4 32 A 28 28 0 0 0 4.0175781 32.492188 A 28 28 0 0 1 32 5 A 28 28 0 0 1 59.974609 32.492188 A 28 28 0 0 0 60 32 A 28 28 0 0 0 32 4 z"/>
 </svg>

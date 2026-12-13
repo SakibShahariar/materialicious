@@ -1,10 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#80d4d6">
- <g transform="translate(64 64) scale(8.43799) translate(-7.99219 -7.99219)" style="color:#80d4d6">
-
- <defs>
-  <style id="current-color-scheme" type="text/css">
-   .ColorScheme-Text { color:#80d4d6; } .ColorScheme-Highlight { color:#80d4d6; } .ColorScheme-NeutralText { color:#80d4d6; } .ColorScheme-PositiveText { color:#80d4d6; } .ColorScheme-NegativeText { color:#80d4d6; }
-  </style>
- </defs>
- <path style="fill:currentColor" class="ColorScheme-Text" d="M 2 1 C 1.446 1 1 1.446 1 2 L 1 6 C 1 6.554 1.446 7 2 7 L 6 7 C 6.554 7 7 6.554 7 6 L 7 2 C 7 1.446 6.554 1 6 1 L 2 1 z M 10 1 C 9.446 1 9 1.446 9 2 L 9 6 C 9 6.554 9.446 7 10 7 L 14 7 C 14.554 7 15 6.554 15 6 L 15 2 C 15 1.446 14.554 1 14 1 L 10 1 z M 2 9 C 1.446 9 1 9.446 1 10 L 1 14 C 1 14.554 1.446 15 2 15 L 6 15 C 6.554 15 7 14.554 7 14 L 7 10 C 7 9.446 6.554 9 6 9 L 2 9 z M 12 9 C 11.446 9 11 9.4542252 11 10.019531 L 11 12 L 9.4277344 12 A 0.42863216 0.37504649 0 0 0 9.125 12.640625 L 11.697266 14.890625 A 0.42863216 0.37504649 0 0 0 12.302734 14.890625 L 14.875 12.640625 A 0.42863216 0.37504649 0 0 0 14.572266 12 L 13 12 L 13 10.019531 C 13 9.4542252 12.553999 9 12 9 z"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" version="1">
+ <path style="opacity:0.2" d="m 24,8 0,2 16,0 0,-2 -16,0 z M 4,51 4,53 c 0,1.662 1.338,3 3,3 l 50,0 c 1.662,0 3,-1.338 3,-3 l 0,-2 c 0,1.662 -1.338,3 -3,3 L 7,54 C 5.338,54 4,52.662 4,51 Z" fill="#337677"/>
+ <path style="fill:#6ebec0" d="m 24,5 -4,4 0,6 -16,0 0,37 c 0,1.662 1.338,3 3,3 l 50,0 c 1.662,0 3,-1.338 3,-3 L 60,15 44,15 44,9 40,5 Z m 0,4 16,0 0,6 -16,0 z"/>
+ <path style="opacity:0.2;fill-rule:evenodd" d="M 63.958,45.894 A 15,15 0 0 1 49,60 15,15 0 0 1 34.042,46.106 15,15 0 0 0 34,47 15,15 0 0 0 49,62 15,15 0 0 0 64,47 15,15 0 0 0 63.958,45.894 Z"/>
+ <circle style="fill:#337677" cx="49" cy="46" r="15"/>
+ <path style="fill:#58a2a4" d="m 52,37 0,8 3,0 -6,8 -6,-8 3,0 0,-8 z m -10,16.0004 14,0 0,2 -14,0 z"/>
+</svg>

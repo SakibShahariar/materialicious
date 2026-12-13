@@ -1,16 +1,16 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" width="64" height="64" version="1.1" viewBox="0 0 16.933 16.933" id="svg7" sodipodi:docname="cups.svg" inkscape:version="1.4 (e7c3feb100, 2024-10-09)">
-  <sodipodi:namedview id="namedview7" pagecolor="#9c4444" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="6.15625" inkscape:cx="15.837563" inkscape:cy="29.725888" inkscape:window-width="1183" inkscape:window-height="941" inkscape:window-x="35" inkscape:window-y="32" inkscape:window-maximized="0" inkscape:current-layer="svg7" showgrid="false"/>
-  <defs id="defs2">
-    <style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#80d4d6} .ColorScheme-Highlight {color:#80d4d6}</style></defs>
-  <metadata id="metadata2">
-    <rdf:RDF>
-      <cc:Work rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <path style="fill:#80d4d6;fill-opacity:1;stroke:none;stroke-width:0.425952;stroke-dasharray:none;stroke-opacity:0.3" class="ColorScheme-Text" d="M 4.3821972,1.8201323 V 3.8805888 H 12.624027 V 1.8201323 Z M 2.3217384,4.9108176 c -0.5151136,0 -1.0302283,0.5151151 -1.0302283,1.0302285 v 4.1209159 c 0,0.515112 0.5151147,1.030229 1.0302283,1.030229 H 3.3519687 V 9.0317332 H 13.654256 v 2.0604578 h 1.030232 c 0.515113,0 1.030227,-0.515117 1.030227,-1.030229 V 5.9410461 c 0,-0.5151134 -0.515114,-1.0302285 -1.030227,-1.0302285 z m 2.0604588,5.1511444 v 5.151143 h 8.2418298 v -5.151143 z" id="path5"/>
-  <g id="g9" transform="matrix(0.46959567,0,0,0.46959567,4.7471229,3.7470598)" style="fill:#999999;fill-opacity:1;stroke:none;stroke-width:0.58349;stroke-dasharray:none;stroke-opacity:0.3"/>
-  </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" version="1">
+ <path style="opacity:0.2" d="m 10,37 0,20.2 c 0,1.5512 1.2265,2.8 2.75,2.8 l 38.5,0 C 52.7735,60 54,58.7512 54,57.2 L 54,37 Z" fill="#0c4647"/>
+ <rect style="opacity:0.2" width="24" height="56" x="-45" y="-60" rx="2.824" ry="2.8" transform="matrix(0,-1,-1,0,0,0)" fill="#0c4647"/>
+ <path style="fill:#6ebec0" d="M 12.75,4 C 11.2265,4 10,5.2742857 10,6.8571429 L 10,24 54,24 54,6.8571429 C 54,5.2742857 52.7735,4 51.25,4 l -38.5,0 z"/>
+ <rect style="fill:#0c4647" width="24" height="56" x="-44" y="-60" rx="2.824" ry="2.8" transform="matrix(0,-1,-1,0,0,0)"/>
+ <rect style="opacity:0.2" width="50" height="6" x="7" y="33" fill="#0c4647"/>
+ <rect style="opacity:0.2" width="5" height="5" x="7" y="24" rx="1.875" ry="1.875" fill="#0c4647"/>
+ <rect style="fill:#5daaab" width="5" height="5" x="7" y="23" rx="1.875" ry="1.875"/>
+ <path style="fill:#6ebec0" d="m 10,36 0,20.2 c 0,1.5512 1.2265,2.8 2.75,2.8 l 38.5,0 C 52.7735,59 54,57.7512 54,56.2 L 54,36 Z"/>
+ <rect style="opacity:0.5" width="29" height="3" x="15" y="52" fill="#0c4647"/>
+ <rect style="opacity:0.5" width="24" height="3" x="15" y="46" fill="#0c4647"/>
+ <rect style="opacity:0.5" width="34" height="3" x="15" y="40" fill="#0c4647"/>
+ <path style="fill:#58a2a4;opacity:0.2" d="M 12.75 4 C 11.2265 4 10 5.2745647 10 6.8574219 L 10 7.8574219 C 10 6.2745647 11.2265 5 12.75 5 L 51.25 5 C 52.7735 5 54 6.2745647 54 7.8574219 L 54 6.8574219 C 54 5.2745647 52.7735 4 51.25 4 L 12.75 4 z"/>
+ <path style="fill:#58a2a4;opacity:0.1" d="M 6.8007812 20 C 5.2495813 20 4 21.259983 4 22.824219 L 4 23.824219 C 4 22.259983 5.2495813 21 6.8007812 21 L 57.199219 21 C 58.750419 21 60 22.259983 60 23.824219 L 60 22.824219 C 60 21.259983 58.750419 20 57.199219 20 L 6.8007812 20 z"/>
+ <path style="fill:#58a2a4;opacity:0.2" d="M 8.875 23 C 7.83625 23 7 23.83625 7 24.875 L 7 25.875 C 7 24.83625 7.83625 24 8.875 24 L 10.125 24 C 11.16375 24 12 24.83625 12 25.875 L 12 24.875 C 12 23.83625 11.16375 23 10.125 23 L 8.875 23 z"/>
+</svg>

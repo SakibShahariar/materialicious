@@ -1,12 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#80d4d6">
- <g transform="translate(64 64) scale(6.56196) translate(-10.98926 -10.98926)" style="color:#80d4d6">
-
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#80d4d6;
-      }
-      </style>
-    <g transform="translate(-326,-534.3622) translate(0,2e-05)" id="kruler">
-    <path id="path6" class="ColorScheme-Text" d="m 328,538.3622 0,2 0,12 1,0 17,0 0,-1 -17,0 0,-11 17,0 0,-2 -18,0 z m 2,3 0,3 1,0 0,-3 -1,0 z m 2,0 0,3 1,0 0,-3 -1,0 z m 2,0 0,6 1,0 0,-6 -1,0 z m 2,0 0,3 1,0 0,-3 -1,0 z m 2,0 0,3 1,0 0,-3 -1,0 z m 2,0 0,6 1,0 0,-6 -1,0 z m 2,0 0,3 1,0 0,-3 -1,0 z m 2,0 0,3 1,0 0,-3 -1,0 z" style="fill:currentColor;fill-opacity:1;stroke:none"/>
-  </g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" version="1">
+ <rect style="opacity:0.2" width="45" height="56" x="-55" y="-60" rx="2.813" ry="2.8" transform="matrix(0,-1,-1,0,0,0)" fill="#6fbfc1"/>
+ <rect style="fill:#6ebec0" width="45" height="56" x="-54" y="-60" rx="2.813" ry="2.8" transform="matrix(0,-1,-1,0,0,0)"/>
+ <rect style="opacity:0.5" width="3" height="22" x="12" y="9" fill="#6fbfc1"/>
+ <rect style="opacity:0.5" width="3" height="11" x="18" y="9" fill="#6fbfc1"/>
+ <rect style="opacity:0.5" width="3" height="17" x="42" y="9" fill="#6fbfc1"/>
+ <path style="opacity:0.5" d="M 8 34 L 8 51 L 19 51 L 19 34 L 8 34 z M 11 37 L 16 37 L 16 48 L 11 48 L 11 37 z" fill="#6fbfc1"/>
+ <rect style="opacity:0.5" width="3" height="11" x="24" y="9" fill="#6fbfc1"/>
+ <rect style="opacity:0.5" width="3" height="11" x="30" y="9" fill="#6fbfc1"/>
+ <rect style="opacity:0.5" width="3" height="11" x="36" y="9" fill="#6fbfc1"/>
+ <rect style="opacity:0.5" width="3" height="11" x="48" y="9" fill="#6fbfc1"/>
+ <rect style="opacity:0.5" width="3" height="11" x="54" y="9" fill="#6fbfc1"/>
+ <path style="fill:#408688;opacity:0.2" d="M 6.8007812 9 C 5.2495813 9 4 10.254375 4 11.8125 L 4 12.8125 C 4 11.254375 5.2495813 10 6.8007812 10 L 57.199219 10 C 58.750419 10 60 11.254375 60 12.8125 L 60 11.8125 C 60 10.254375 58.750419 9 57.199219 9 L 6.8007812 9 z"/>
+</svg>

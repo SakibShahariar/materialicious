@@ -1,15 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" width="64" height="64" version="1.1" viewBox="0 0 16.933 16.933" id="svg7" sodipodi:docname="showtime.svg" inkscape:version="1.4 (e7c3feb100, 2024-10-09)">
-  <sodipodi:namedview id="namedview7" pagecolor="#9c4444" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="6.15625" inkscape:cx="15.837563" inkscape:cy="29.725888" inkscape:window-width="1183" inkscape:window-height="941" inkscape:window-x="35" inkscape:window-y="32" inkscape:window-maximized="0" inkscape:current-layer="svg7" showgrid="false"/>
-  <defs id="defs2">
-    <style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#80d4d6} .ColorScheme-Highlight {color:#80d4d6}</style></defs>
-  <metadata id="metadata2">
-    <rdf:RDF>
-      <cc:Work rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <path style="fill:#80d4d6;fill-opacity:1;stroke:none;stroke-width:0.430255;stroke-dasharray:none;stroke-opacity:0.3" d="M 4.7836983,14.659762 C 4.4649305,14.560139 4.1798038,14.30753 4.0332483,13.994899 L 3.9504919,13.81837 3.9423599,8.6717701 C 3.9332389,2.908274 3.9155814,3.3556012 4.1656733,3.0158748 4.4693106,2.603414 4.9630104,2.4267695 5.4464251,2.5576229 c 0.1853412,0.050169 0.5424215,0.2884787 3.8334822,2.5583899 1.9960087,1.3766881 3.6963187,2.5681297 3.7784727,2.6476475 0.08218,0.079517 0.194136,0.235269 0.248849,0.3461137 0.09092,0.1842316 0.09948,0.2270994 0.09948,0.4993088 0,0.281788 -0.0063,0.3105369 -0.117515,0.5355507 -0.07182,0.1453291 -0.164806,0.2782533 -0.239142,0.3418807 -0.269295,0.2305021 -7.3280013,5.0767598 -7.4937529,5.1449418 -0.2024834,0.0833 -0.5552952,0.09622 -0.7725968,0.02831 z" id="path101" class="ColorScheme-Text"/>
-  </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" version="1">
+ <path style="opacity:0.2" d="m 59.868557,31.998083 a 4.9534493,4.3940437 0 0 1 -2.343823,2.808628 L 34.476504,46.606828 11.430275,58.412946 A 4.9534493,4.3940437 0 0 1 4.0002011,54.606908 l 0,2.00002 a 4.9534493,4.3940437 0 0 0 7.4296739,3.804638 L 34.476104,48.606848 57.522334,36.805931 a 4.9534493,4.3940437 0 0 0 2.343823,-4.808648 z" fill="#70c0c2"/>
+ <path style="fill:#70c0c2" d="M 9.0998519,4.0017945 A 4.9534493,4.3940437 0 0 0 4.0000011,8.3932382 l 0,47.2124698 a 4.9534493,4.3940437 0 0 0 7.4316739,3.806038 L 34.475904,47.605628 57.522134,35.803511 a 4.9534493,4.3940437 0 0 0 0,-7.611876 L 34.475904,16.392118 11.431675,4.5868003 A 4.9534493,4.3940437 0 0 0 9.0994519,4.0013945 Z"/>
+ <path style="opacity:0.2" d="m 29.814258,20.999974 a 2.1230211,1.8831387 0 0 1 2.186022,1.882018 l 0,20.234202 A 2.1230211,1.8831387 0 0 1 28.815248,44.74733 L 18.93815,39.68728 9.0610515,34.629229 a 2.1230211,1.8831387 0 0 1 0,-3.262232 l 9.8770985,-5.057451 9.876098,-5.05945 a 2.1230211,1.8831387 0 0 1 0.99929,-0.250942 z" fill="#70c0c2"/>
+ <path style="fill:#0c4647" d="m 29.814258,19.999954 a 2.1230211,1.8831387 0 0 1 2.186022,1.882018 l 0,20.234202 A 2.1230211,1.8831387 0 0 1 28.815248,43.74731 L 18.93815,38.68726 9.0610515,33.629209 a 2.1230211,1.8831387 0 0 1 0,-3.262232 l 9.8770985,-5.05745 9.876098,-5.059451 a 2.1230211,1.8831387 0 0 1 0.99929,-0.250942 z"/>
+ <path style="opacity:0.1;fill:#0c4647" d="M 9.1015625 4 A 4.9534493 4.3940437 0 0 0 4 8.3945312 L 4 9.3925781 A 4.9534493 4.3940437 0 0 1 9.1015625 5.0039062 A 4.9534493 4.3940437 0 0 1 11.429688 5.5898438 L 34.476562 17.398438 L 57.523438 29.195312 A 4.9534493 4.3940437 0 0 1 59.960938 32.513672 A 4.9534493 4.3940437 0 0 0 57.523438 28.191406 L 34.476562 16.394531 L 11.429688 4.5859375 A 4.9534493 4.3940437 0 0 0 9.1015625 4 z"/>
+</svg>
