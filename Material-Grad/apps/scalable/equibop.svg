@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
 <!-- Posterize-traced from official app artwork PNG. Band fills are greys at band luminance for the duotone ramp. -->
 <g transform="translate(0 128) scale(0.1 -0.1)">
-<path fill="#95bf88" d="M523 1116 c-242 -59 -406 -305 -365 -549 35 -209 200 -374 410 -409
+<path fill="#64c788" d="M523 1116 c-242 -59 -406 -305 -365 -549 35 -209 200 -374 410 -409
 245 -41 500 135 551 380 73 351 -247 662 -596 578z m238 -193 c43 -19 119 -78
 119 -92 0 -4 -30 -19 -66 -35 -64 -28 -67 -28 -100 -12 -50 23 -114 21 -155
 -7 -40 -27 -79 -82 -79 -111 0 -20 -30 -38 -142 -84 -17 -7 -7 109 13 164 23

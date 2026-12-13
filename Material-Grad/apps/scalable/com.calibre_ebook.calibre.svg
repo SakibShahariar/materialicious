@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 144 144" width="128" height="128">
-<polygon points="8,16 30,16 30,112 8,112" fill="#284d22"/>
-<polygon points="34,22 56,20 58,112 36,112" fill="#5b8251"/>
-<polygon points="60,14 82,18 80,112 58,112" fill="#8cb47e"/>
-<polygon points="84,30 110,34 106,112 82,112" fill="#7ba46f"/>
-<rect x="93" y="28" width="7" height="22" fill="#20451b"/>
-<text x="21" y="64" transform="rotate(-90 21 64)" text-anchor="middle" dominant-baseline="middle" font-family="Georgia, serif" font-size="12" font-weight="700" letter-spacing="2" fill="#92bb84">CALIBRE</text>
+<polygon points="8,16 30,16 30,112 8,112" fill="#104f2d"/>
+<polygon points="34,22 56,20 58,112 36,112" fill="#378757"/>
+<polygon points="60,14 82,18 80,112 58,112" fill="#5cbc7f"/>
+<polygon points="84,30 110,34 106,112 82,112" fill="#50aa72"/>
+<rect x="93" y="28" width="7" height="22" fill="#0a4726"/>
+<text x="21" y="64" transform="rotate(-90 21 64)" text-anchor="middle" dominant-baseline="middle" font-family="Georgia, serif" font-size="12" font-weight="700" letter-spacing="2" fill="#61c284">CALIBRE</text>
 </svg>
