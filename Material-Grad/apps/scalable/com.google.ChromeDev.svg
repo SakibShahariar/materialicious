@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 144 144" width="128" height="128">
-<path d="M64 64 L15.5 36 A56 56 0 0 1 112.5 36 Z" fill="#2e6784"/>
-<path d="M64 64 L112.5 36 A56 56 0 0 1 64 120 Z" fill="#6fafd5"/>
-<path d="M64 64 L64 120 A56 56 0 0 1 15.5 36 Z" fill="#5390b2"/>
-<circle cx="64" cy="64" r="27" fill="#7ebfe7"/>
-<circle cx="64" cy="64" r="21" fill="#306987"/>
-<rect x="66" y="82" width="54" height="32" rx="5" fill="#144a64"/>
-<text x="93" y="105" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#7ebfe7">Dev</text>
+<path d="M64 64 L15.5 36 A56 56 0 0 1 112.5 36 Z" fill="#326786"/>
+<path d="M64 64 L112.5 36 A56 56 0 0 1 64 120 Z" fill="#77aed5"/>
+<path d="M64 64 L64 120 A56 56 0 0 1 15.5 36 Z" fill="#598fb3"/>
+<circle cx="64" cy="64" r="27" fill="#87bee7"/>
+<circle cx="64" cy="64" r="21" fill="#346989"/>
+<rect x="66" y="82" width="54" height="32" rx="5" fill="#154a66"/>
+<text x="93" y="105" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#87bee7">Dev</text>
 </svg>
