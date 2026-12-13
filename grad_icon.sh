@@ -1495,6 +1495,106 @@ duotone_icons=(
     com.sublimemerge.App
     com.sublimetext.three
     com.teamspeak.TeamSpeak
+    com.teamspeak.TeamSpeak3
+    com.tutanota.Tutanota
+    com.ultimaker.cura
+    com.unity.UnityHub
+    com.usebottles.bottles
+    com.valvesoftware.Steam
+    com.viber.Viber
+    com.visualstudio.code
+    com.visualstudio.code-oss
+    com.visualstudio.code.oss
+    com.vivaldi.Vivaldi
+    com.vscodium.codium
+    com.vscodium.codium-insiders
+    com.xnview.XnConvert
+    com.xnview.XnViewMP
+    com.ylsoftware.qmmp.Qmmp
+    conky-logomark-violet
+    davinci-resolve
+    dbeaver-ee
+    deltachat-desktop
+    designer
+    dev.vencord.Vesktop
+    discord-bin
+    discord-canary
+    discord-ptb
+    display-im6.Q16
+    display-im6.q16
+    dog.unix.cantata.Cantata
+    draw.io
+    duckstation-qt
+    duckstation-sdl
+    electron34
+    electron35
+    electron37
+    fr.handbrake.ghb
+    fr.natron.Natron
+    freetube-bin
+    fs-uae-launcher
+    galculator
+    gdlauncher-bin
+    gedit
+    gedit-icon
+    gedit-logo
+    geogebra-classic
+    gnome-gnumeric
+    gnome-info
+    goa-account-google
+    goa-account-owncloud
+    goa-panel
+    godot-mono
+    google-chrome
+    google-earth
+    google-earth-pro
+    gtk3-icon-browser
+    hardinfo
+    hb-icon
+    ibus-bopomofo
+    ibus-pinyin
+    idea-community
+    idea-ultimate
+    im.gitter.Gitter
+    im.pidgin.Pidgin
+    in.cinny.Cinny
+    info.mumble.Mumble
+    intellij-idea-ce
+    intellij-idea-community
+    intellij-idea-ue-bundled-jre
+    intellij-idea-ultimate
+    intellij-idea-ultimate-edition
+    intellij_idea
+    io.atom.Atom
+    io.dbeaver.DBeaverCommunity
+    io.freetubeapp.FreeTube
+    io.gdevs.GDLauncher
+    io.github.NhekoReborn.Nheko
+    io.github.Qalculate.qalculate-qt
+    io.github.ec_.Quake3e.OpenArena
+    io.github.gtkwave.GTKWave
+    io.github.maurycyliebner.enve
+    io.github.purplehorrorrus.Meridius
+    io.github.sharkwouter.Minigalaxy
+    io.github.stella_emu.Stella
+    io.github.webcamoid.Webcamoid
+    io.github.zen_browser.zen
+    io.wavebox.Wavebox
+    jetbrains-dataspell
+    jetbrains-rustrover
+    jupyterlab-desktop
+    kid3-qt
+    klassy-settings
+    kompare
+    linguist
+    liteinfo
+    localsend
+    lxqt-archiver
+    masterpdfeditor4
+    masterpdfeditor5
+    mattermost-desktop
+    mattermost-desktop-bin
+    md.obsidian.Obsidian
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -2787,6 +2887,106 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             com.sublimemerge.App) flags="piecewise 0.31:0.12,0.35:0.2,0.38:0.25,0.62:0.71,0.81:0.92";;
             com.sublimetext.three) flags="piecewise 0.31:0.12,0.35:0.2,0.38:0.25,0.71:0.88";;
             com.teamspeak.TeamSpeak) flags="piecewise 0.26:0.13,1.0:0.92";;
+            com.teamspeak.TeamSpeak3) flags="piecewise 0.26:0.13,1.0:0.92";;
+            com.tutanota.Tutanota) flags="piecewise 0.11:0.13,0.16:0.21,0.2:0.28,1.0:0.92";;
+            com.ultimaker.cura) flags="piecewise 0.55:0.12,0.6:0.22,0.64:0.29,1.0:0.92";;
+            com.unity.UnityHub) flags="piecewise 0.19:0.92,0.25:0.92,0.34:0.92,0.81:0.28,0.89:0.13,0.91:0.15";;
+            com.usebottles.bottles) flags="piecewise 0.38:0.65,0.47:0.48,0.55:0.33,0.66:0.12,0.79:0.37,0.87:0.52,1.0:0.77";;
+            com.valvesoftware.Steam) flags="piecewise 0.31:0.13,1.0:0.92";;
+            com.viber.Viber) flags="piecewise 0.31:0.27,0.39:0.12,0.45:0.23,1.0:0.92";;
+            com.visualstudio.code) flags="piecewise 0.37:0.51,0.46:0.34,0.57:0.13,0.58:0.12";;
+            com.visualstudio.code-oss) flags="piecewise 0.33:0.28,0.34:0.26,0.41:0.13,0.65:0.57,0.69:0.64,1.0:0.92";;
+            com.visualstudio.code.oss) flags="piecewise 0.33:0.28,0.34:0.26,0.41:0.13,0.65:0.57,0.69:0.64,1.0:0.92";;
+            com.vivaldi.Vivaldi) flags="piecewise 0.29:0.28,0.38:0.13,1.0:0.92";;
+            com.vscodium.codium) flags="piecewise 0.49:0.89,0.89:0.13,0.91:0.15";;
+            com.vscodium.codium-insiders) flags="piecewise 0.58:0.72,0.89:0.13,0.91:0.15";;
+            com.xnview.XnConvert) flags="piecewise 0.49:0.49,0.61:0.08";;
+            com.xnview.XnViewMP) flags="piecewise 0.48:0.37,0.61:0.12,1.0:0.86";;
+            com.ylsoftware.qmmp.Qmmp) flags="piecewise 0.31:0.92,0.51:0.85,0.8:0.3,0.89:0.13,0.91:0.15";;
+            conky-logomark-violet) flags="piecewise 0.32:0.12,0.34:0.16,0.35:0.18,0.39:0.26,0.62:0.69,0.76:0.92";;
+            davinci-resolve) flags="piecewise 0.27:0.13,0.34:0.26,0.44:0.45,0.66:0.87,0.94:0.92";;
+            dbeaver-ee) flags="piecewise 0.17:0.85,0.32:0.56,0.55:0.12,0.89:0.76,0.91:0.8,1.0:0.92";;
+            deltachat-desktop) flags="piecewise 0.35:0.13,1.0:0.92";;
+            designer) flags="piecewise 0.55:0.13,0.7:0.41,0.74:0.49,0.76:0.53,1.0:0.92";;
+            dev.vencord.Vesktop) flags="piecewise 0.33:0.13,0.44:0.32,0.46:0.36,0.54:0.51,0.55:0.53,0.56:0.55,0.64:0.7,0.75:0.91,0.81:0.92,1.0:0.92";;
+            discord-bin) flags="piecewise 0.43:0.13,1.0:0.92";;
+            discord-canary) flags="piecewise 0.72:0.12,1.0:0.85";;
+            discord-ptb) flags="piecewise 0.43:0.13,1.0:0.92";;
+            display-im6.Q16) flags="piecewise 0.33:0.13,0.77:0.92";;
+            display-im6.q16) flags="piecewise 0.33:0.13,0.77:0.92";;
+            dog.unix.cantata.Cantata) flags="piecewise 0.31:0.92,0.4:0.92,1.0:0.12";;
+            draw.io) flags="piecewise 0.25:0.76,0.59:0.13,0.63:0.2,0.67:0.28,1.0:0.91";;
+            duckstation-qt) flags="piecewise 0.25:0.6,0.28:0.54,0.4:0.31,0.5:0.12,0.55:0.21,0.63:0.36,0.66:0.42,0.76:0.61,0.79:0.67";;
+            duckstation-sdl) flags="piecewise 0.25:0.6,0.28:0.54,0.4:0.31,0.5:0.12,0.55:0.21,0.63:0.36,0.66:0.42,0.76:0.61,0.79:0.67";;
+            electron34) flags="piecewise 0.3:0.12,0.94:0.92";;
+            electron35) flags="piecewise 0.3:0.12,0.94:0.92";;
+            electron37) flags="piecewise 0.3:0.12,0.94:0.92";;
+            fr.handbrake.ghb) flags="piecewise 0.24:0.29,0.33:0.12,0.46:0.37,0.47:0.39,0.59:0.62,0.89:0.92,0.91:0.92,0.92:0.92";;
+            fr.natron.Natron) flags="piecewise 0.31:0.12,0.35:0.2,0.38:0.25,1.0:0.92";;
+            freetube-bin) flags="piecewise 0.4:0.92,0.54:0.79,0.63:0.62,0.89:0.13,0.91:0.15";;
+            fs-uae-launcher) flags="piecewise 0.23:0.13,0.27:0.2,0.3:0.26,0.58:0.79,0.79:0.92,1.0:0.92";;
+            galculator) flags="piecewise 0.37:0.29,0.39:0.25,0.46:0.12,0.51:0.22,0.71:0.6,1.0:0.92";;
+            gdlauncher-bin) flags="piecewise 0.28:0.18,0.31:0.12,1.0:0.92";;
+            gedit) flags="piecewise 0.75:0.56,0.84:0.25,0.89:0.08,0.91:0.15,0.98:0.39";;
+            gedit-icon) flags="piecewise 0.75:0.56,0.84:0.25,0.89:0.08,0.91:0.15,0.98:0.39";;
+            gedit-logo) flags="piecewise 0.75:0.56,0.84:0.25,0.89:0.08,0.91:0.15,0.98:0.39";;
+            geogebra-classic) flags="piecewise 0.24:0.48,0.25:0.46,0.43:0.12,0.44:0.14";;
+            gnome-gnumeric) flags="piecewise 0.46:0.33,0.51:0.24,0.57:0.13,0.59:0.15,0.62:0.21,0.74:0.44,0.97:0.87";;
+            gnome-info) flags="piecewise 0.56:0.13,0.61:0.21,0.65:0.29,0.78:0.53,1.0:0.92";;
+            goa-account-google) flags="piecewise 0.4:0.92,0.45:0.92,0.5:0.87,0.7:0.49,0.89:0.13,0.91:0.15";;
+            goa-account-owncloud) flags="piecewise 0.46:0.13,1.0:0.92";;
+            goa-panel) flags="piecewise 0.45:0.92,0.89:0.08,0.91:0.15";;
+            godot-mono) flags="piecewise 0.21:0.64,0.39:0.3,0.48:0.13,0.71:0.55,0.73:0.59,1.0:0.92";;
+            google-chrome) flags="piecewise 0.42:0.86,0.49:0.73,0.5:0.71,0.81:0.12,1.0:0.48";;
+            google-earth) flags="piecewise 0.36:0.38,0.5:0.13,0.73:0.56,0.87:0.83,0.96:0.92";;
+            google-earth-pro) flags="piecewise 0.36:0.38,0.5:0.13,0.73:0.56,0.87:0.83,0.96:0.92";;
+            gtk3-icon-browser) flags="piecewise 0.38:0.29,0.42:0.22,0.47:0.12,0.5:0.17,0.52:0.21,1.0:0.92";;
+            hardinfo) flags="piecewise 0.31:0.51,0.51:0.13,0.56:0.21,0.61:0.3,0.72:0.51,0.78:0.63";;
+            hb-icon) flags="piecewise 0.24:0.29,0.33:0.12,0.46:0.37,0.47:0.39,0.59:0.62,0.89:0.92,0.91:0.92,0.92:0.92";;
+            ibus-bopomofo) flags="piecewise 0.51:0.13,0.54:0.17,0.56:0.21,1.0:0.92";;
+            ibus-pinyin) flags="piecewise 0.41:0.32,0.51:0.13,0.54:0.17,0.56:0.21,1.0:0.92";;
+            idea-community) flags="piecewise 0.25:0.13,0.35:0.32,0.36:0.33,0.45:0.51,0.47:0.54,0.51:0.62,0.56:0.71,1.0:0.92";;
+            idea-ultimate) flags="piecewise 0.25:0.13,0.35:0.32,0.36:0.33,0.45:0.51,0.47:0.54,0.62:0.83,1.0:0.92";;
+            im.gitter.Gitter) flags="piecewise 0.29:0.13,0.36:0.26,0.43:0.39,1.0:0.92";;
+            im.pidgin.Pidgin) flags="piecewise 0.3:0.39,0.39:0.08,0.45:0.28";;
+            in.cinny.Cinny) flags="piecewise 0.25:0.13,1.0:0.92";;
+            info.mumble.Mumble) flags="piecewise 0.3:0.57,0.33:0.51,0.49:0.21,0.54:0.12,0.63:0.3";;
+            intellij-idea-ce) flags="piecewise 0.25:0.13,0.35:0.32,0.36:0.33,0.45:0.51,0.47:0.54,0.51:0.62,0.56:0.71,1.0:0.92";;
+            intellij-idea-community) flags="piecewise 0.25:0.13,0.35:0.32,0.36:0.33,0.45:0.51,0.47:0.54,0.51:0.62,0.56:0.71,1.0:0.92";;
+            intellij-idea-ue-bundled-jre) flags="piecewise 0.25:0.13,0.35:0.32,0.36:0.33,0.45:0.51,0.47:0.54,0.62:0.83,1.0:0.92";;
+            intellij-idea-ultimate) flags="piecewise 0.25:0.13,0.35:0.32,0.36:0.33,0.45:0.51,0.47:0.54,0.62:0.83,1.0:0.92";;
+            intellij-idea-ultimate-edition) flags="piecewise 0.25:0.13,0.35:0.32,0.36:0.33,0.45:0.51,0.47:0.54,0.62:0.83,1.0:0.92";;
+            intellij_idea) flags="piecewise 0.25:0.13,0.35:0.32,0.36:0.33,0.45:0.51,0.47:0.54,0.62:0.83,1.0:0.92";;
+            io.atom.Atom) flags="piecewise 0.54:0.12,1.0:0.92";;
+            io.dbeaver.DBeaverCommunity) flags="piecewise 0.17:0.85,0.32:0.56,0.55:0.12,0.89:0.76,0.91:0.8,1.0:0.92";;
+            io.freetubeapp.FreeTube) flags="piecewise 0.4:0.92,0.54:0.79,0.63:0.62,0.89:0.13,0.91:0.15";;
+            io.gdevs.GDLauncher) flags="piecewise 0.28:0.18,0.31:0.12,1.0:0.92";;
+            io.github.NhekoReborn.Nheko) flags="piecewise 0.25:0.23,0.31:0.12,0.38:0.25,0.5:0.48,0.65:0.77,1.0:0.92";;
+            io.github.Qalculate.qalculate-qt) flags="piecewise 0.31:0.24,0.37:0.13,0.38:0.13,1.0:0.92";;
+            io.github.ec_.Quake3e.OpenArena) flags="piecewise 0.23:0.12,0.27:0.19,0.31:0.27,0.61:0.84";;
+            io.github.gtkwave.GTKWave) flags="piecewise 0.25:0.13,0.32:0.26,0.82:0.92";;
+            io.github.maurycyliebner.enve) flags="piecewise 0.64:0.13,1.0:0.92";;
+            io.github.purplehorrorrus.Meridius) flags="piecewise 0.25:0.13,0.61:0.81,1.0:0.92";;
+            io.github.sharkwouter.Minigalaxy) flags="piecewise 0.3:0.92,0.72:0.45,0.89:0.13,0.91:0.15,1.0:0.32";;
+            io.github.stella_emu.Stella) flags="piecewise 0.69:0.08,0.72:0.18";;
+            io.github.webcamoid.Webcamoid) flags="piecewise 0.43:0.92,0.55:0.77,0.65:0.58,0.89:0.13,0.91:0.15";;
+            io.github.zen_browser.zen) flags="piecewise 0.54:0.77,0.88:0.12,0.89:0.14,0.9:0.16";;
+            io.wavebox.Wavebox) flags="piecewise 0.56:0.13,1.0:0.92";;
+            jetbrains-dataspell) flags="piecewise 0.25:0.13,0.47:0.54,0.55:0.7,0.67:0.92,0.78:0.92,1.0:0.92";;
+            jetbrains-rustrover) flags="piecewise 0.25:0.13,0.45:0.51,0.67:0.92,0.78:0.92,0.8:0.92,1.0:0.92";;
+            jupyterlab-desktop) flags="piecewise 0.46:0.92,0.55:0.77,0.59:0.7,0.89:0.13,0.91:0.15";;
+            kid3-qt) flags="piecewise 0.49:0.82,0.6:0.61,0.86:0.12";;
+            klassy-settings) flags="piecewise 0.18:0.67,0.21:0.62,0.38:0.29,0.4:0.26,0.47:0.12,0.52:0.21,1.0:0.92";;
+            kompare) flags="piecewise 0.3:0.54,0.52:0.12,0.61:0.29,0.63:0.33,0.65:0.37,1.0:0.92";;
+            linguist) flags="piecewise 0.55:0.41,0.7:0.13,0.74:0.19,0.76:0.23,1.0:0.68";;
+            liteinfo) flags="piecewise 0.56:0.13,0.61:0.21,0.65:0.29,0.78:0.53,1.0:0.92";;
+            localsend) flags="piecewise 0.4:0.92,0.89:0.13,0.91:0.15";;
+            lxqt-archiver) flags="piecewise 0.29:0.66,0.46:0.34,0.58:0.13,1.0:0.92";;
+            masterpdfeditor4) flags="piecewise 0.37:0.12,0.44:0.26,0.49:0.35,1.0:0.92";;
+            masterpdfeditor5) flags="piecewise 0.37:0.12,0.44:0.26,0.49:0.35,1.0:0.92";;
+            mattermost-desktop) flags="piecewise 0.49:0.12,1.0:0.92";;
+            mattermost-desktop-bin) flags="piecewise 0.49:0.12,1.0:0.92";;
+            md.obsidian.Obsidian) flags="piecewise 0.28:0.35,0.4:0.12,0.45:0.21,0.62:0.54";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
