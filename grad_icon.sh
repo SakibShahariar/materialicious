@@ -495,6 +495,106 @@ duotone_icons=(
     org.gnome.gedit
     pcsx2
     zotero
+    kdenlive
+    devilutionx
+    dsda-doom
+    otter-browser
+    supertux
+    easytag
+    masterpdfeditor
+    com.github.neithern.g4music
+    kmymoney
+    conky
+    hwloc
+    qmmp
+    turbowarp
+    dconf-editor
+    org.prismlauncher.PrismLauncher
+    partitionmanager
+    vscodium
+    jasp
+    fish
+    openmw-cs
+    hwinfo
+    worldofpadman
+    mumble
+    atom
+    de.haeckerfelix.Shortwave
+    com.frac_tion.teleport
+    hotspot
+    com.github.phase1geo.minder
+    kalzium
+    geogebra
+    warmux
+    audacious
+    openmw
+    resolve
+    freeorion
+    gdlauncher
+    nitrogen
+    xnview
+    software-properties
+    filelight
+    plank
+    nexuiz
+    xnconvert
+    btrfs-assistant
+    tidal-hifi
+    com.github.sdv43.whaler
+    deltachat
+    io.github.jeffshee.Hidamari
+    converseen
+    kdiamond
+    stardew-valley
+    org.olivevideoeditor.Olive
+    bitwig-studio
+    teamspeak3
+    mpc-qt
+    deadbeef
+    polychromatic
+    org.gnome.Tour
+    unityhub
+    org.fooyin.fooyin
+    org.nickvision.tubeconverter
+    jdownloader
+    mixxx
+    pragha
+    kid3
+    ckb-next
+    java
+    stoken-gui
+    clamav
+    skanlite
+    onboard
+    viber
+    rkward
+    cinnamon-virtual-keyboard
+    umbrello
+    okteta
+    pinta
+    pacseek
+    denemo
+    com.rafaelmardojai.Blanket
+    com.github.maoschanz.drawing
+    cisco-anyconnect
+    de.haeckerfelix.Fragments
+    freeoffice-presentations
+    menulibre
+    kmenuedit
+    4kyoutubetomp3
+    tor
+    jockey
+    tokodon
+    redeclipse
+    hardinfo2
+    mailspring
+    pulseeffects
+    warpinator
+    copyq
+    librecad
+    betterbird
+    compton
+    dust3d
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -787,6 +887,106 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             gitkraken)           flags="piecewise 0.31:0.08,0.6:0.72,1.0:0.92";;
             xonotic)             flags="piecewise 0.31:0.08,0.46:0.41,0.7:0.92,1.0:0.92";;
             gnome-chess)         flags="piecewise 0.35:0.02,0.43:0.13,0.8:0.55,0.89:0.55,1.0:0.55";;
+            kdenlive) flags="piecewise 0.31:0.1,0.42:0.27,0.45:0.31,0.51:0.4,0.7:0.69,1:0.88";;
+            devilutionx) flags="piecewise 0.19:0.1,0.32:0.29,0.47:0.52,0.7:0.86,1:0.88";;
+            dsda-doom) flags="piecewise 0.17:0.53,0.45:0.11,0.57:0.27,0.9:0.77,1:0.88";;
+            otter-browser) flags="piecewise 0.53:0.11,1:0.8";;
+            supertux) flags="piecewise 0.19:0.28,0.31:0.1,0.42:0.27,1:0.88";;
+            easytag) flags="piecewise 0.25:0.88,0.59:0.71,0.78:0.43,1:0.1";;
+            masterpdfeditor) flags="piecewise 0.37:0.1,1:0.88";;
+            com.github.neithern.g4music) flags="piecewise 0.58:0.31,0.72:0.1,1:0.52";;
+            kmymoney) flags="piecewise 0.71:0.11,0.89:0.38,0.94:0.45,1:0.54";;
+            conky) flags="piecewise 0.32:0.1,0.41:0.23,0.76:0.76,1:0.88";;
+            hwloc) flags="piecewise 0.42:0.1,0.72:0.55,0.82:0.7,1:0.88";;
+            qmmp) flags="piecewise 0.31:0.88,0.8:0.24,0.89:0.11,1:0.26";;
+            turbowarp) flags="piecewise 0.45:0.1,1:0.88";;
+            dconf-editor) flags="piecewise 0.47:0.74,0.8:0.24,0.89:0.11,1:0.26";;
+            org.prismlauncher.PrismLauncher) flags="piecewise 0.27:0.22,0.35:0.1,0.46:0.26,0.68:0.59,0.75:0.7,0.83:0.82,0.87:0.88,1:0.88";;
+            partitionmanager) flags="piecewise 0.31:0.64,0.49:0.37,0.57:0.25,0.67:0.1,0.8:0.3,0.89:0.43";;
+            vscodium) flags="piecewise 0.49:0.71,0.89:0.11,1:0.26";;
+            jasp) flags="piecewise 0.61:0.1,1:0.68";;
+            fish) flags="piecewise 0.31:0.1,0.41:0.25,0.63:0.58,0.89:0.88,1:0.88";;
+            openmw-cs) flags="piecewise 0.46:0.33,0.62:0.11,1:0.68";;
+            hwinfo) flags="piecewise 0.56:0.11,1:0.75";;
+            worldofpadman) flags="piecewise 0.25:0.88,0.49:0.54,0.78:0.1,1:0.43";;
+            mumble) flags="piecewise 0.33:0.41,0.54:0.1,1:0.79";;
+            atom) flags="piecewise 0.54:0.1,1:0.79";;
+            de.haeckerfelix.Shortwave) flags="piecewise 0.23:0.74,0.29:0.65,0.6:0.19,0.66:0.1,1:0.61";;
+            com.frac_tion.teleport) flags="piecewise 0:0.88,0.25:0.88,0.31:0.88,0.44:0.74,0.87:0.11,1:0.3";;
+            hotspot) flags="piecewise 0.36:0.67,0.57:0.36,0.74:0.1,1:0.49";;
+            com.github.phase1geo.minder) flags="piecewise 0.25:0.88,0.28:0.88,0.49:0.71,0.61:0.53,0.89:0.11,1:0.26";;
+            kalzium) flags="piecewise 0.25:0.39,0.45:0.11,0.71:0.5,1:0.88";;
+            geogebra) flags="piecewise 0.24:0.39,0.43:0.1,1:0.88";;
+            warmux) flags="piecewise 0.31:0.1,0.8:0.84,0.84:0.88,1:0.88";;
+            audacious) flags="piecewise 0.31:0.1,1:0.88";;
+            openmw) flags="piecewise 0.62:0.11,1:0.68";;
+            resolve) flags="piecewise 0.27:0.1,0.44:0.36,0.66:0.69,0.94:0.88,1:0.88";;
+            freeorion) flags="piecewise 0.21:0.28,0.33:0.1,0.46:0.3,1:0.88";;
+            gdlauncher) flags="piecewise 0.31:0.1,1:0.88";;
+            nitrogen) flags="piecewise 0.37:0.11,0.55:0.38,1:0.88";;
+            xnview) flags="piecewise 0.48:0.29,0.61:0.1,1:0.69";;
+            software-properties) flags="piecewise 0.41:0.1,0.53:0.28,1:0.88";;
+            filelight) flags="piecewise 0.31:0.3,0.44:0.11,0.59:0.32,1:0.88";;
+            plank) flags="piecewise 0.31:0.43,0.53:0.1,1:0.8";;
+            nexuiz) flags="piecewise 0.31:0.1,0.72:0.72,1:0.88";;
+            xnconvert) flags="piecewise 0.49:0.28,0.61:0.1,1:0.69";;
+            btrfs-assistant) flags="piecewise 0.31:0.46,0.55:0.1,1:0.77";;
+            tidal-hifi) flags="piecewise 0.25:0.11,1:0.88";;
+            com.github.sdv43.whaler) flags="piecewise 0.26:0.31,0.35:0.18,0.5:0.25,1:0.88";;
+            deltachat) flags="piecewise 0.35:0.11,1:0.88";;
+            io.github.jeffshee.Hidamari) flags="piecewise 0.28:0.76,0.41:0.56,0.49:0.44,0.69:0.14,0.74:0.13,0.86:0.31,1:0.52";;
+            converseen) flags="piecewise 0.31:0.1,0.6:0.54,0.72:0.72,1:0.88";;
+            kdiamond) flags="piecewise 0.43:0.8,0.58:0.57,0.64:0.48,0.89:0.11,1:0.26";;
+            stardew-valley) flags="piecewise 0.25:0.87,0.38:0.68,0.66:0.26,0.76:0.11,1:0.45";;
+            org.olivevideoeditor.Olive) flags="piecewise 0.57:0.11,0.89:0.57,1:0.74";;
+            bitwig-studio) flags="piecewise 0.47:0.11,1:0.88";;
+            teamspeak3) flags="piecewise 0.14:0.28,0.26:0.1,1:0.88";;
+            mpc-qt) flags="piecewise 0.31:0.1,0.83:0.88,1:0.88";;
+            deadbeef) flags="piecewise 0.31:0.1,0.69:0.67,1:0.88";;
+            polychromatic) flags="piecewise 0.25:0.11,0.78:0.88,1:0.88";;
+            org.gnome.Tour) flags="piecewise 0.33:0.1,0.46:0.3,0.55:0.43,0.6:0.5,0.75:0.73,1:0.88";;
+            unityhub) flags="piecewise 0.19:0.88,0.25:0.88,0.34:0.88,0.89:0.11,1:0.26";;
+            org.fooyin.fooyin) flags="piecewise 0.31:0.1,1:0.88";;
+            org.nickvision.tubeconverter) flags="piecewise 0.37:0.11,1:0.88";;
+            jdownloader) flags="piecewise 0.27:0.1,0.52:0.48,0.69:0.73,0.82:0.88,1:0.88";;
+            mixxx) flags="piecewise 0.17:0.31,0.27:0.16,0.31:0.1,0.57:0.49,1:0.88";;
+            pragha) flags="piecewise 0.41:0.1,1:0.88";;
+            kid3) flags="piecewise 0.49:0.65,0.86:0.1,1:0.31";;
+            ckb-next) flags="piecewise 0.25:0.11,0.29:0.17,0.33:0.23,0.41:0.35,0.46:0.42,0.52:0.51,0.59:0.62,0.68:0.75,0.76:0.87,0.89:0.88,1:0.88";;
+            java) flags="piecewise 0.42:0.1,1:0.88";;
+            stoken-gui) flags="piecewise 0:0.54,0.29:0.11,0.57:0.51,0.78:0.83,0.99:0.88";;
+            clamav) flags="piecewise 0.17:0.4,0.37:0.1,1:0.88";;
+            skanlite) flags="piecewise 0.31:0.88,0.4:0.84,0.89:0.11,1:0.26";;
+            onboard) flags="piecewise 0.25:0.88,0.46:0.75,0.77:0.29,0.89:0.11,1:0.26";;
+            viber) flags="piecewise 0.31:0.22,0.39:0.1,1:0.88";;
+            rkward) flags="piecewise 0.31:0.1,0.44:0.3,1:0.88";;
+            cinnamon-virtual-keyboard) flags="piecewise 0.54:0.51,0.81:0.1,1:0.38";;
+            umbrello) flags="piecewise 0.21:0.88,0.89:0.11,0.96:0.2,1:0.26";;
+            okteta) flags="piecewise 0.31:0.1,0.4:0.24,1:0.88";;
+            pinta) flags="piecewise 0:0.68,0.25:0.3,0.38:0.11,0.46:0.21,0.62:0.45,0.73:0.62,0.76:0.66,0.92:0.88,1:0.88";;
+            pacseek) flags="piecewise 0.25:0.1,0.89:0.88,1:0.88";;
+            denemo) flags="piecewise 0.54:0.1,0.7:0.34,1:0.79";;
+            com.rafaelmardojai.Blanket) flags="piecewise 0.34:0.1,0.4:0.19,0.48:0.31,0.74:0.7,0.82:0.82,1:0.88";;
+            com.github.maoschanz.drawing) flags="piecewise 0.23:0.88,0.29:0.88,0.32:0.88,0.45:0.77,0.89:0.11,1:0.26";;
+            cisco-anyconnect) flags="piecewise 0.49:0.71,0.67:0.44,0.89:0.11,1:0.26";;
+            de.haeckerfelix.Fragments) flags="piecewise 0.27:0.1,0.32:0.17,0.4:0.29,0.48:0.41,0.52:0.47,0.55:0.52,0.62:0.62,0.66:0.68,0.74:0.8,1:0.88";;
+            freeoffice-presentations) flags="piecewise 0.56:0.1,1:0.76";;
+            menulibre) flags="piecewise 0.49:0.71,0.54:0.63,0.89:0.11,1:0.26";;
+            kmenuedit) flags="piecewise 0.54:0.63,0.61:0.53,0.89:0.11,1:0.26";;
+            4kyoutubetomp3) flags="piecewise 0.55:0.1,1:0.77";;
+            tor) flags="piecewise 0.23:0.1,1:0.88";;
+            jockey) flags="piecewise 0:0.87,0.31:0.41,0.51:0.11,0.72:0.41,0.78:0.5,1:0.83";;
+            tokodon) flags="piecewise 0.31:0.64,0.67:0.1,0.89:0.43,1:0.6";;
+            redeclipse) flags="piecewise 0.31:0.1,0.4:0.24,1:0.88";;
+            hardinfo2) flags="piecewise 0.15:0.55,0.4:0.17,0.45:0.1,0.55:0.25,0.64:0.39,0.89:0.76,1:0.88";;
+            mailspring) flags="piecewise 0.72:0.1,1:0.52";;
+            pulseeffects) flags="piecewise 0.56:0.11,0.86:0.54,1:0.75";;
+            warpinator) flags="piecewise 0.3:0.1,1:0.88";;
+            copyq) flags="piecewise 0.71:0.1,0.85:0.31,0.89:0.37,1:0.54";;
+            librecad) flags="piecewise 0.31:0.88,0.68:0.58,1:0.1";;
+            betterbird) flags="piecewise 0.48:0.56,0.79:0.11,1:0.42";;
+            compton) flags="piecewise 0.67:0.11,1:0.6";;
+            dust3d) flags="piecewise 0.31:0.1,1:0.88";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
