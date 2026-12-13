@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
-  <g stroke="#5c2e47" stroke-width="2" stroke-linejoin="round">
-    <path d="M64 8 116 37 64 66 12 37z" fill="#dea1bf"/>
-    <path d="M12 40 64 69v47L12 87z" fill="#c88dab"/>
-    <path d="M64 69 116 40v47L64 116z" fill="#915d78"/>
-    <path d="M64 8 116 37 64 66 12 37z" fill="none" stroke="#d196b3" stroke-width="1"/>
+  <g stroke="#373c57" stroke-width="2" stroke-linejoin="round">
+    <path d="M64 8 116 37 64 66 12 37z" fill="#acb1d1"/>
+    <path d="M12 40 64 69v47L12 87z" fill="#999ebd"/>
+    <path d="M64 69 116 40v47L64 116z" fill="#676c89"/>
+    <path d="M64 8 116 37 64 66 12 37z" fill="none" stroke="#a1a6c6" stroke-width="1"/>
   </g>
 </svg>
