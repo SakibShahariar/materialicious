@@ -84,6 +84,7 @@ function ensure(name) {
   if (!state[name]) state[name] = {issues:auditFlags(name).slice(), note:"", perfect:false};
   if (state[name].perfect === undefined) state[name].perfect = false;
   state[name].issues = (state[name].issues || []).filter(x => ISSUE_KEYS.includes(x));
+  if (state[name].perfect) state[name].note = "";
   return state[name];
 }
 ICONS.forEach(c => ensure(c.name));
@@ -135,7 +136,7 @@ function render(filter="all", q="") {
     pcb.onchange = () => {
       const cur = ensure(c.name);
       cur.perfect = pcb.checked;
-      if (pcb.checked) cur.issues = [];
+      if (pcb.checked) { cur.issues = []; cur.note = ""; }
       save(); render(currentFilter, currentQ);
     };
     plab.appendChild(pcb); plab.appendChild(document.createTextNode("✓ Perfect"));
