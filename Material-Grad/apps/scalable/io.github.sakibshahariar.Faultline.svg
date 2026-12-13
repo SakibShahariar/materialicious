@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#94b6c2"/>
-      <stop offset="1" stop-color="#9cbeca"/>
+      <stop offset="0" stop-color="#78b8df"/>
+      <stop offset="1" stop-color="#7fc0e8"/>
     </linearGradient>
     <linearGradient id="crack" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#173a43"/>
-      <stop offset="1" stop-color="#284b55"/>
+      <stop offset="0" stop-color="#053951"/>
+      <stop offset="1" stop-color="#154b65"/>
     </linearGradient>
   </defs>
   <rect x="4" y="4" width="120" height="120" rx="27" fill="url(#bg)"/>
   <path d="M63 17 51 43 68 53 48 75 64 84 55 111"
-        fill="none" stroke="#9dc0cb" stroke-width="13"
+        fill="none" stroke="#80c1ea" stroke-width="13"
         stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M63 17 51 43 68 53 48 75 64 84 55 111"
         fill="none" stroke="url(#crack)" stroke-width="7"
         stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M25 45 43 51M85 72 103 66M24 91 42 86M85 34 102 28"
-        stroke="#1f414b" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+        stroke="#0c4159" stroke-width="4" stroke-linecap="round" opacity=".65"/>
 </svg>

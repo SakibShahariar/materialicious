@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
 <!-- Re-traced (5 bands, 2px dilation, potrace turdsize 6 alphamax 1) from original Steam artwork for thicker small-size strokes. -->
 <g transform="translate(0 128) scale(0.025 -0.025)">
-<path fill="#97b9c5" d="M2730 4868 c-66 -108 -281 -749 -282 -840 0 -63 26 -105 156 -253
+<path fill="#7abbe2" d="M2730 4868 c-66 -108 -281 -749 -282 -840 0 -63 26 -105 156 -253
 240 -271 276 -381 167 -498 -38 -42 -71 -56 -158 -68 -108 -15 -119 -26 -160
 -167 -50 -173 -124 -288 -348 -542 -245 -279 -399 -483 -470 -625 -65 -131
 -62 -152 45 -290 81 -105 97 -141 116 -255 27 -172 101 -402 148 -465 17 -21
