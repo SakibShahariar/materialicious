@@ -57,4 +57,5 @@ No red result was confirmed from the status data retrieved during setup.
 
 | Date | Reviewed range / checkpoint | Result summary |
 |---|---|---|
+| 2026-12-13 | Partial session entries: `52b73da6ebb4efaa78e860cd354066a053bec5a9` (apps: graduated ramps/PokeMMO rebuild), `e5979008080a767f16da5d44cdf4973067d5ad9a` (GUI regen); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` not advanced (intervening range not yet audited) | Both observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
 | 2026-11-02 | Initial checkpoint: `a54d5a1d32e75f1412f0273c59d3a5b46d637978` | Latest commit queried; empty status response recorded as unavailable. Earlier history not retroactively audited. |
