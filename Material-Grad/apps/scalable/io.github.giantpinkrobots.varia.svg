@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
-  <path d="M20 12h88a8 8 0 0 1 8 8v72l-16 16H20a8 8 0 0 1-8-8V20a8 8 0 0 1 8-8z" fill="#83b9e2"/>
-  <path d="M20 12h88a8 8 0 0 1 8 8v4H12v-4a8 8 0 0 1 8-8z" fill="#71a7ce"/>
-  <path d="M59 38h10v20h8L64 78 51 58h8z" fill="#0b405b"/>
-  <rect x="50" y="84" width="28" height="8" rx="4" fill="#0c405c"/>
+  <path d="M20 12h88a8 8 0 0 1 8 8v72l-16 16H20a8 8 0 0 1-8-8V20a8 8 0 0 1 8-8z" fill="#77bfc3"/>
+  <path d="M20 12h88a8 8 0 0 1 8 8v4H12v-4a8 8 0 0 1 8-8z" fill="#67acb0"/>
+  <path d="M59 38h10v20h8L64 78 51 58h8z" fill="#0a4345"/>
+  <rect x="50" y="84" width="28" height="8" rx="4" fill="#0b4446"/>
   <g fill="none" stroke-width="3">
-    <circle cx="112" cy="66" r="3" stroke="#346989"/>
-    <circle cx="108" cy="78" r="4" stroke="#215573"/>
-    <circle cx="101" cy="89" r="3" stroke="#346989"/>
-    <circle cx="93" cy="99" r="4" stroke="#0c405c"/>
-    <circle cx="83" cy="107" r="3" stroke="#215573"/>
+    <circle cx="112" cy="66" r="3" stroke="#2f6d70"/>
+    <circle cx="108" cy="78" r="4" stroke="#1e595c"/>
+    <circle cx="101" cy="89" r="3" stroke="#2f6d70"/>
+    <circle cx="93" cy="99" r="4" stroke="#0b4446"/>
+    <circle cx="83" cy="107" r="3" stroke="#1e595c"/>
   </g>
-  <path d="M112 92 96 108 80 116" fill="none" stroke="#5b91b5" stroke-width="2"/>
+  <path d="M112 92 96 108 80 116" fill="none" stroke="#539599" stroke-width="2"/>
 </svg>
