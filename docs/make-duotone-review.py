@@ -265,6 +265,8 @@ TEMPLATE = r"""<!DOCTYPE html>
     <button class="chip" data-filter="shape">Shape undefined</button>
     <button class="chip" data-filter="not-an-icon">Not an icon</button>
     <button class="chip" data-filter="perfect">✓ Perfect</button>
+    <button class="chip" data-filter="nonperfect">Non-perfect</button>
+    <button class="chip" data-filter="nonselected">Non-selected</button>
     <span id="stats"></span>
   </div>
   <div class="bar" style="margin-top:10px">
@@ -310,6 +312,8 @@ function render(filter="all", q="") {
     if (filter === "flagged" && !flagged) continue;
     if (filter === "unflagged" && flagged && !e.perfect) continue;
     if (filter === "perfect" && !e.perfect) continue;
+    if (filter === "nonperfect" && e.perfect) continue;
+    if (filter === "nonselected" && (flagged || e.perfect)) continue;
     if (["too-dark","washed","shape","not-an-icon"].includes(filter) && !e.issues.includes(filter)) continue;
     if (q && !c.name.toLowerCase().includes(q)) continue;
     shown++;
