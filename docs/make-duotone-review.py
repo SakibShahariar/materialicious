@@ -58,12 +58,14 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
-# GUI scope: next batch of 5 in registry order following org.squidowl.halloy.
-# Replace with the following five to continue through the queue.
+# GUI scope: next batch of 5 in registry order following page.kramo.Sly.
+# Previous batch (NewsFlash, binary, Fretboard, Siril, Sly) confirmed perfect
+# by the user on 2026-12-13. Replace with the following five to continue.
 # Remove this filter to restore the full list.
 NEW_ICONS = frozenset({
-    'io.gitlab.news_flash.NewsFlash', 'io.github.fizzyizzy05.binary',
-    'dev.bragefuglseth.Fretboard', 'org.siril.Siril', 'page.kramo.Sly',
+    'io.gitlab.adhami3310.Impression', 'org.kde.audex',
+    'io.github.wartybix.Constrict', 'io.github.finefindus.Hieroglyphic',
+    'org.gnome.Manuals',
 })
 
 
