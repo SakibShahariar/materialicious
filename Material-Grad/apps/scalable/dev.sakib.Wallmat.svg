@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
   <!-- Grayscale source for the Material-Grad duotone generator. -->
-  <rect x="10" y="10" width="108" height="108" rx="26" fill="#7ec6ca"/>
+  <rect x="10" y="10" width="108" height="108" rx="26" fill="#75c7cd"/>
   <g transform="rotate(-10 64 64)">
-    <rect x="32" y="26" width="62" height="74" rx="9" fill="#48898c"/>
+    <rect x="32" y="26" width="62" height="74" rx="9" fill="#448a8e"/>
   </g>
   <g transform="rotate(8 64 64)">
-    <rect x="34" y="26" width="62" height="74" rx="9" fill="#205c5e"/>
+    <rect x="34" y="26" width="62" height="74" rx="9" fill="#1e5c60"/>
   </g>
-  <rect x="33" y="29" width="62" height="70" rx="9" fill="#043c3e"/>
-  <circle cx="76" cy="48" r="8" fill="#7ec6ca"/>
-  <path d="M33 84 L52 60 L64 73 L78 55 L95 78 L95 99 L33 99 Z" fill="#7ec6ca"/>
-  <path d="M33 92 L49 79 L62 90 L79 74 L95 90 L95 99 L33 99 Z" fill="#73babd"/>
+  <rect x="33" y="29" width="62" height="70" rx="9" fill="#043c3f"/>
+  <circle cx="76" cy="48" r="8" fill="#75c7cd"/>
+  <path d="M33 84 L52 60 L64 73 L78 55 L95 78 L95 99 L33 99 Z" fill="#75c7cd"/>
+  <path d="M33 92 L49 79 L62 90 L79 74 L95 90 L95 99 L33 99 Z" fill="#6bbac0"/>
 </svg>

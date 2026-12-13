@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-12 -12 152 152" width="128" height="128">
-<circle cx="64" cy="64" r="58" fill="#7cc4c8"/>
-<circle cx="64" cy="64" r="51" fill="none" stroke="#144d50" stroke-width="5"/>
-<text x="64" y="76" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#144d50">xemu</text>
+<circle cx="64" cy="64" r="58" fill="#74c5ca"/>
+<circle cx="64" cy="64" r="51" fill="none" stroke="#124d51" stroke-width="5"/>
+<text x="64" y="76" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#124d51">xemu</text>
 </svg>
