@@ -1,19 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="-15.36 -15.36 158.72 158.72"><defs><linearGradient id="shadeGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#74c5c7" stop-opacity="0.9"/><stop offset="0.5" stop-color="#3d8283" stop-opacity="0.5"/><stop offset="1" stop-color="#063e40" stop-opacity="0.85"/></linearGradient></defs><g transform="translate(64 64) scale(1.00212) translate(-63.875 -63.375)"><g transform="translate(5 2)"><g transform="translate(0.000000,123.000000) scale(0.100000,-0.100000)"><path d="M1029 1158 c-28 -40 -58 -85 -67 -100 l-16 -28 -432 0 c-422 0 -432
-0 -458 -21 -54 -42 -56 -56 -56 -344 0 -296 4 -320 62 -355 30 -18 50 -20 196
--20 l162 0 0 -145 c0 -80 3 -145 8 -145 4 0 72 65 152 145 l145 145 180 0
-c161 0 183 2 212 20 62 38 64 49 61 365 l-3 284 -29 30 c-16 17 -38 33 -48 37
--16 5 -14 13 24 84 42 77 43 78 24 99 -35 39 -61 28 -117 -51z m-139 -203 c0
--2 -23 -39 -51 -82 -50 -77 -114 -203 -140 -276 -12 -33 -11 -39 4 -54 13 -14
-21 -15 35 -7 32 20 173 209 235 316 63 109 84 127 115 96 13 -13 18 -544 4
--564 -4 -7 -77 -13 -196 -17 l-189 -7 -106 -102 -106 -103 -3 101 -3 101 -97
-6 c-53 4 -140 7 -192 7 -61 0 -100 4 -108 12 -9 9 -12 86 -12 285 0 248 2 273
-18 282 17 10 792 16 792 6z" fill="#5aa6a8"/></g></g></g><g fill="url(#shadeGrad)"><g transform="translate(64 64) scale(1.00212) translate(-63.875 -63.375)"><g transform="translate(5 2)"><g transform="translate(0.000000,123.000000) scale(0.100000,-0.100000)"><path d="M1029 1158 c-28 -40 -58 -85 -67 -100 l-16 -28 -432 0 c-422 0 -432
-0 -458 -21 -54 -42 -56 -56 -56 -344 0 -296 4 -320 62 -355 30 -18 50 -20 196
--20 l162 0 0 -145 c0 -80 3 -145 8 -145 4 0 72 65 152 145 l145 145 180 0
-c161 0 183 2 212 20 62 38 64 49 61 365 l-3 284 -29 30 c-16 17 -38 33 -48 37
--16 5 -14 13 24 84 42 77 43 78 24 99 -35 39 -61 28 -117 -51z m-139 -203 c0
--2 -23 -39 -51 -82 -50 -77 -114 -203 -140 -276 -12 -33 -11 -39 4 -54 13 -14
-21 -15 35 -7 32 20 173 209 235 316 63 109 84 127 115 96 13 -13 18 -544 4
--564 -4 -7 -77 -13 -196 -17 l-189 -7 -106 -102 -106 -103 -3 101 -3 101 -97
-6 c-53 4 -140 7 -192 7 -61 0 -100 4 -108 12 -9 9 -12 86 -12 285 0 248 2 273
-18 282 17 10 792 16 792 6z"/></g></g></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<!-- Rebuilt from official OpenBoard icon (Flathub 128px measured): rounded speech-bubble outline with bottom tail, thick tapered pen diagonally over top-right. Bubble #808080 / pen #ffffff separate tones for duotone ramp. -->
+<path d="M30 32 H98 Q114 32 114 48 V86 Q114 102 98 102 H76 L54 118 L54 102 H30 Q14 102 14 86 V48 Q14 32 30 32 Z" fill="none" stroke="#2e7071" stroke-width="9" stroke-linejoin="round"/>
+<path d="M106 11 Q114 2 120 9 Q124 15 117 23 L89 59 Q83 68 77 70 Q72 71 74 63 L76 55 Q88 32 98 20 Q103 13 106 11 Z" fill="#6bbabc"/>
+</svg>
