@@ -1,17 +1,9 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" width="64" height="64" version="1.1" viewBox="0 0 16.933 16.933" id="svg7" sodipodi:docname="qps.svg" inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)">
-  <sodipodi:namedview id="namedview7" pagecolor="#9c4444" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="4.3531261" inkscape:cx="15.965538" inkscape:cy="42.842775" inkscape:window-width="1226" inkscape:window-height="669" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="0" inkscape:current-layer="svg7" showgrid="false"/>
-  <defs id="defs2">
-    <style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#80d4d6} .ColorScheme-Highlight {color:#80d4d6}</style>
-  </defs>
-  <metadata id="metadata2">
-    <rdf:RDF>
-      <cc:Work rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <path style="fill:#80d4d6;fill-opacity:1;stroke:none;stroke-width:0.342745;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:0.3" d="M 7.8758371,2.8726229 A 0.84225672,0.8764432 0 0 0 7.0023591,3.466082 L 5.6722585,7.5896218 H 1.9004436 a 0.84217249,0.87635556 0 0 0 -0.842131,0.8763133 0.84217249,0.87635556 0 0 0 0.842131,0.8768 h 4.3772149 a 0.84225672,0.8764432 0 0 0 0.7986207,-0.59784 L 7.4786316,7.4971223 8.2987743,13.314382 a 0.84225672,0.8764432 0 0 0 1.631865,0.151901 L 11.26074,9.3427421 h 3.771815 A 0.84217249,0.87635556 0 0 0 15.874687,8.4659351 0.84217249,0.87635556 0 0 0 15.032555,7.5896218 H 10.655341 A 0.84225672,0.8764432 0 0 0 9.8567173,8.1874623 L 9.4543663,9.4352361 8.6342233,3.6179758 A 0.84225672,0.8764432 0 0 0 7.8758371,2.8726229 Z" id="path8" class="ColorScheme-Text"/>
-  <g aria-label="Terminal" id="text2284" style="font-size:1.76385px;opacity:1;fill:#999999;stroke-width:0.529156" transform="matrix(0.9593074,0,0,0.9593074,-0.91999214,-0.54196056)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" version="1">
+ <rect style="opacity:0.2" width="56" height="56" x="4" y="5" rx="16.8" ry="16.8" fill="#2c6d6e"/>
+ <rect style="fill:#6cbcbe" width="56" height="56" x="4" y="4" rx="16.8" ry="16.8"/>
+ <path style="opacity:0.15" d="M 7.15625,11 C 6.4853716,11.934306 5.8995614,12.934673 5.4296876,14 H 58.570312 C 58.100438,12.934673 57.514628,11.934306 56.84375,11 Z m -3.0625,8 C 4.0312716,19.591447 4,20.192234 4,20.800782 V 22 H 60 V 20.800782 C 60,20.192234 59.968728,19.591447 59.90625,19 Z M 4,27 v 3 h 56 v -3 z m 0,8 v 3 h 56 v -3 z m 0,8 v 0.19922 C 4,44.154144 4.0827564,45.089408 4.234375,46 H 59.765624 C 59.917244,45.089408 60,44.154144 60,43.199218 V 43 Z m 1.9101562,8 c 0.5621126,1.074862 1.2393746,2.078934 2.0117188,3 h 48.156249 c 0.772346,-0.921066 1.449608,-1.925138 2.01172,-3 z" fill="#2c6d6e"/>
+ <path style="opacity:0.2;fill:none;stroke:#2c6d6e;stroke-width:6;stroke-linejoin:round" d="m 4,32.000662 h 8.4 l 7,-13.999999 5.6,25.999999 9.8,-29.999999 7,35.999999 8.4,-18 H 60"/>
+ <path style="fill:none;stroke:#1b585a;stroke-width:6;stroke-linejoin:round" d="m 4,31 h 8.4 l 7,-14 5.6,26 9.8,-30 7,36 8.4,-18 H 60"/>
+ <path style="opacity:0.1;fill:#0c4647" d="M 20.800781 4 C 11.493581 4 4 11.493581 4 20.800781 L 4 21.800781 C 4 12.493581 11.493581 5 20.800781 5 L 43.199219 5 C 52.506419 5 60 12.493581 60 21.800781 L 60 20.800781 C 60 11.493581 52.506419 4 43.199219 4 L 20.800781 4 z"/>
+ <path style="fill:#0c4647;opacity:0.2" d="M 34.986328 10.005859 A 3.0003 3.0003 0 0 0 31.949219 12.068359 L 25.595703 31.517578 L 22.332031 16.369141 A 3.0003 3.0003 0 0 0 16.716797 15.658203 L 10.544922 28 L 4 28 L 4 29 L 10.544922 29 L 16.716797 16.658203 A 3.0003 3.0003 0 0 1 22.332031 17.369141 L 25.595703 32.517578 L 31.949219 13.068359 A 3.0003 3.0003 0 0 1 34.986328 11.005859 A 3.0003 3.0003 0 0 1 37.744141 13.427734 L 42.982422 40.371094 L 47.482422 30.730469 A 3.0003 3.0003 0 0 1 50.199219 29 L 60 29 L 60 28 L 50.199219 28 A 3.0003 3.0003 0 0 0 47.482422 29.730469 L 42.982422 39.371094 L 37.744141 12.427734 A 3.0003 3.0003 0 0 0 34.986328 10.005859 z"/>
 </svg>

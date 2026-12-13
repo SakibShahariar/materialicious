@@ -1,16 +1,15 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" width="64" height="64" version="1.1" viewBox="0 0 16.933 16.933" id="svg7" sodipodi:docname="org.kde.kwalletmanager5.svg" inkscape:version="1.4.2 (ebf0e940d0, 2025-05-08)">
-  <sodipodi:namedview id="namedview7" pagecolor="#9c4444" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="6.15625" inkscape:cx="15.918782" inkscape:cy="29.725888" inkscape:window-width="2560" inkscape:window-height="1376" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-maximized="1" inkscape:current-layer="svg7" showgrid="false"/>
-  <defs id="defs2">
-    <style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#80d4d6} .ColorScheme-Highlight {color:#80d4d6}</style>
-  </defs>
-  <metadata id="metadata2">
-    <rdf:RDF>
-      <cc:Work rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <path id="path2" style="fill:#80d4d6;fill-opacity:1" class="ColorScheme-Text" d="M 109.49926 68.000273 C 93.759166 68.000273 81.000712 80.758723 81.000712 96.498823 C 81.000712 112.23882 93.759166 125.00237 109.49926 125.00237 C 125.23926 125.00237 137.99781 112.23882 137.99781 96.498823 C 137.99781 80.758723 125.23926 68.000273 109.49926 68.000273 z M 156.5009 86.997642 C 151.6549 86.997642 147.18069 88.601276 143.58469 91.306376 C 144.41069 93.962076 144.85783 96.786747 144.85783 99.714147 C 144.85783 107.01075 142.09545 113.65957 137.55845 118.67657 C 141.18845 125.41657 148.3099 130.0001 156.5009 130.0001 C 168.3749 130.0001 177.99963 120.37537 177.99963 108.50137 C 177.99963 96.626766 168.3749 86.997642 156.5009 86.997642 z M 109.49926 141.99765 C 79.614666 141.99765 53.999984 153.92813 53.999984 179.48313 L 53.999984 188.00074 L 164.99854 188.00074 L 164.99854 179.48313 C 164.99854 153.92813 139.38426 141.99765 109.49926 141.99765 z M 157.00017 143.00119 C 153.80117 143.00119 150.6628 143.1804 147.6338 143.5404 C 162.3528 149.3384 172.28794 160.01819 172.28794 175.99819 L 172.28794 178.99883 L 199.99764 178.99883 L 199.99764 172.33352 C 199.99764 152.33352 180.15417 143.00119 157.00017 143.00119 z " transform="matrix(0.10350115,0,0,0.10350115,-4.6449505,-4.7287321)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" version="1.1">
+ <rect style="opacity:0.2" width="44" height="30" x="16" y="27" ry="2" fill="#0c4647"/>
+ <rect style="fill:#124d4e" width="44" height="30" x="16" y="26" ry="2"/>
+ <rect style="fill:#0c4647" width="44" height="6" x="16" y="46"/>
+ <path style="fill:#58a2a4;opacity:0.2" d="m48 27h10c1.117 0 2 0.883 2 2v-1c0-1.133-0.875-2-2-2h-10z"/>
+ <rect style="opacity:0.2" width="44" height="30" x="4" y="9" ry="2" fill="#0c4647"/>
+ <rect style="fill:#6ebec0" width="44" height="30" x="4" y="8" ry="2"/>
+ <rect style="opacity:0.1" width="18" height="18" x="8" y="13" ry="2" fill="#0c4647"/>
+ <path style="fill:#0c4647" d="M 30,14 V 16 H 39 V 14 Z M 41,14 V 16 H 44 V 14 Z"/>
+ <path style="fill:#216061" d="M 30,18 V 20 H 44 V 18 Z M 30,22 V 24 H 34 V 22 Z M 36,22 V 24 H 44 V 22 Z"/>
+ <rect style="opacity:0.2" width="6" height="6" x="38" y="28" fill="#0c4647"/>
+ <rect style="fill:#205e60" width="18" height="18" x="8" y="12" ry="2"/>
+ <path style="fill:#6ebec0" d="M 17,16 A 3,3 0 0 0 14,19 3,3 0 0 0 17,22 3,3 0 0 0 20,19 3,3 0 0 0 17,16 Z M 17,24 C 12,24 12,27 12,27 V 28 H 22 V 27 C 22,27 22,24 17,24 Z"/>
+ <path style="fill:#58a2a4;opacity:0.2" d="M 6 8 C 4.892 8 4 8.892 4 10 L 4 11 C 4 9.892 4.892 9 6 9 L 46 9 C 47.108 9 48 9.892 48 11 L 48 10 C 48 8.892 47.108 8 46 8 L 6 8 z"/>
 </svg>

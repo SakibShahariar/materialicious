@@ -1,18 +1,10 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" width="64" height="64" version="1.1" viewBox="0 0 16.933 16.933" id="svg7" sodipodi:docname="org.xfce.ScreenSaver.svg" inkscape:version="1.4 (e7c3feb100, 2024-10-09)">
-  <sodipodi:namedview id="namedview7" pagecolor="#9c4444" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="6.15625" inkscape:cx="19.573604" inkscape:cy="29.725888" inkscape:window-width="1183" inkscape:window-height="941" inkscape:window-x="35" inkscape:window-y="32" inkscape:window-maximized="0" inkscape:current-layer="svg7" showgrid="false"/>
-  <defs id="defs2">
-    <style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#80d4d6} .ColorScheme-Highlight {color:#80d4d6}</style></defs>
-  <metadata id="metadata2">
-    <rdf:RDF>
-      <cc:Work rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <g id="g7" transform="matrix(0.9943301,0,0,0.9943301,0.26478321,0.14831501)" style="fill:#80d4d6;fill-opacity:1;stroke:none;stroke-width:0.441494;stroke-dasharray:none;stroke-opacity:0.3" class="ColorScheme-Text">
-    <path d="m 12.109,5 c 0.62,0.75 0.995,1.71 0.995,2.76 A 4.344,4.344 0 0 1 8.76,12.104 C 7.71,12.104 6.75,11.728 6,11.109 A 5.055,5.055 0 0 0 10.932,15 5.068,5.068 0 0 0 16,9.932 5.055,5.055 0 0 0 12.109,5 Z M 6.511,1.79 c 0.4,0 0.721,0.322 0.721,0.721 A 0.72,0.72 0 0 1 6.512,3.232 0.72,0.72 0 0 1 5.79,2.512 c 0,-0.4 0.322,-0.722 0.721,-0.722 z m 4,1.023 a 0.699,0.699 0 1 1 0,1.398 0.697,0.697 0 0 1 -0.699,-0.7 c 0,-0.387 0.312,-0.698 0.7,-0.698 z m -3,1.977 c 0.4,0 0.721,0.322 0.721,0.721 A 0.72,0.72 0 0 1 7.512,6.232 0.72,0.72 0 0 1 6.79,5.512 c 0,-0.4 0.322,-0.722 0.721,-0.722 z" color="#bebebe" overflow="visible" id="path2-3" style="fill:#80d4d6;fill-opacity:1;stroke:none;stroke-width:0.441494;stroke-dasharray:none;stroke-opacity:0.3" class="ColorScheme-Text"/>
-    <path d="M 3.505,7.505 2.76,5.25 0.505,4.505 2.76,3.76 3.505,1.505 4.25,3.76 6.505,4.505 4.25,5.25 Z" overflow="visible" id="path4" style="fill:#80d4d6;fill-opacity:1;stroke:none;stroke-width:0.441494;stroke-dasharray:none;stroke-opacity:0.3" class="ColorScheme-Text"/>
-  </g>
-  </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" version="1">
+ <rect style="opacity:0.2" width="56" height="56" x="4" y="5" rx="16.8" ry="16.8" fill="#70c0c2"/>
+ <rect style="fill:#70c0c2" width="56" height="56" x="4" y="4" rx="16.8" ry="16.8"/>
+ <path style="opacity:0.2" d="M 16.5,13.5 14.761719,18.761719 9.5,20.5 14.761719,22.238281 16.5,27.5 18.238281,22.238281 23.5,20.5 18.238281,18.761719 Z m 13,2 -0.994141,3.005859 L 25.5,19.5 28.505859,20.494141 29.5,23.5 30.494141,20.494141 33.5,19.5 30.494141,18.505859 Z m 10,4 -0.496094,1.503906 L 37.5,21.5 39.003906,21.996094 39.5,23.5 39.996094,21.996094 41.5,21.5 39.996094,21.003906 Z m 2.693359,5.300781 c 1.561594,1.89222 2.509766,4.310086 2.509766,6.955078 0,6.045478 -4.901534,10.947266 -10.947266,10.947266 -2.644992,0 -5.06281,-0.948172 -6.955078,-2.509766 C 28.124411,45.835389 33.183036,50 39.228516,50 46.281744,50 52,44.281742 52,37.228516 52,31.182782 47.835387,26.124283 42.193359,24.800781 Z" fill="#70c0c2"/>
+ <path style="fill:#0c4647" d="m 42.193722,23.799922 c 1.561594,1.89222 2.50861,4.310714 2.50861,6.955706 0,6.045478 -4.900896,10.946626 -10.946628,10.946626 -2.644992,0 -5.063436,-0.94699 -6.955704,-2.508584 C 28.12363,44.8357 33.183412,49 39.228892,49 46.28212,49 52,43.282118 52,36.228892 52,30.183158 47.8357,25.123502 42.193672,23.8 Z"/>
+ <path style="fill:#0c4647" d="M 16.5,26.5 14.761467,21.238532 9.5,19.5 14.761467,17.761467 16.5,12.499999 18.238533,17.761467 23.5,19.5 18.238533,21.238532 Z"/>
+ <path style="fill:#0c4647" d="M 29.5,22.5 28.506552,19.493446 25.5,18.5 28.506552,17.506553 29.5,14.499999 30.493446,17.506553 33.5,18.5 30.493446,19.493446 Z"/>
+ <path style="fill:#0c4647" d="M 39.5,22.5 39.003278,20.996722 37.5,20.5 39.003278,20.003278 39.5,18.499999 39.996722,20.003278 41.5,20.5 39.996722,20.996722 Z"/>
+ <path style="opacity:0.1;fill:#0c4647" d="M 20.800781 4 C 11.493581 4 4 11.493581 4 20.800781 L 4 21.800781 C 4 12.493581 11.493581 5 20.800781 5 L 43.199219 5 C 52.506419 5 60 12.493581 60 21.800781 L 60 20.800781 C 60 11.493581 52.506419 4 43.199219 4 L 20.800781 4 z"/>
+</svg>
