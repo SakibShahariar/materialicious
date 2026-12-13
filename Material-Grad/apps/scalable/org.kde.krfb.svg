@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#a0d49b">
- <g transform="translate(64 64) scale(5.37127) translate(-15.98438 -15.98438)" style="color:#a0d49b">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#80d4d6">
+ <g transform="translate(64 64) scale(5.37127) translate(-15.98438 -15.98438)" style="color:#80d4d6">
 
     <defs id="defs1">
         <style id="current-color-scheme" type="text/css">
         .ColorScheme-Text {
-            color:#a0d49b;
+            color:#80d4d6;
         }
         .ColorScheme-Background {
-            color:#a0d49b;
+            color:#80d4d6;
         }
         .ColorScheme-PositiveText {
-            color:#a0d49b;
+            color:#80d4d6;
         }
         .ColorScheme-NeutralText {
-            color:#a0d49b;
+            color:#80d4d6;
         }
         .ColorScheme-NegativeText {
-            color:#a0d49b;
+            color:#80d4d6;
         }
         </style>
     </defs>
