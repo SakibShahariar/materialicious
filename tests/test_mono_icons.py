@@ -53,6 +53,26 @@ class MonoIconsTests(unittest.TestCase):
         self.assertIn("fill='#c9bfff'", quoted_result)
         self.assertIn('stroke="#c9bfff"', quoted_result)
 
+    def test_prefixed_svg_namespace_is_normalized_to_default(self):
+        # Regression: sources serialized with a prefixed default namespace
+        # (<ns0:svg xmlns:ns0="...">) crash GTK4 apps at window-icon
+        # realization. Generation must emit a plain default xmlns while
+        # leaving unrelated namespaces untouched.
+        source = (
+            '<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" '
+            'xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="64" height="64">'
+            '<ns0:rect x="10" y="10" width="44" height="44" fill="#000000"/>'
+            '<ns0:g><ns0:path inkscape:label="glyph" fill="#ffffff" d="M0 0h1v1z"/></ns0:g>'
+            '</ns0:svg>'
+        )
+        ramp = mono_icons.build_ramp("#000000", "#c9bfff", 0.5, linear=True)
+        recolored, count = mono_icons.recolor_content(source, ramp)
+        self.assertEqual(count, 2)
+        self.assertNotIn("ns0:", recolored)
+        self.assertIn('<svg xmlns="http://www.w3.org/2000/svg"', recolored)
+        self.assertIn('<path inkscape:label="glyph" fill="#c9bfff"', recolored)
+        self.assertIn('xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"', recolored)
+
     def test_named_and_modern_colors_are_reported_as_unsupported(self):
         source = (
             '<svg><path fill="red"/><path fill="rgba(1, 2, 3, 0.5)"/>'

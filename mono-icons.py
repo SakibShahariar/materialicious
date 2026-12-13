@@ -354,7 +354,44 @@ def inject_default_fill(content: str) -> str:
     return injected
 
 
+SVG_NS_PREFIX_RE = re.compile(
+    r"""xmlns:([A-Za-z_][\w.-]*)\s*=\s*(["'])http://www\.w3\.org/2000/svg\2"""
+)
+SVG_DEFAULT_NS_RE = re.compile(
+    r"""(?<![\w.:-])xmlns\s*=\s*(["'])http://www\.w3\.org/2000/svg\1"""
+)
+
+
+def normalize_svg_namespace(content: str) -> str:
+    # Some sources (ElementTree-style serialization) prefix every SVG
+    # element: <ns0:svg xmlns:ns0="http://www.w3.org/2000/svg">. That is
+    # valid XML and librsvg/glycin render it fine, but GTK4's icon-theme
+    # loader fails on the prefixed tags when realizing a window icon
+    # (gtk_window_realize_icon -> icon_list_from_theme dereferences the
+    # missing texture and the app segfaults on launch; observed with
+    # org.gnome.Extensions and Extension Manager under Material-Grad).
+    # Rewrite the prefixed default namespace to a plain default xmlns,
+    # leaving other namespaces (inkscape:, sodipodi:, xlink:) untouched.
+    for prefix in {m.group(1) for m in SVG_NS_PREFIX_RE.finditer(content)}:
+        escaped = re.escape(prefix)
+        if SVG_DEFAULT_NS_RE.search(content):
+            content = re.sub(
+                r"""\s+xmlns:""" + escaped + r"""\s*=\s*(["'])http://www\.w3\.org/2000/svg\1""",
+                "",
+                content,
+            )
+        else:
+            content = re.sub(
+                r"""xmlns:""" + escaped + r"""\s*=\s*(["'])http://www\.w3\.org/2000/svg\1""",
+                r"xmlns=\1http://www.w3.org/2000/svg\1",
+                content,
+            )
+        content = re.sub(r"<(/?)" + escaped + r":", r"<\1", content)
+    return content
+
+
 def recolor_content(content: str, ramp) -> tuple[str, int]:
+    content = normalize_svg_namespace(content)
     def repl(m):
         if m.group(1) is not None:
             prop, val = m.group(1), m.group(2)
