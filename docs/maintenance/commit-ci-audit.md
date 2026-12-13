@@ -57,6 +57,7 @@ No red result was confirmed from the status data retrieved during setup.
 
 | Date | Reviewed range / checkpoint | Result summary |
 |---|---|---|
+| 2026-12-14 | Partial session entry: `03d5462a8596a8b2bbf96ede4761b89d623fc13d` (GUI regen for Mousam shadow/glow fix); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
 | 2026-12-14 | Partial session entry: `896eee2300b2d72c37ecce33183af2759d904b31` (GUI regen for DevToolbox rebuild); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
 | 2026-12-14 | Partial session entry: `00389bb5ce4fb3029332ecd001de6efe4cef5efd` (GUI regen for Upscaler shadow fix); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
 | 2026-12-14 | Partial session entry: `7f34819b2c42487a9ddcb1ea5d09c9f24eef03e7` (GUI regen for Upscaler structured tones); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
