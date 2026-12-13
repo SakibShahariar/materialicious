@@ -58,14 +58,71 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
-# GUI scope: next batch of 5 in registry order following page.kramo.Sly.
-# Previous batch (NewsFlash, binary, Fretboard, Siril, Sly) confirmed perfect
-# by the user on 2026-12-13. Replace with the following five to continue.
-# Remove this filter to restore the full list.
+# GUI scope: newest 300 registry icons (indices 902-1201 of 1202).
+# This remains the working review set; batches of five were only a
+# presentation narrowing. Browser ticks persist by icon name across
+# scope changes. Remove this filter to restore the full list.
 NEW_ICONS = frozenset({
-    'io.gitlab.adhami3310.Impression', 'org.kde.audex',
-    'io.github.wartybix.Constrict', 'io.github.finefindus.Hieroglyphic',
-    'org.gnome.Manuals',
+    'org.raspberrypi.rpi-imager', 'mkvtoolnix-gui', 'org.kde.ktouch', 'kwin', 'org.jellyfin.JellyfinDesktop',
+    'org.kde.konsole', 'org.kde.kwrite', 'preferences-ubuntu-panel', 'preferences-desktop-screensaver', 'preferences-color',
+    'cheese', 'org.videolan.VLC', 'eog', 'org.telegram.desktop', 'preferences-system-sharing',
+    'org.eclipse.Java', 'io.github.shiftey.Desktop', 'system-software-install', 'system-software-installer', 'org.xfce.terminal',
+    'preferences-system-privacy', 'com.transmissionbt.Transmission', 'preferences-desktop-remote-desktop', 'rhythmbox', 'system-users',
+    'com.tencent.WeChat', 'org.kde.falkon', 'system-file-manager', 'eu.betterbird.Betterbird', 'net.waterfox.waterfox',
+    'preferences-system-search', 'preferences-desktop-wallpaper', 'preferences-system-notifications', 'preferences-desktop-display', 'display',
+    'system-help', 'preferences-system-power', 'org.tenacityaudio.Tenacity', 'preferences-system-network', 'preferences-system-time',
+    'com.mastermindzh.tidal-hifi', 'preferences-system-network-proxy', 'kget', 'com.sweethome3d.Sweethome3d', 'preferences-system-windows',
+    'steam_icon_1086940', 'steam_icon_1096530', 'steam_icon_1105670', 'steam_icon_1145360-alt', 'steam_icon_1145360',
+    'steam_icon_1184370', 'steam_icon_1262560', 'steam_icon_1270580', 'steam_icon_1313140', 'steam_icon_1336490',
+    'steam_icon_1575940', 'steam_icon_1581770', 'steam_icon_1590910', 'steam_icon_1604030', 'steam_icon_1669000',
+    'steam_icon_1882240', 'steam_icon_1882280', 'steam_icon_1934680', 'steam_icon_200510', 'steam_icon_203160',
+    'steam_icon_2071280', 'steam_icon_2118810', 'steam_icon_2186680', 'steam_icon_2325290', 'steam_icon_2344520',
+    'steam_icon_2478970', 'steam_icon_2525380', 'steam_icon_2623190', 'steam_icon_268500', 'steam_icon_2694490',
+    'steam_icon_2807150', 'steam_icon_2816950', 'steam_icon_281990', 'steam_icon_2820820', 'steam_icon_2842040',
+    'steam_icon_3017860', 'steam_icon_368260', 'steam_icon_379720', 'steam_icon_391220', 'steam_icon_424370',
+    'steam_icon_455910', 'steam_icon_489830', 'steam_icon_7000', 'steam_icon_750130', 'steam_icon_750920',
+    'steam_icon_782330', 'steam_icon_8000', 'steam_icon_8140', 'steam_icon_990080', 'dev.fredol.open-tv',
+    'com.jeffser.Alpaca', 'org.kde.iconexplorer', 'io.github.ilya_zlobintsev.LACT', 'io.github.TheWisker.Cavasik', 'io.github.nokse22.high-tide',
+    'net.nokyan.Resources', 'eu.fortysixandtwo.chessclock', 'gg.minion.Minion', 'org.pgadmin.pgadmin4', 'org.kde.ktrip',
+    'org.rncbc.qpwgraph', 'org.kde.telly-skout', 'dev.geopjr.Tuba', 'xyz.safeworlds.hiit', 'io.gitlab.theevilskeleton.Upscaler',
+    'io.github.wivrn.wivrn', 'io.github.diegoivan.pdf_metadata_editor', 'io.github.totoshko88.RustConn', 'io.github.nokse22.inspector', 'me.iepure.devtoolbox',
+    'org.mozilla.vpn', 'io.github.shiiion.primehack', 'io.github.mrvladus.List', 'com.pokemmo.PokeMMO', 'dev.edfloreshz.Tasks',
+    'io.github.amit9838.mousam', 'org.squidowl.halloy', 'io.gitlab.news_flash.NewsFlash', 'io.github.fizzyizzy05.binary', 'dev.bragefuglseth.Fretboard',
+    'org.siril.Siril', 'page.kramo.Sly', 'io.gitlab.adhami3310.Impression', 'org.kde.audex', 'io.github.wartybix.Constrict',
+    'io.github.finefindus.Hieroglyphic', 'org.gnome.Manuals', 'io.gitlab.elescoute.spacelaunch', 'io.github.wiiznokes.fan-control', 'io.gitlab.liferooter.TextPieces',
+    'org.vinegarhq.Sober', 'dev.eden_emu.eden', 'studio.planetpeanut.Bobby', 'io.github.revisto.drum-machine', 'org.waywallen.waywallen',
+    'dev.goats.xivlauncher', 'org.zdoom.UZDoom', 'jp.nonbili.noutube', 'io.github.giantpinkrobots.flatsweep', 'com.bambulab.BambuStudio',
+    'io.github.CyberTimon.RapidRAW', 'io.gitlab.adhami3310.Converter', 'io.github.fastrizwaan.WineZGUI', 'com.modrinth.ModrinthApp', 'com.pojtinger.felicitas.Sessions',
+    'org.kde.plasmatube', 'org.azahar_emu.Azahar', 'com.ktechpit.ultimate-media-downloader', 'com.usebruno.Bruno', 'ca.vlacroix.Tally',
+    'io.github.idevecore.Valuta', 'org.fkoehler.KTailctl', 'com.onepassword.OnePassword', 're.sonny.Workbench', 'io.github.flattool.Ignition',
+    'org.kde.kcharselect', 'io.itch.itch', 'io.github.tobagin.karere', 'de.haeckerfelix.gradio', 'se.sjoerd.Graphs',
+    'io.github.diegopvlk.Cine', 'io.github.hakandundar34coding.system-monitoring-center', 'de.schmidhuberj.DieBahn', 'org.deskflow.deskflow', 'io.github.prateekmedia.appimagepool',
+    'io.github.zarestia_dev.rclone-manager', 'net.codelogistics.clicker', 'io.github.streetpea.Chiaki4deck', 'de.haeckerfelix.AudioSharing', 'hu.irl.cameractrls',
+    'io.github.aandrew_me.ytdn', 'network.loki.Session', 'io.github.ryubing.Ryujinx', 'io.gdevelop.ide', 'io.github.nozwock.Packet',
+    'com.vixalien.sticky', 'rocks.shy.VacuumTube', 'com.ranfdev.DistroShelf', 'io.github.chnapy.pkvault', 'dev.lizardbyte.app.Sunshine',
+    'io.github.benjamimgois.goverlay', 'io.github.idescriptor.iDescriptor', 'com.surfshark.Surfshark', 'org.cubocore.CoreKeyboard', 'io.github.tanaybhomia.Whisp',
+    'com.opera.opera-gx', 'org.gnome.gitlab.wwarner.Solitaire', 'org.angryip.ipscan', 'dev.deedles.Trayscale', 'net.mkiol.SpeechNote',
+    'io.github.alper_han.crossmacro', 'io.github.seinedkoda.kisel', 'dev.edfloreshz.CosmicTweaks', 'com.markopejic.downloader', 'com.wps.Office',
+    'org.equicord.equibop', 'com.mikrotik.WinBox', 'io.github.cosmic_utils.camera', 'com.rustdesk.RustDesk', 'nl.emphisia.icon',
+    'io.github.chidiwilliams.Buzz', 'nl.andreasknoben.Laser', 'page.codeberg.M23Snezhok.Vinyl', 'dev.skynomads.Seabird', 'io.github.mfat.sshpilot',
+    'io.github.fastrizwaan.WineCharm', 'io.gitlab.secu_design.usb-imager', 'org.kde.dragonplayer', 'com.supermodel3.Supermodel', 'com.thincast.client',
+    'no.bragefuglseth.Keypunch', 'com.qq.QQ', 'org.luanti.luanti', 'org.libreoffice.LibreOffice', 'io.github.debasish_patra_1987.linuxthemestore',
+    'com.orcaslicer.OrcaSlicer', 'moe.launcher.an-anime-game-launcher', 'io.github.hkdb.Aerion', 'io.github.linx_systems.ClamUI', 'com.nuclearplayer.Nuclear',
+    'com.sublimehq.SublimeText', 'io.github.astralvixen.geforce-infinity', 'space.bigrat.mocktail', 'io.github.unknownskl.greenlight', 'io.github.radiolamp.mangojuice',
+    'io.github.dzheremi2.lrcmake-gtk', 'page.codeberg.impromptux.ytdl-gui', 'com.warlordsoftwares.media-downloader', 'xyz.ketok.Speedtest', 'me.proton.Mail',
+    'com.tomjwatson.Emote', 'org.dupot.easyflatpak', 'com.super_productivity.SuperProductivity', 'com.stremio.Service', 'io.github.giantpinkrobots.bootqt',
+    'top.akizip.akizip', 'com.warlordsoftwares.wallpaper-app-4kwall', 'com.mardojai.ForgeSparks', 'my-weather-indicator', 'org.kde.kweather',
+    'plasma-browser-integration', 'tools-report-bug', 'kitty-alt', 'repoman', 'preferences-wireless',
+    'org.gnome.lollypop', 'ytdlp-gui', 'preferences-workspaces', 'windsurf', 'org.kde.krfb',
+    'dolphin.old', 'the-honkers-railway-launcher', 'furmark', 'firedragon', 'handbrake',
+    'krecorder', 'faugus-launcher', 'luanti', 'floorp', 'wayland',
+    'boxes', 'grayjay', 'org.ladybird.Ladybird', 'equibop', 'olive',
+    'simplescan', 'identity', 'inspector', 'moonplayer', 'bottles',
+    'dolphin', 'planify', 'byte', 'NoMachine', 'halloy',
+    'foliate', 'secrets', 'ferdi', 'zen', 'fractal',
+    'loupe', 'recordbox', 'vice', 'curseforge', 'anytype',
+    'protontricks', 'org.cutwire.Drift', 'com.bilelmoussaoui.Authenticator', 'sound', 'start-here',
+    'org.kde.konqueror', 'ibus-hangul', 'kew', 'krita-alt', 'lutris-alt',
 })
 
 
