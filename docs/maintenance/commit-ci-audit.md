@@ -57,6 +57,7 @@ No red result was confirmed from the status data retrieved during setup.
 
 | Date | Reviewed range / checkpoint | Result summary |
 |---|---|---|
+| 2026-12-13 | Partial session entry: `dff7f56d800bcaf759b99250482168641a3e75b2` (GUI regen for stubborn-22 fix round); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
 | 2026-12-13 | Partial session entry: `60b300949f0870639e82ae3a269522df71236c17` (GUI regen for remaining-32 fix round); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
 | 2026-12-13 | Partial session entry: `4658c5ba141110cef7b3cda6b238b9cabf5cdcad` (GUI regen for 36-flag fix round); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
 | 2026-12-13 | Partial session entry: `b341d71bdb6d7fe3ce21fa84975f7820e95cb59e` (GUI restored to newest 300 working set); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
