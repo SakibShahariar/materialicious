@@ -23,7 +23,7 @@
   <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#edge)"/>
   <rect x="12" y="12" width="104" height="100" rx="24" fill="url(#face)"/>
   <rect x="12.75" y="12.75" width="102.5" height="98.5" rx="23.25" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
-  <circle cx="71" cy="60" r="52" fill="url(#glow)" clip-path="url(#faceClip)"/>
+  
   <g stroke="#f6d32d" stroke-width="4.5" stroke-linecap="round">
     <line x1="71.00" y1="33.00" x2="71.00" y2="26.50"/>
     <line x1="86.87" y1="38.16" x2="90.69" y2="32.90"/>
@@ -37,11 +37,7 @@
     <line x1="55.13" y1="38.16" x2="51.31" y2="32.90"/>
   </g>
   <circle cx="71" cy="60" r="22" fill="url(#sun)"/>
-  <g fill="#8cbdf8" transform="translate(0 3)">
-    <rect x="26" y="72" width="66" height="24" rx="12"/>
-    <circle cx="48" cy="74" r="22"/>
-    <circle cx="78" cy="82" r="14"/>
-  </g>
+  
   <g fill="url(#cloud)">
     <rect x="26" y="72" width="66" height="24" rx="12"/>
     <circle cx="48" cy="74" r="22"/>
