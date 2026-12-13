@@ -1095,6 +1095,306 @@ duotone_icons=(
     system-suspend
     io.mpv.Mpv
     builder
+    org.raspberrypi.rpi-imager
+    mkvtoolnix-gui
+    org.kde.ktouch
+    kwin
+    org.jellyfin.JellyfinDesktop
+    org.kde.konsole
+    org.kde.kwrite
+    preferences-ubuntu-panel
+    preferences-desktop-screensaver
+    preferences-color
+    cheese
+    org.videolan.VLC
+    eog
+    org.telegram.desktop
+    preferences-system-sharing
+    org.eclipse.Java
+    io.github.shiftey.Desktop
+    system-software-install
+    system-software-installer
+    org.xfce.terminal
+    preferences-system-privacy
+    com.transmissionbt.Transmission
+    preferences-desktop-remote-desktop
+    rhythmbox
+    system-users
+    com.tencent.WeChat
+    org.kde.falkon
+    system-file-manager
+    eu.betterbird.Betterbird
+    net.waterfox.waterfox
+    preferences-system-search
+    preferences-desktop-wallpaper
+    preferences-system-notifications
+    preferences-desktop-display
+    display
+    system-help
+    preferences-system-power
+    org.tenacityaudio.Tenacity
+    preferences-system-network
+    preferences-system-time
+    com.mastermindzh.tidal-hifi
+    preferences-system-network-proxy
+    kget
+    com.sweethome3d.Sweethome3d
+    preferences-system-windows
+    steam_icon_1086940
+    steam_icon_1096530
+    steam_icon_1105670
+    steam_icon_1145360-alt
+    steam_icon_1145360
+    steam_icon_1184370
+    steam_icon_1262560
+    steam_icon_1270580
+    steam_icon_1313140
+    steam_icon_1336490
+    steam_icon_1575940
+    steam_icon_1581770
+    steam_icon_1590910
+    steam_icon_1604030
+    steam_icon_1669000
+    steam_icon_1882240
+    steam_icon_1882280
+    steam_icon_1934680
+    steam_icon_200510
+    steam_icon_203160
+    steam_icon_2071280
+    steam_icon_2118810
+    steam_icon_2186680
+    steam_icon_2325290
+    steam_icon_2344520
+    steam_icon_2478970
+    steam_icon_2525380
+    steam_icon_2623190
+    steam_icon_268500
+    steam_icon_2694490
+    steam_icon_2807150
+    steam_icon_2816950
+    steam_icon_281990
+    steam_icon_2820820
+    steam_icon_2842040
+    steam_icon_3017860
+    steam_icon_368260
+    steam_icon_379720
+    steam_icon_391220
+    steam_icon_424370
+    steam_icon_455910
+    steam_icon_489830
+    steam_icon_7000
+    steam_icon_750130
+    steam_icon_750920
+    steam_icon_782330
+    steam_icon_8000
+    steam_icon_8140
+    steam_icon_990080
+    dev.fredol.open-tv
+    com.jeffser.Alpaca
+    org.kde.iconexplorer
+    io.github.ilya_zlobintsev.LACT
+    io.github.TheWisker.Cavasik
+    io.github.nokse22.high-tide
+    net.nokyan.Resources
+    eu.fortysixandtwo.chessclock
+    gg.minion.Minion
+    org.pgadmin.pgadmin4
+    org.kde.ktrip
+    org.rncbc.qpwgraph
+    org.kde.telly-skout
+    dev.geopjr.Tuba
+    xyz.safeworlds.hiit
+    io.gitlab.theevilskeleton.Upscaler
+    io.github.wivrn.wivrn
+    io.github.diegoivan.pdf_metadata_editor
+    io.github.totoshko88.RustConn
+    io.github.nokse22.inspector
+    me.iepure.devtoolbox
+    org.mozilla.vpn
+    io.github.shiiion.primehack
+    io.github.mrvladus.List
+    com.pokemmo.PokeMMO
+    dev.edfloreshz.Tasks
+    io.github.amit9838.mousam
+    org.squidowl.halloy
+    io.gitlab.news_flash.NewsFlash
+    io.github.fizzyizzy05.binary
+    dev.bragefuglseth.Fretboard
+    org.siril.Siril
+    page.kramo.Sly
+    io.gitlab.adhami3310.Impression
+    org.kde.audex
+    io.github.wartybix.Constrict
+    io.github.finefindus.Hieroglyphic
+    org.gnome.Manuals
+    io.gitlab.elescoute.spacelaunch
+    io.github.wiiznokes.fan-control
+    io.gitlab.liferooter.TextPieces
+    org.vinegarhq.Sober
+    dev.eden_emu.eden
+    studio.planetpeanut.Bobby
+    io.github.revisto.drum-machine
+    org.waywallen.waywallen
+    dev.goats.xivlauncher
+    org.zdoom.UZDoom
+    jp.nonbili.noutube
+    io.github.giantpinkrobots.flatsweep
+    com.bambulab.BambuStudio
+    io.github.CyberTimon.RapidRAW
+    io.gitlab.adhami3310.Converter
+    io.github.fastrizwaan.WineZGUI
+    com.modrinth.ModrinthApp
+    com.pojtinger.felicitas.Sessions
+    org.kde.plasmatube
+    org.azahar_emu.Azahar
+    com.ktechpit.ultimate-media-downloader
+    com.usebruno.Bruno
+    ca.vlacroix.Tally
+    io.github.idevecore.Valuta
+    org.fkoehler.KTailctl
+    com.onepassword.OnePassword
+    re.sonny.Workbench
+    io.github.flattool.Ignition
+    org.kde.kcharselect
+    io.itch.itch
+    io.github.tobagin.karere
+    de.haeckerfelix.gradio
+    se.sjoerd.Graphs
+    io.github.diegopvlk.Cine
+    io.github.hakandundar34coding.system-monitoring-center
+    de.schmidhuberj.DieBahn
+    org.deskflow.deskflow
+    io.github.prateekmedia.appimagepool
+    io.github.zarestia_dev.rclone-manager
+    net.codelogistics.clicker
+    io.github.streetpea.Chiaki4deck
+    de.haeckerfelix.AudioSharing
+    hu.irl.cameractrls
+    io.github.aandrew_me.ytdn
+    network.loki.Session
+    io.github.ryubing.Ryujinx
+    io.gdevelop.ide
+    io.github.nozwock.Packet
+    com.vixalien.sticky
+    rocks.shy.VacuumTube
+    com.ranfdev.DistroShelf
+    io.github.chnapy.pkvault
+    dev.lizardbyte.app.Sunshine
+    io.github.benjamimgois.goverlay
+    io.github.idescriptor.iDescriptor
+    com.surfshark.Surfshark
+    org.cubocore.CoreKeyboard
+    io.github.tanaybhomia.Whisp
+    com.opera.opera-gx
+    org.gnome.gitlab.wwarner.Solitaire
+    org.angryip.ipscan
+    dev.deedles.Trayscale
+    net.mkiol.SpeechNote
+    io.github.alper_han.crossmacro
+    io.github.seinedkoda.kisel
+    dev.edfloreshz.CosmicTweaks
+    com.markopejic.downloader
+    com.wps.Office
+    org.equicord.equibop
+    com.mikrotik.WinBox
+    io.github.cosmic_utils.camera
+    com.rustdesk.RustDesk
+    nl.emphisia.icon
+    io.github.chidiwilliams.Buzz
+    nl.andreasknoben.Laser
+    page.codeberg.M23Snezhok.Vinyl
+    dev.skynomads.Seabird
+    io.github.mfat.sshpilot
+    io.github.fastrizwaan.WineCharm
+    io.gitlab.secu_design.usb-imager
+    org.kde.dragonplayer
+    com.supermodel3.Supermodel
+    com.thincast.client
+    no.bragefuglseth.Keypunch
+    com.qq.QQ
+    org.luanti.luanti
+    org.libreoffice.LibreOffice
+    io.github.debasish_patra_1987.linuxthemestore
+    com.orcaslicer.OrcaSlicer
+    moe.launcher.an-anime-game-launcher
+    io.github.hkdb.Aerion
+    io.github.linx_systems.ClamUI
+    com.nuclearplayer.Nuclear
+    com.sublimehq.SublimeText
+    io.github.astralvixen.geforce-infinity
+    space.bigrat.mocktail
+    io.github.unknownskl.greenlight
+    io.github.radiolamp.mangojuice
+    io.github.dzheremi2.lrcmake-gtk
+    page.codeberg.impromptux.ytdl-gui
+    com.warlordsoftwares.media-downloader
+    xyz.ketok.Speedtest
+    me.proton.Mail
+    com.tomjwatson.Emote
+    org.dupot.easyflatpak
+    com.super_productivity.SuperProductivity
+    com.stremio.Service
+    io.github.giantpinkrobots.bootqt
+    top.akizip.akizip
+    com.warlordsoftwares.wallpaper-app-4kwall
+    com.mardojai.ForgeSparks
+    my-weather-indicator
+    org.kde.kweather
+    plasma-browser-integration
+    tools-report-bug
+    kitty-alt
+    repoman
+    preferences-wireless
+    org.gnome.lollypop
+    ytdlp-gui
+    preferences-workspaces
+    windsurf
+    org.kde.krfb
+    dolphin.old
+    the-honkers-railway-launcher
+    furmark
+    firedragon
+    handbrake
+    krecorder
+    faugus-launcher
+    luanti
+    floorp
+    wayland
+    boxes
+    grayjay
+    org.ladybird.Ladybird
+    equibop
+    olive
+    simplescan
+    identity
+    inspector
+    moonplayer
+    bottles
+    dolphin
+    planify
+    byte
+    NoMachine
+    halloy
+    foliate
+    secrets
+    ferdi
+    zen
+    fractal
+    loupe
+    recordbox
+    vice
+    curseforge
+    anytype
+    protontricks
+    org.cutwire.Drift
+    com.bilelmoussaoui.Authenticator
+    sound
+    start-here
+    org.kde.konqueror
+    ibus-hangul
+    kew
+    krita-alt
+    lutris-alt
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -1987,6 +2287,306 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             system-suspend) flags="piecewise 0.59:0.08,1:0.86";;
             io.mpv.Mpv) flags="piecewise 0.2:0.27,0.3:0.08,1:0.9";;
             builder) flags="piecewise 0.31:0.9,0.71:0.18,0.76:0.09,1:0.53";;
+            org.raspberrypi.rpi-imager) flags="piecewise 0.22:0.11,0.58:0.73,1:0.9";;
+            mkvtoolnix-gui) flags="piecewise 0.28:0.9,0.33:0.9,0.38:0.9,0.89:0.09,1:0.28";;
+            org.kde.ktouch) flags="piecewise 0.31:0.08,0.89:0.9,1:0.9";;
+            kwin) flags="piecewise 0.3:0.9,0.89:0.09,1:0.28";;
+            org.jellyfin.JellyfinDesktop) flags="piecewise 0.25:0.09,0.39:0.36,0.5:0.56,1:0.9";;
+            org.kde.konsole) flags="piecewise 0.31:0.08,0.64:0.71,0.71:0.84,1:0.9";;
+            org.kde.kwrite) flags="piecewise 0.4:0.9,0.89:0.09,1:0.28";;
+            preferences-ubuntu-panel) flags="piecewise 0.29:0.09,1:0.9";;
+            preferences-desktop-screensaver) flags="piecewise 0.34:0.08,1:0.9";;
+            preferences-color) flags="piecewise 0.39:0.08,0.46:0.21,0.5:0.29,0.55:0.38,0.73:0.72,0.76:0.78,1:0.9";;
+            cheese) flags="piecewise 0.25:0.43,0.43:0.08,0.63:0.46,0.89:0.9,0.98:0.9";;
+            org.videolan.VLC) flags="piecewise 0.59:0.09,1:0.85";;
+            eog) flags="piecewise 0.33:0.9,0.37:0.9,0.69:0.47,0.89:0.09,1:0.28";;
+            org.telegram.desktop) flags="piecewise 0.56:0.09,0.95:0.83,1:0.9";;
+            preferences-system-sharing) flags="piecewise 0:0.9,0.56:0.09,1:0.9";;
+            org.eclipse.Java) flags="piecewise 0.27:0.08,0.4:0.33,0.63:0.77,1:0.9";;
+            io.github.shiftey.Desktop) flags="piecewise 0.3:0.08,1:0.9";;
+            system-software-install) flags="piecewise 0.41:0.9,0.55:0.74,0.62:0.6,0.89:0.09,1:0.28";;
+            system-software-installer) flags="piecewise 0.41:0.9,0.55:0.74,0.62:0.6,0.89:0.09,1:0.28";;
+            org.xfce.terminal) flags="piecewise 0.31:0.08,0.64:0.71,0.71:0.84,1:0.9";;
+            preferences-system-privacy) flags="piecewise 0.34:0.41,0.51:0.09,1:0.9";;
+            com.transmissionbt.Transmission) flags="piecewise 0.29:0.9,0.39:0.9,0.53:0.9,0.62:0.8,0.75:0.55,0.89:0.29,1:0.08";;
+            preferences-desktop-remote-desktop) flags="piecewise 0.25:0.52,0.48:0.08,0.56:0.23,0.64:0.38,1:0.9";;
+            rhythmbox) flags="piecewise 0.25:0.9,0.75:0.35,0.89:0.09,1:0.28";;
+            system-users) flags="piecewise 0.46:0.09,1:0.9";;
+            com.tencent.WeChat) flags="piecewise 0.41:0.57,0.55:0.31,0.67:0.08,0.89:0.5,1:0.71";;
+            org.kde.falkon) flags="piecewise 0.25:0.9,0.46:0.9,0.72:0.61,1:0.08";;
+            system-file-manager) flags="piecewise 0.55:0.09,0.77:0.49,0.81:0.56,0.93:0.79,1:0.9";;
+            eu.betterbird.Betterbird) flags="piecewise 0.48:0.66,0.79:0.09,1:0.49";;
+            net.waterfox.waterfox) flags="piecewise 0.46:0.65,0.53:0.52,0.76:0.08,1:0.53";;
+            preferences-system-search) flags="piecewise 0.47:0.08,1:0.9";;
+            preferences-desktop-wallpaper) flags="piecewise 0.31:0.53,0.55:0.09,0.65:0.28,0.8:0.56,0.94:0.83,1:0.9";;
+            preferences-system-notifications) flags="piecewise 0.31:0.08,0.61:0.65,1:0.9";;
+            preferences-desktop-display) flags="piecewise 0.2:0.08,0.35:0.36,0.56:0.76,1:0.9";;
+            display) flags="piecewise 0.2:0.08,0.35:0.36,0.56:0.76,1:0.9";;
+            system-help) flags="piecewise 0.42:0.08,0.89:0.9,1:0.9";;
+            preferences-system-power) flags="piecewise 0.25:0.9,0.8:0.08,1:0.46";;
+            org.tenacityaudio.Tenacity) flags="piecewise 0.31:0.09,1:0.9";;
+            preferences-system-network) flags="piecewise 0.69:0.09,0.78:0.26,1:0.67";;
+            preferences-system-time) flags="piecewise 0:0.9,0.31:0.9,0.43:0.9,0.64:0.76,1:0.08";;
+            com.mastermindzh.tidal-hifi) flags="piecewise 0.25:0.09,1:0.9";;
+            preferences-system-network-proxy) flags="piecewise 0.33:0.08,0.51:0.42,0.69:0.76,1:0.9";;
+            kget) flags="piecewise 0.56:0.09,1:0.9";;
+            com.sweethome3d.Sweethome3d) flags="piecewise 0.38:0.28,0.67:0.83,1:0.9";;
+            preferences-system-windows) flags="piecewise 0.38:0.9,0.42:0.9,0.83:0.2,0.89:0.09,1:0.28";;
+            steam_icon_1086940) flags="piecewise 0.95:0.08";;
+            steam_icon_1096530) flags="piecewise 0.95:0.08";;
+            steam_icon_1105670) flags="piecewise 0.95:0.08";;
+            steam_icon_1145360-alt) flags="piecewise 0.95:0.08";;
+            steam_icon_1145360) flags="piecewise 0.95:0.08";;
+            steam_icon_1184370) flags="piecewise 0.95:0.08";;
+            steam_icon_1262560) flags="piecewise 0.95:0.08";;
+            steam_icon_1270580) flags="piecewise 0.95:0.08";;
+            steam_icon_1313140) flags="piecewise 0.95:0.08";;
+            steam_icon_1336490) flags="piecewise 0.95:0.08";;
+            steam_icon_1575940) flags="piecewise 0.95:0.08";;
+            steam_icon_1581770) flags="piecewise 0.95:0.08";;
+            steam_icon_1590910) flags="piecewise 0.95:0.08";;
+            steam_icon_1604030) flags="piecewise 0.95:0.08";;
+            steam_icon_1669000) flags="piecewise 0.95:0.08";;
+            steam_icon_1882240) flags="piecewise 0.95:0.08";;
+            steam_icon_1882280) flags="piecewise 0.95:0.08";;
+            steam_icon_1934680) flags="piecewise 0.95:0.08";;
+            steam_icon_200510) flags="piecewise 0.95:0.08";;
+            steam_icon_203160) flags="piecewise 0.95:0.08";;
+            steam_icon_2071280) flags="piecewise 0.95:0.08";;
+            steam_icon_2118810) flags="piecewise 0.95:0.08";;
+            steam_icon_2186680) flags="piecewise 0.95:0.08";;
+            steam_icon_2325290) flags="piecewise 0.95:0.08";;
+            steam_icon_2344520) flags="piecewise 0.95:0.08";;
+            steam_icon_2478970) flags="piecewise 0.95:0.08";;
+            steam_icon_2525380) flags="piecewise 0.95:0.08";;
+            steam_icon_2623190) flags="piecewise 0.95:0.08";;
+            steam_icon_268500) flags="piecewise 0.95:0.08";;
+            steam_icon_2694490) flags="piecewise 0.95:0.08";;
+            steam_icon_2807150) flags="piecewise 0.95:0.08";;
+            steam_icon_2816950) flags="piecewise 0.95:0.08";;
+            steam_icon_281990) flags="piecewise 0.95:0.08";;
+            steam_icon_2820820) flags="piecewise 0.95:0.08";;
+            steam_icon_2842040) flags="piecewise 0.95:0.08";;
+            steam_icon_3017860) flags="piecewise 0.95:0.08";;
+            steam_icon_368260) flags="piecewise 0.95:0.08";;
+            steam_icon_379720) flags="piecewise 0.95:0.08";;
+            steam_icon_391220) flags="piecewise 0.95:0.08";;
+            steam_icon_424370) flags="piecewise 0.95:0.08";;
+            steam_icon_455910) flags="piecewise 0.95:0.08";;
+            steam_icon_489830) flags="piecewise 0.95:0.08";;
+            steam_icon_7000) flags="piecewise 0.95:0.08";;
+            steam_icon_750130) flags="piecewise 0.95:0.08";;
+            steam_icon_750920) flags="piecewise 0.95:0.08";;
+            steam_icon_782330) flags="piecewise 0.95:0.08";;
+            steam_icon_8000) flags="piecewise 0.95:0.08";;
+            steam_icon_8140) flags="piecewise 0.95:0.08";;
+            steam_icon_990080) flags="piecewise 0.95:0.08";;
+            dev.fredol.open-tv) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9,0.95:0.9";;
+            com.jeffser.Alpaca) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            org.kde.iconexplorer) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            io.github.ilya_zlobintsev.LACT) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65";;
+            io.github.TheWisker.Cavasik) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9,0.95:0.9";;
+            io.github.nokse22.high-tide) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08,0.95:0.65";;
+            net.nokyan.Resources) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            eu.fortysixandtwo.chessclock) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            gg.minion.Minion) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            org.pgadmin.pgadmin4) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            org.kde.ktrip) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08,0.95:0.65";;
+            org.rncbc.qpwgraph) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            org.kde.telly-skout) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65";;
+            dev.geopjr.Tuba) flags="piecewise 0.65:0.65,0.95:0.08";;
+            xyz.safeworlds.hiit) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            io.gitlab.theevilskeleton.Upscaler) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            io.github.wivrn.wivrn) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08,0.95:0.65";;
+            io.github.diegoivan.pdf_metadata_editor) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08,0.95:0.65";;
+            io.github.totoshko88.RustConn) flags="piecewise 0.05:0.65,0.35:0.08";;
+            io.github.nokse22.inspector) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            me.iepure.devtoolbox) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            org.mozilla.vpn) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9,0.95:0.9";;
+            io.github.shiiion.primehack) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9,0.95:0.9";;
+            io.github.mrvladus.List) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            com.pokemmo.PokeMMO) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            dev.edfloreshz.Tasks) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            io.github.amit9838.mousam) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            org.squidowl.halloy) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            io.gitlab.news_flash.NewsFlash) flags="piecewise 0.65:0.65,0.95:0.08";;
+            io.github.fizzyizzy05.binary) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9";;
+            dev.bragefuglseth.Fretboard) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            org.siril.Siril) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            page.kramo.Sly) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            io.gitlab.adhami3310.Impression) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            org.kde.audex) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            io.github.wartybix.Constrict) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            io.github.finefindus.Hieroglyphic) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            org.gnome.Manuals) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            io.gitlab.elescoute.spacelaunch) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            io.github.wiiznokes.fan-control) flags="piecewise 0.05:0.08";;
+            io.gitlab.liferooter.TextPieces) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            org.vinegarhq.Sober) flags="piecewise 0.65:0.08,0.95:0.65";;
+            dev.eden_emu.eden) flags="piecewise 0.35:0.65,0.65:0.08";;
+            studio.planetpeanut.Bobby) flags="piecewise 0.65:0.65,0.95:0.08";;
+            io.github.revisto.drum-machine) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            org.waywallen.waywallen) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9";;
+            dev.goats.xivlauncher) flags="piecewise 0.35:0.08";;
+            org.zdoom.UZDoom) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            jp.nonbili.noutube) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            io.github.giantpinkrobots.flatsweep) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            com.bambulab.BambuStudio) flags="piecewise 0.65:0.08,0.95:0.65";;
+            io.github.CyberTimon.RapidRAW) flags="piecewise 0.05:0.08,0.65:0.9,0.95:0.9";;
+            io.gitlab.adhami3310.Converter) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            io.github.fastrizwaan.WineZGUI) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08,0.95:0.65";;
+            com.modrinth.ModrinthApp) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9";;
+            com.pojtinger.felicitas.Sessions) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            org.kde.plasmatube) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            org.azahar_emu.Azahar) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            com.ktechpit.ultimate-media-downloader) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08,0.95:0.65";;
+            com.usebruno.Bruno) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08,0.95:0.65";;
+            ca.vlacroix.Tally) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            io.github.idevecore.Valuta) flags="piecewise 0.65:0.08,0.95:0.65";;
+            org.fkoehler.KTailctl) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            com.onepassword.OnePassword) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            re.sonny.Workbench) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            io.github.flattool.Ignition) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            org.kde.kcharselect) flags="piecewise 0.05:0.08,0.95:0.9";;
+            io.itch.itch) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            io.github.tobagin.karere) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            de.haeckerfelix.gradio) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08,0.95:0.65";;
+            se.sjoerd.Graphs) flags="piecewise 0.65:0.65,0.95:0.08";;
+            io.github.diegopvlk.Cine) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9,0.95:0.9";;
+            io.github.hakandundar34coding.system-monitoring-center) flags="piecewise 0.65:0.08";;
+            de.schmidhuberj.DieBahn) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            org.deskflow.deskflow) flags="piecewise 0.35:0.65,0.65:0.08";;
+            io.github.prateekmedia.appimagepool) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            io.github.zarestia_dev.rclone-manager) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            net.codelogistics.clicker) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08,0.95:0.65";;
+            io.github.streetpea.Chiaki4deck) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            de.haeckerfelix.AudioSharing) flags="piecewise 0.35:0.08,0.65:0.65";;
+            hu.irl.cameractrls) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65";;
+            io.github.aandrew_me.ytdn) flags="piecewise 0.65:0.08";;
+            network.loki.Session) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            io.github.ryubing.Ryujinx) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            io.gdevelop.ide) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            io.github.nozwock.Packet) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            com.vixalien.sticky) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            rocks.shy.VacuumTube) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            com.ranfdev.DistroShelf) flags="piecewise 0.35:0.65,0.65:0.08";;
+            io.github.chnapy.pkvault) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            dev.lizardbyte.app.Sunshine) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            io.github.benjamimgois.goverlay) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            io.github.idescriptor.iDescriptor) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            com.surfshark.Surfshark) flags="piecewise 0.65:0.65,0.95:0.08";;
+            org.cubocore.CoreKeyboard) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            io.github.tanaybhomia.Whisp) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            com.opera.opera-gx) flags="piecewise 0.35:0.08";;
+            org.gnome.gitlab.wwarner.Solitaire) flags="piecewise 0.35:0.9,0.95:0.08";;
+            org.angryip.ipscan) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08,0.95:0.65";;
+            dev.deedles.Trayscale) flags="piecewise 0.05:0.9,0.95:0.08";;
+            net.mkiol.SpeechNote) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            io.github.alper_han.crossmacro) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            io.github.seinedkoda.kisel) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            dev.edfloreshz.CosmicTweaks) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            com.markopejic.downloader) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            com.wps.Office) flags="piecewise 0.35:0.08,0.65:0.65";;
+            org.equicord.equibop) flags="piecewise 0.35:0.08";;
+            com.mikrotik.WinBox) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            io.github.cosmic_utils.camera) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08,0.95:0.65";;
+            com.rustdesk.RustDesk) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            nl.emphisia.icon) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            io.github.chidiwilliams.Buzz) flags="piecewise 0.05:0.08,0.95:0.9";;
+            nl.andreasknoben.Laser) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            page.codeberg.M23Snezhok.Vinyl) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            dev.skynomads.Seabird) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            io.github.mfat.sshpilot) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9,0.95:0.9";;
+            io.github.fastrizwaan.WineCharm) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            io.gitlab.secu_design.usb-imager) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            org.kde.dragonplayer) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08";;
+            com.supermodel3.Supermodel) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            com.thincast.client) flags="piecewise 0.65:0.08,0.95:0.65";;
+            no.bragefuglseth.Keypunch) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            com.qq.QQ) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9,0.95:0.9";;
+            org.luanti.luanti) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08,0.95:0.65";;
+            org.libreoffice.LibreOffice) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            io.github.debasish_patra_1987.linuxthemestore) flags="piecewise 0.65:0.65,0.95:0.08";;
+            com.orcaslicer.OrcaSlicer) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            moe.launcher.an-anime-game-launcher) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            io.github.hkdb.Aerion) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9";;
+            io.github.linx_systems.ClamUI) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            com.nuclearplayer.Nuclear) flags="piecewise 0.65:0.08,0.95:0.65";;
+            com.sublimehq.SublimeText) flags="piecewise 0.35:0.08,0.65:0.65";;
+            io.github.astralvixen.geforce-infinity) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            space.bigrat.mocktail) flags="piecewise 0.35:0.08,0.65:0.65";;
+            io.github.unknownskl.greenlight) flags="piecewise 0.05:0.08,0.35:0.65";;
+            io.github.radiolamp.mangojuice) flags="piecewise 0.65:0.65,0.95:0.08";;
+            io.github.dzheremi2.lrcmake-gtk) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            page.codeberg.impromptux.ytdl-gui) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            com.warlordsoftwares.media-downloader) flags="piecewise 0.35:0.08,0.95:0.9";;
+            xyz.ketok.Speedtest) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            me.proton.Mail) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            com.tomjwatson.Emote) flags="piecewise 0.65:0.65,0.95:0.08";;
+            org.dupot.easyflatpak) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            com.super_productivity.SuperProductivity) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            com.stremio.Service) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            io.github.giantpinkrobots.bootqt) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            top.akizip.akizip) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            com.warlordsoftwares.wallpaper-app-4kwall) flags="piecewise 0.65:0.08,0.95:0.65";;
+            com.mardojai.ForgeSparks) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            my-weather-indicator) flags="piecewise 0.6:0.41,0.77:0.08";;
+            org.kde.kweather) flags="piecewise 0.6:0.41,0.77:0.08";;
+            plasma-browser-integration) flags="piecewise 0.35:0.08";;
+            tools-report-bug) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            kitty-alt) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            repoman) flags="piecewise 0.95:0.08";;
+            preferences-wireless) flags="piecewise 0.65:0.65,0.95:0.08";;
+            org.gnome.lollypop) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            ytdlp-gui) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            preferences-workspaces) flags="piecewise 0.65:0.08,0.95:0.65";;
+            windsurf) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9,0.95:0.9";;
+            org.kde.krfb) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08,0.95:0.65";;
+            dolphin.old) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9,0.95:0.9";;
+            the-honkers-railway-launcher) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            furmark) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            firedragon) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65";;
+            handbrake) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            krecorder) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            faugus-launcher) flags="piecewise 0.05:0.9,0.35:0.9,0.95:0.08";;
+            luanti) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08,0.95:0.65";;
+            floorp) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9,0.95:0.9";;
+            wayland) flags="piecewise 0.05:0.08,0.65:0.9";;
+            boxes) flags="piecewise 0.95:0.08";;
+            grayjay) flags="piecewise 0.05:0.08,0.65:0.9,0.95:0.9";;
+            org.ladybird.Ladybird) flags="piecewise 0.05:0.08,0.95:0.9";;
+            equibop) flags="piecewise 0.35:0.08";;
+            olive) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            simplescan) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            identity) flags="piecewise 0.65:0.08,0.95:0.65";;
+            inspector) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            moonplayer) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9,0.95:0.9";;
+            bottles) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            dolphin) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
+            planify) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            byte) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            NoMachine) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            halloy) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            foliate) flags="piecewise 0.65:0.65,0.95:0.08";;
+            secrets) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            ferdi) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            zen) flags="piecewise 0.05:0.08,0.65:0.9,0.95:0.9";;
+            fractal) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            loupe) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            recordbox) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08";;
+            vice) flags="piecewise 0.05:0.08,0.35:0.65";;
+            curseforge) flags="piecewise 0.05:0.08,0.65:0.9,0.95:0.9";;
+            anytype) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9,0.95:0.9";;
+            protontricks) flags="piecewise 0.35:0.08,0.65:0.65,0.95:0.9";;
+            org.cutwire.Drift) flags="piecewise 0.05:0.65,0.35:0.08,0.65:0.65,0.95:0.9";;
+            com.bilelmoussaoui.Authenticator) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            sound) flags="piecewise 0.05:0.9,0.35:0.9,0.65:0.65,0.95:0.08";;
+            start-here) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            org.kde.konqueror) flags="piecewise 0.35:0.9,0.65:0.65,0.95:0.08";;
+            ibus-hangul) flags="piecewise 0.05:0.08,0.35:0.65,0.65:0.9,0.95:0.9";;
+            kew) flags="piecewise 0.05:0.08,0.35:0.65";;
+            krita-alt) flags="piecewise 0.05:0.9,0.35:0.65,0.65:0.08,0.95:0.65";;
+            lutris-alt) flags="piecewise 0.35:0.65,0.65:0.08,0.95:0.65";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"

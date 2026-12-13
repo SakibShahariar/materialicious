@@ -1,15 +1,21 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" width="64" height="64" version="1.1" viewBox="0 0 16.933 16.933" id="svg7" sodipodi:docname="steam_icon_1270580.svg" inkscape:version="1.4 (e7c3feb100, 2024-10-09)">
-  <sodipodi:namedview id="namedview7" pagecolor="#9c4444" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="4.3531261" inkscape:cx="35.951175" inkscape:cy="39.741555" inkscape:window-width="1183" inkscape:window-height="941" inkscape:window-x="35" inkscape:window-y="32" inkscape:window-maximized="0" inkscape:current-layer="svg7" showgrid="false"/>
-  <defs id="defs2">
-    <style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#f4b4d3} .ColorScheme-Highlight {color:#f4b4d3}</style></defs>
-  <metadata id="metadata2">
-    <rdf:RDF>
-      <cc:Work rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <path d="M 11.506171,6.5619924 14.029916,4.0382472 13.108277,3.1166066 10.58453,5.6403512 Z M 15.35639,4.0382472 q 0,0.2325629 -0.15504,0.3876057 L 4.1244292,15.502766 q -0.1550419,0.15504 -0.3876055,0.15504 -0.2325644,0 -0.3876065,-0.15504 l -1.705466,-1.705465 q -0.1550419,-0.15504 -0.1550419,-0.387602 0,-0.232566 0.1550419,-0.387607 L 12.72067,1.9451751 q 0.155059,-0.1550419 0.387607,-0.1550419 0.232564,0 0.387604,0.1550419 l 1.705469,1.7054647 q 0.15504,0.1550438 0.15504,0.3876074 z M 3.7195989,2.4016887 4.5637179,2.6600925 3.7195989,2.9184976 3.4611953,3.7626152 3.2027911,2.9184976 2.3586726,2.6600925 3.2027911,2.4016887 3.4611953,1.5575691 Z M 6.734311,3.7970704 8.4225497,4.3138778 6.734311,4.8306859 6.2175038,6.5189251 5.700696,4.8306859 4.0124565,4.3138778 5.700696,3.7970704 6.2175038,2.1088311 Z M 14.744835,7.914306 15.58895,8.1727101 14.744835,8.4311147 14.486427,9.2752332 14.228025,8.4311147 13.383908,8.1727101 14.228025,7.914306 14.486427,7.0701869 Z M 9.2322169,2.4016887 10.076335,2.6600925 9.2322169,2.9184976 8.9738119,3.7626152 8.7154076,2.9184976 7.8712889,2.6600925 8.7154076,2.4016887 8.9738119,1.5575691 Z" id="path1-3-3" style="overflow:hidden;fill:#f4b4d3;fill-opacity:1;stroke-width:0.0150736" class="ColorScheme-Text"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<!-- Posterize-traced (4 luminance bands, potrace) from the theme's embedded Steam artwork rendered at 256px. Band fills are greys at band luminance for the duotone ramp. -->
+<g transform="translate(0 128) scale(0.05 -0.05)">
+<path fill="#dfa1c0" d="M504 2262 l-19 -62 -64 -21 -63 -21 63 -22 c63 -21 64 -21 79 -73 9
+-29 18 -54 21 -58 3 -3 14 21 24 54 l17 59 60 17 c32 10 55 22 51 26 -4 4 -30
+14 -58 22 -49 14 -50 15 -71 78 l-21 64 -19 -63z M1335 2259 c-20 -63 -20 -63 -72 -79 -28 -8 -54 -18 -57 -21 -4 -3
+20 -14 53 -24 l59 -17 17 -59 c10 -33 21 -57 24 -54 3 4 12 29 21 58 15 52 16
+52 80 73 l65 21 -67 22 c-60 20 -67 25 -72 54 -4 18 -12 45 -19 61 l-13 29
+-19 -64z M1097 1443 c-491 -490 -855 -862 -863 -880 -9 -22 -11 -39 -5 -55 5
+-13 76 -89 158 -170 124 -123 155 -148 179 -148 25 0 143 114 891 862 820 820
+863 865 863 898 0 33 -13 49 -153 188 -138 136 -157 152 -188 152 -31 0 -89
+-55 -882 -847z m956 569 l67 -67 -190 -190 -190 -190 -70 70 -70 70 187 187
+c103 104 190 188 193 188 3 0 36 -30 73 -68z M925 2203 c-3 -16 -20 -71 -36 -123 l-29 -95 -98 -28 c-174 -51 -172
+-47 -38 -86 64 -19 122 -39 130 -45 7 -6 28 -62 46 -123 19 -62 37 -113 40
+-113 3 0 21 51 40 113 18 61 36 115 40 120 3 4 62 25 131 46 l124 39 -116 36
+c-63 20 -121 36 -127 36 -9 0 -56 132 -78 223 -3 15 -10 27 -14 27 -4 0 -11
+-12 -15 -27z M2167 1422 l-16 -58 -63 -21 -63 -20 63 -18 63 -19 16 -58 c9 -32 19
+-58 23 -58 4 0 14 26 23 59 15 54 19 59 49 65 18 4 47 13 63 20 l30 13 -63 18
+-63 18 -16 58 c-9 33 -19 59 -23 59 -4 0 -14 -26 -23 -58z"/>
+</g>
 </svg>

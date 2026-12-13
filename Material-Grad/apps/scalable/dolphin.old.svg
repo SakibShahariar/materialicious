@@ -1,16 +1,26 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" width="64" height="64" version="1.1" viewBox="0 0 16.933 16.933" id="svg7" sodipodi:docname="dolphin.svg" inkscape:version="1.4 (e7c3feb100, 2024-10-09)">
-  <sodipodi:namedview id="namedview7" pagecolor="#9c4444" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="6.15625" inkscape:cx="15.837563" inkscape:cy="29.725888" inkscape:window-width="1183" inkscape:window-height="941" inkscape:window-x="35" inkscape:window-y="32" inkscape:window-maximized="0" inkscape:current-layer="svg7" showgrid="false"/>
-  <defs id="defs2">
-    <style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#f4b4d3} .ColorScheme-Highlight {color:#f4b4d3}</style></defs>
-  <metadata id="metadata2">
-    <rdf:RDF>
-      <cc:Work rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <path style="fill:#f4b4d3;fill-opacity:1;stroke:none;stroke-width:0.448265;stroke-dasharray:none;stroke-opacity:0.3" d="M 2.2752169,14.298599 C 2.015151,14.217494 1.7373923,13.97117 1.5954174,13.695725 1.5004197,13.511416 1.4969978,13.328469 1.4980818,8.495446 1.4991342,3.7294948 1.5038395,3.476194 1.5945706,3.280246 1.6470083,3.1669711 1.7565591,3.0118066 1.8380075,2.9354337 2.1424098,2.64999 2.2343424,2.6366463 3.8963891,2.6366463 c 0.9802255,0 1.5965297,0.020704 1.7202831,0.057777 0.1344896,0.040286 0.3384071,0.204402 0.6738911,0.542324 0.3263714,0.3287434 0.5793531,0.533669 0.7867585,0.6373108 L 7.3830251,4.02682 11.19778,4.0268992 c 3.53007,7.47e-5 3.827931,0.0068 3.991303,0.090106 0.09711,0.049512 0.224532,0.1554352 0.28318,0.2353859 0.105925,0.144381 0.106628,0.1754194 0.106628,4.6081661 0,3.5432408 -0.01406,4.5019358 -0.06728,4.6527098 -0.03701,0.104462 -0.155477,0.280746 -0.263206,0.391773 -0.382449,0.394079 0.0349,0.371263 -6.7196321,0.367401 -4.9463387,-0.0027 -6.0682865,-0.01615 -6.2535361,-0.07385 z M 13.151941,13.055927 13.287677,12.920191 13.286812,10.700355 13.28594,8.4805238 12.579093,7.7210784 11.872243,6.9616313 H 10.363502 8.8547655 L 8.7285067,7.0978727 8.6022498,7.2341122 v 2.8282768 2.82828 l 0.1505028,0.150499 0.1505028,0.150499 h 2.0564536 2.05646 z" id="path10-0" class="ColorScheme-Text"/>
-  <g id="g9" transform="matrix(0.46959567,0,0,0.46959567,4.7471229,3.7470598)" style="fill:#999999;fill-opacity:1;stroke:none;stroke-width:0.58349;stroke-dasharray:none;stroke-opacity:0.3"/>
-  </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<!-- Posterize-traced from official app artwork PNG. Band fills are greys at band luminance for the duotone ramp. -->
+<g transform="translate(0 128) scale(0.5818181818181818 -0.5818181818181818)">
+<path fill="#dfa1bf" d="M0 197 c0 -13 13 -36 30 -52 31 -30 31 -45 -1 -45 -21 0 -25 -10 -9
+-26 8 -8 6 -15 -5 -24 -8 -7 -15 -19 -15 -27 0 -22 29 -27 51 -7 19 17 19 18
+-8 46 -18 19 -22 28 -12 28 8 0 41 27 74 60 59 60 95 76 95 43 0 -10 -27 -45
+-59 -78 -59 -60 -77 -94 -53 -102 7 -3 12 4 12 16 0 11 5 23 10 26 5 3 10 -3
+10 -14 0 -25 17 -36 34 -22 10 8 17 7 26 -4 7 -8 19 -15 26 -15 19 0 18 24 -1
+40 -11 9 -12 16 -4 26 14 17 3 34 -24 34 -19 0 -18 3 12 34 64 66 13 121 -53
+57 l-32 -31 -29 30 c-35 37 -75 41 -75 7z m72 -14 c26 -25 27 -28 11 -45 -16
+-18 -17 -17 -45 9 -31 30 -37 63 -11 63 9 0 29 -12 45 -27z m91 -125 l-26 -28
+-12 23 c-18 33 7 59 40 43 l24 -11 -26 -27z m-127 -26 c-8 -9 -19 -13 -22 -9
+-10 9 16 38 28 31 6 -4 4 -13 -6 -22z m161 -8 c-9 -10 -38 16 -31 28 4 6 13 4
+22 -6 9 -8 13 -19 9 -22z"/>
+<path fill="#85526d" d="M125 90 c-10 -11 -14 -20 -9 -20 5 0 15 9 22 20 7 11 11 20 9 20 -2
+0 -12 -9 -22 -20z M74 78 l-19 -23 23 19 c21 18 27 26 19 26 -2 0 -12 -10 -23 -22z M20 45 c-18 -21 -3 -32 16 -13 10 9 12 18 6 22 -5 3 -15 -1 -22 -9z M166 52 c-7 -12 22 -38 31 -28 4 3 0 14 -9 22 -9 10 -18 12 -22 6z"/>
+<path fill="#5d2f49" d="M129 133 c-13 -16 -33 -39 -44 -53 -17 -21 -17 -22 -2 -11 19 15 82
+91 75 91 -2 0 -15 -12 -29 -27z M20 87 c0 -2 15 -16 33 -33 l32 -29 -29 33 c-28 30 -36 37 -36 29z M150 78 c7 -8 4 -18 -7 -32 -10 -12 -3 -8 15 8 31 29 46 50 19 27 -9
+-7 -18 -7 -25 -1 -9 7 -9 7 -2 -2z"/>
+<path fill="#5d2f49" d="M10 192 c0 -10 13 -31 30 -47 29 -28 43 -24 18 5 -11 12 -10 12 4 1
+32 -24 41 -1 12 30 -32 33 -64 38 -64 11z M99 145 c-64 -63 -65 -64 -47 -83 19 -18 20 -18 84 48 35 37 64 74
+64 83 0 33 -36 16 -101 -48z m45 -7 c-45 -55 -68 -78 -78 -78 -6 0 12 23 39
+50 51 52 72 66 39 28z M137 93 c-4 -3 -2 -12 4 -20 9 -9 8 -13 0 -13 -6 0 -11 -5 -11 -12 0
+-6 11 -1 25 12 19 18 22 26 13 32 -16 10 -23 10 -31 1z"/>
+</g>
+</svg>

@@ -1,19 +1,15 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<svg xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns="http://www.w3.org/2000/svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" width="64" height="64" version="1.1" viewBox="0 0 16.933 16.933" id="svg7" sodipodi:docname="vice.svg" inkscape:version="1.4 (e7c3feb100, 2024-10-09)">
-  <sodipodi:namedview id="namedview7" pagecolor="#9c4444" bordercolor="#000000" borderopacity="0.25" inkscape:showpageshadow="2" inkscape:pageopacity="0.0" inkscape:pagecheckerboard="0" inkscape:deskcolor="#d1d1d1" inkscape:zoom="6.15625" inkscape:cx="15.837563" inkscape:cy="27.28934" inkscape:window-width="1183" inkscape:window-height="941" inkscape:window-x="35" inkscape:window-y="32" inkscape:window-maximized="0" inkscape:current-layer="svg7" showgrid="false"/>
-  <defs id="defs2">
-    <style id="current-color-scheme" type="text/css">.ColorScheme-Text {color:#f4b4d3} .ColorScheme-Highlight {color:#f4b4d3}</style></defs>
-  <metadata id="metadata2">
-    <rdf:RDF>
-      <cc:Work rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <g id="g7" transform="matrix(0.32982045,0,0,0.32982045,-2.328054,-2.0877544)" style="fill:#f4b4d3;fill-opacity:1" class="ColorScheme-Text">
-    <path style="fill:#f4b4d3;fill-opacity:1" d="M 31.777778,15 C 22.204842,15 13,22.61116 13,32 13,41.38884 22.204842,49 31.777778,49 34.272032,48.9938 36.735524,48.459512 39,47.433918 v -8.5083 c -1.899302,1.909046 -4.502644,2.987206 -7.222222,2.991048 -5.584212,0 -11.555556,-4.439842 -11.555556,-9.916666 0,-5.476824 5.971344,-9.916666 11.555556,-9.916666 2.717932,9.3e-4 5.321036,1.075006 7.222222,2.97998 V 16.568848 C 36.735738,15.542303 34.272242,15.007168 31.777778,15 Z" id="path3-6" class="ColorScheme-Text"/>
-    <path style="fill:#f4b4d3;fill-opacity:1" d="m 39,25.063314 h 14.5 l -5.8,6 H 39 Z" id="path4" class="ColorScheme-Text"/>
-    <path style="fill:#f4b4d3;fill-opacity:1" d="M 39,39 H 53.5 L 47.7,33 H 39 Z" id="path5" class="ColorScheme-Text"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<!-- Posterize-traced from official app artwork PNG. Band fills are greys at band luminance for the duotone ramp. -->
+<g transform="translate(0 128) scale(0.1 -0.1)">
+<path fill="#dfa1bf" d="M496 1104 c-252 -61 -427 -293 -387 -516 33 -191 186 -344 392 -393
+106 -25 280 -15 300 16 11 18 11 200 1 217 -7 10 -21 9 -72 -4 -138 -35 -290
+26 -344 139 -20 43 -21 126 -2 171 48 114 214 181 351 142 47 -14 59 -15 66
+-4 11 17 11 199 0 216 -20 33 -198 42 -305 16z M802 828 c-7 -7 -12 -41 -12 -85 0 -90 5 -93 133 -93 l94 0 64 56
+c99 86 124 115 108 125 -22 14 -373 11 -387 -3z M800 555 l0 -85 202 0 c113 0 198 4 193 9 -6 4 -48 43 -94 85 l-84
+76 -108 0 -109 0 0 -85z m273 8 c34 -31 64 -61 65 -65 2 -4 -69 -8 -157 -8
+l-161 0 0 58 c0 32 3 62 7 65 3 4 46 7 95 7 l88 0 63 -57z"/>
+<path fill="#85526d" d="M868 643 c29 -2 74 -2 100 0 26 2 2 3 -53 3 -55 0 -76 -1 -47 -3z M1089 574 c40 -38 81 -73 90 -77 22 -12 -119 120 -144 135 -11 6 13
+-20 54 -58z M793 555 c0 -44 2 -61 4 -37 2 23 2 59 0 80 -2 20 -4 1 -4 -43z M827 613 c-4 -3 -7 -33 -7 -65 l0 -58 161 0 c88 0 159 4 157 8 -1 4
+-31 34 -65 65 l-63 57 -88 0 c-49 0 -92 -3 -95 -7z M903 463 c54 -2 139 -2 190 0 51 1 7 3 -98 3 -104 0 -146 -2 -92 -3z"/>
+</g>
 </svg>

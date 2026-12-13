@@ -1,3 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128"><g transform="translate(64 64) scale(1.01944) translate(-63.875 -65)"><g transform="translate(6 4)"><g transform="translate(0.000000,122.000000) scale(0.100000,-0.100000)"><path d="M432 1200 c-266 -71 -432 -299 -432 -590 0 -185 51 -311 175 -435
-148 -148 328 -203 526 -161 112 24 194 71 284 161 133 133 181 263 172 470 -9
-216 -97 373 -271 487 -124 80 -308 108 -454 68z" fill="#f4b4d3"/></g></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+<!-- Posterize-traced (4 luminance bands, potrace) from official Flathub/Papirus PNG artwork. Band fills are greys at band luminance for the duotone ramp. -->
+<g transform="translate(0 128) scale(0.1 -0.1)">
+<path fill="#85526d" d="M70 519 c-1 -88 72 -231 165 -324 117 -117 241 -169 405 -169 164 0
+288 52 405 169 74 74 122 153 149 244 25 84 19 117 -7 41 -23 -67 -60 -137
+-95 -180 l-21 -25 -38 37 c-174 168 -467 202 -678 79 -27 -16 -72 -48 -99 -72
+l-49 -43 -19 24 c-36 44 -73 114 -95 180 -14 41 -23 56 -23 39z"/>
+<path fill="#dfa1bf" d="M520 1224 c-304 -65 -509 -375 -446 -674 16 -78 68 -194 109 -245
+l24 -29 49 43 c224 198 568 194 777 -7 l38 -37 25 30 c66 80 124 247 124 355
+0 206 -139 428 -322 515 -129 61 -250 77 -378 49z"/>
+</g>
+</svg>

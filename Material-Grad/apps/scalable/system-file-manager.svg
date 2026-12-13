@@ -1,10 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#f4b4d3">
- <g transform="translate(64 64) scale(7.38221) translate(-7.99219 -7.99219)" style="color:#f4b4d3">
-
- <defs>
-  <style id="current-color-scheme" type="text/css">
-   .ColorScheme-Text { color:#f4b4d3; } .ColorScheme-Highlight { color:#f4b4d3; } .ColorScheme-NeutralText { color:#f4b4d3; } .ColorScheme-PositiveText { color:#f4b4d3; } .ColorScheme-NegativeText { color:#f4b4d3; }
-  </style>
- </defs>
- <path style="fill:currentColor" class="ColorScheme-Text" d="M 5 0 C 4.446 0 4 0.446 4 1 L 4 2 L 12 2 L 12 1 C 12 0.446 11.554 0 11 0 L 5 0 z M 3 3 C 2.446 3 2 3.446 2 4 L 2 5 L 14 5 L 14 4 C 14 3.446 13.554 3 13 3 L 3 3 z M 1 6 C 0.446 6 0 6.446 0 7 L 0 15 C 0 15.554 0.446 16 1 16 L 15 16 C 15.554 16 16 15.554 16 15 L 16 7 C 16 6.446 15.554 6 15 6 L 1 6 z M 6.25 10 L 9.75 10 C 9.889 10 10 10.111 10 10.25 L 10 10.75 C 10 10.889 9.888 11 9.75 11 L 6.25 11 C 6.111 11 6 10.889 6 10.75 L 6 10.25 C 6 10.111 6.112 10 6.25 10 z"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" version="1">
+ <rect style="opacity:0.2" width="56" height="39" x="4" y="22" rx="2.8" ry="2.8" fill="#dda0be"/>
+ <rect style="fill:#dda0be" width="38" height="34" x="13" y="3" rx="2.125" ry="2.125"/>
+ <rect style="fill:#9f6985" width="44" height="34" x="10" y="9" rx="2.125" ry="2.125"/>
+ <rect style="fill:#925e7a" width="50" height="34" x="7" y="15" rx="2.125" ry="2.125"/>
+ <rect style="fill:#db9ebc" width="56" height="39" x="4" y="21" rx="2.8" ry="2.8"/>
+ <rect style="opacity:0.2" width="20" height="5" x="22" y="38" rx="1.429" ry="1.25" fill="#dda0be"/>
+ <rect style="fill:#70405a" width="20" height="5" x="22" y="37" rx="1.429" ry="1.25"/>
+ <path style="fill:#5d2f49;opacity:0.1" d="M 15.125 3 C 13.94775 3 13 3.94775 13 5.125 L 13 6.125 C 13 4.94775 13.94775 4 15.125 4 L 48.875 4 C 50.05225 4 51 4.94775 51 6.125 L 51 5.125 C 51 3.94775 50.05225 3 48.875 3 L 15.125 3 z"/>
+ <path style="fill:#5d2f49;opacity:0.1" d="M 12.125 9 C 10.94775 9 10 9.94775 10 11.125 L 10 12.125 C 10 10.94775 10.94775 10 12.125 10 L 51.875 10 C 53.05225 10 54 10.94775 54 12.125 L 54 11.125 C 54 9.94775 53.05225 9 51.875 9 L 12.125 9 z"/>
+ <path style="fill:#5d2f49;opacity:0.1" d="M 9.125 15 C 7.94775 15 7 15.94775 7 17.125 L 7 18.125 C 7 16.94775 7.94775 16 9.125 16 L 54.875 16 C 56.05225 16 57 16.94775 57 18.125 L 57 17.125 C 57 15.94775 56.05225 15 54.875 15 L 9.125 15 z"/>
+ <path style="opacity:0.1" d="M 12.125,8 C 10.94775,8 10,8.94775 10,10.125 v 1 C 10,9.94775 10.94775,9 12.125,9 h 39.75 C 53.05225,9 54,9.94775 54,11.125 v -1 C 54,8.94775 53.05225,8 51.875,8 Z" fill="#dda0be"/>
+ <path style="opacity:0.1" d="M 9.125,14 C 7.94775,14 7,14.94775 7,16.125 v 1 C 7,15.94775 7.94775,15 9.125,15 h 45.75 C 56.05225,15 57,15.94775 57,17.125 v -1 C 57,14.94775 56.05225,14 54.875,14 Z" fill="#dda0be"/>
+</svg>
