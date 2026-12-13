@@ -58,6 +58,32 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
+# GUI scope: only the 100 icons added after the original 302 (those are
+# already reviewed/perfect). Remove this filter to restore the full list.
+NEW_ICONS = frozenset({
+    'kdenlive', 'devilutionx', 'dsda-doom', 'otter-browser', 'supertux',
+    'easytag', 'masterpdfeditor', 'com.github.neithern.g4music', 'kmymoney', 'conky',
+    'hwloc', 'qmmp', 'turbowarp', 'dconf-editor', 'org.prismlauncher.PrismLauncher',
+    'partitionmanager', 'vscodium', 'jasp', 'fish', 'openmw-cs',
+    'hwinfo', 'worldofpadman', 'mumble', 'atom', 'de.haeckerfelix.Shortwave',
+    'com.frac_tion.teleport', 'hotspot', 'com.github.phase1geo.minder', 'kalzium', 'geogebra',
+    'warmux', 'audacious', 'openmw', 'resolve', 'freeorion',
+    'gdlauncher', 'nitrogen', 'xnview', 'software-properties', 'filelight',
+    'plank', 'nexuiz', 'xnconvert', 'btrfs-assistant', 'tidal-hifi',
+    'com.github.sdv43.whaler', 'deltachat', 'io.github.jeffshee.Hidamari', 'converseen', 'kdiamond',
+    'stardew-valley', 'org.olivevideoeditor.Olive', 'bitwig-studio', 'teamspeak3', 'mpc-qt',
+    'deadbeef', 'polychromatic', 'org.gnome.Tour', 'unityhub', 'org.fooyin.fooyin',
+    'org.nickvision.tubeconverter', 'jdownloader', 'mixxx', 'pragha', 'kid3',
+    'ckb-next', 'java', 'stoken-gui', 'clamav', 'skanlite',
+    'onboard', 'viber', 'rkward', 'cinnamon-virtual-keyboard', 'umbrello',
+    'okteta', 'pinta', 'pacseek', 'denemo', 'com.rafaelmardojai.Blanket',
+    'com.github.maoschanz.drawing', 'cisco-anyconnect', 'de.haeckerfelix.Fragments', 'freeoffice-presentations', 'menulibre',
+    'kmenuedit', '4kyoutubetomp3', 'tor', 'jockey', 'tokodon',
+    'redeclipse', 'hardinfo2', 'mailspring', 'pulseeffects', 'warpinator',
+    'copyq', 'librecad', 'betterbird', 'compton', 'dust3d',
+})
+
+
 def load_palette():
     """Current Matugen palette (for GUI colors), with sane fallbacks."""
     css_path = pathlib.Path.home() / ".config/matugen/matugen-colors.css"
@@ -122,6 +148,7 @@ def metrics_for(name):
 
 def main():
     duo, cases = load_duotones()
+    duo = [d for d in duo if d in NEW_ICONS]
     cards = []
     for name in duo:
         m = metrics_for(name) or {"mean": None, "std": None}
