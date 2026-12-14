@@ -1448,7 +1448,6 @@ duotone_icons=(
     org.gnome.Settings-wacom
     preferences-desktop-appearance
     preferences-desktop-sharing
-    preferences-system-details
     preferences-system-devices
     preferences-region-and-language
     preferences-power-and-battery
@@ -2823,7 +2822,6 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
             org.gnome.Settings-wacom) flags="piecewise 0.22:0.1";;
             preferences-desktop-appearance) flags="piecewise 0.22:0.1";;
             preferences-desktop-sharing) flags="piecewise 0.14:0.08";;
-            preferences-system-details) flags="piecewise 0.24:0.1";;
             preferences-system-devices) flags="piecewise 0.24:0.1";;
             preferences-region-and-language) flags="piecewise 0.14:0.08";;
             preferences-power-and-battery) flags="piecewise 0.22:0.1";;
