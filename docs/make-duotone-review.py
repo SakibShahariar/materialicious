@@ -65,9 +65,9 @@ def _mix(a, b, t):
 # restore the full registry list.
 NEW_ICONS = frozenset({
     'media-eq', 'multimedia-equalizer', 'occt', 'org.freedesktop.Xwayland', 'org.gtk.Shaper',
-    'org.gtk.Shaper.Devel', 'org.kde.kongsi', 'piavpn', 'preferences-dock', 'preferences-input-devices',
-    'preferences-panel', 'separator', 'spacer', 'start-here-backup', 'system-tray',
-    'task-list', 'xppentablet', 'zorin-os-upgrader'
+    'org.gtk.Shaper.Devel', 'org.kde.kongsi', 'preferences-dock', 'preferences-input-devices', 'preferences-panel',
+    'separator', 'spacer', 'start-here-backup', 'system-tray', 'task-list',
+    'zorin-os-upgrader'
 })
 
 
