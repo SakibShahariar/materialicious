@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 -10 148 148" width="128" height="128">
-<path fill-rule="evenodd" fill="#e49b84" d="M36 10 L92 10 L118 64 L92 118 L36 118 L10 64 Z M36 26 L92 26 L106 64 L92 102 L36 102 L22 64 Z"/>
-<polygon points="36,26 92,26 106,64 92,102 36,102 22,64" fill="#a45b44"/>
-<polygon points="36,26 92,26 64,64" fill="#6a230c"/>
-<polygon points="36,26 92,26 64,64" fill="#6a230c"/>
-<polygon points="30,98 44,70 58,98 52,98 48,88 40,88 36,98" fill="#e59b84"/>
-<polygon points="64,70 94,70 94,80 81,80 81,98 71,98 71,80 64,80" fill="#e59b84"/>
+<path fill-rule="evenodd" fill="#85c237" d="M36 10 L92 10 L118 64 L92 118 L36 118 L10 64 Z M36 26 L92 26 L106 64 L92 102 L36 102 L22 64 Z"/>
+<polygon points="36,26 92,26 106,64 92,102 36,102 22,64" fill="#547f1d"/>
+<polygon points="36,26 92,26 64,64" fill="#284405"/>
+<polygon points="36,26 92,26 64,64" fill="#284405"/>
+<polygon points="30,98 44,70 58,98 52,98 48,88 40,88 36,98" fill="#85c337"/>
+<polygon points="64,70 94,70 94,80 81,80 81,98 71,98 71,80 64,80" fill="#85c337"/>
 </svg>

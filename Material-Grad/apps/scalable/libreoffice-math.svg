@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" version="1.1">
- <path style="opacity:0.2" d="M 18,5 H 38 L 54,21 V 53 C 54,57.432 50.432,61 46,61 H 18 C 13.568,61 10,57.432 10,53 V 13 C 10,8.568 13.568,5 18,5 Z" fill="#c98069"/>
- <path style="fill:#e29982" d="m 18,4 h 20 l 16,16 v 32 c 0,4.432 -3.568,8 -8,8 H 18 c -4.432,0 -8,-3.568 -8,-8 V 12 c 0,-4.432 3.568,-8 8,-8 z"/>
- <path style="fill:#c98069" d="M 42,4 H 54 V 16 Z"/>
- <path style="fill:#6a230c;opacity:0.2" d="M 42 4 L 43 5 L 54 5 L 54 4 L 42 4 z"/>
- <path style="opacity:0.2;fill:#6a230c" d="M 18 4 C 13.568 4 10 7.568 10 12 L 10 13 C 10 8.568 13.568 5 18 5 L 38 5 L 54 21 L 54 20 L 38 4 L 18 4 z"/>
- <path style="fill:none;stroke:#c98069;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;opacity:0.2" d="M 41,50 H 47 M 29,50 H 35 M 17,50 H 23 M 17,36 H 20 L 23,43 30,26 H 47"/>
- <path style="fill:none;stroke:#6a230c;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M 41,49 H 47 M 29,49 H 35 M 17,49 H 23 M 17,35 H 20 L 23,42 30,25 H 47"/>
- <path style="fill:none;stroke:#c98069;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;opacity:0.2" d="M 44,33 36,41 M 36,33 44,41"/>
- <path style="fill:none;stroke:#89412a;stroke-width:4;stroke-linecap:round;stroke-linejoin:round" d="M 44,32 36,40 M 36,32 44,40"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" version="1.1">
+ <path style="opacity:0.2" d="M 14,5 H 28 L 40,17 V 39 C 40,42.3 37.3,45 34,45 H 14 C 10.7,45 8,42.3 8,39 V 11 C 8,7.7 10.7,5 14,5 Z" fill="#284405"/>
+ <path style="fill:#89c839" d="m 14,4 h 14 l 12,12 v 22 c 0,3.3 -2.7,6 -6,6 H 14 C 10.7,44 8,41.3 8,38 V 10 C 8,6.7 10.7,4 14,4 Z"/>
+ <path style="fill:#70a62c" d="M 30,4 H 40 V 14 Z"/>
+ <path style="opacity:0.2;fill:#284405" d="M 30,4 31,5 H 40 V 4 Z"/>
+ <path style="fill:#284405;opacity:0.2" d="M 14 4 C 10.7 4 8 6.7 8 10 L 8 11 C 8 7.7 10.7 5 14 5 L 28 5 L 40 17 L 40 16 L 28 4 L 14 4 z"/>
+ <path style="opacity:0.2;fill:none;stroke:#284405;stroke-width:3;stroke-linecap:round;stroke-linejoin:round" d="M 33.5,24.5 26.5,31.5 M 26.5,24.5 33.5,31.5"/>
+ <path style="fill:none;stroke:#3b5d0f;stroke-width:3;stroke-linecap:round;stroke-linejoin:round" d="M 33.5,23.5 26.5,30.5 M 26.5,23.5 33.5,30.5"/>
+ <path style="opacity:0.2;fill:none;stroke:#284405;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M 31,37 H 35 M 22,37 H 26 M 13,37 H 17 M 12,26 H 14 L 17,33 23,19 H 35"/>
+ <path style="fill:none;stroke:#284405;stroke-width:2;stroke-linecap:round;stroke-linejoin:round" d="M 31,36 H 35 M 22,36 H 26 M 13,36 H 17 M 12,25 H 14 L 17,32 23,18 H 35"/>
 </svg>
