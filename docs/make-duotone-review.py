@@ -58,8 +58,13 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
-NEW_ICONS = None  # full registry scope
-
+# GUI scope: popular-app additions batch 3 (7 new duotones +
+# org.gnome.Geary alias preview). Remove this filter to restore
+# the full registry list.
+NEW_ICONS = frozenset({
+    'thorium', 'franz', 'beeper', 'rambox', 'bookworm',
+    'caprine', 'koreader', 'org.gnome.Geary'
+})
 
 def load_palette():
     """Current Matugen palette (for GUI colors), with sane fallbacks."""
