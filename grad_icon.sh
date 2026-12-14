@@ -1542,6 +1542,18 @@ duotone_icons=(
     bookworm
     caprine
     koreader
+    com.github.fabiocolacio.marker
+    io.github.cloose.CuteMarkEd
+    veracrypt
+    io.github.brunoherbelin.Vimix
+    org.asamk.SignalCli
+    dev.geopjr.Calligraphy
+    com.fanuriotimetracking.fanurio
+    io.github.moonlight_mod.moonlight-installer
+    com.popcornfx.PopcornFXEditor
+    net.darkradiant.DarkRadiant
+    org.kde.calligraplan
+    org.kde.calligraplanwork
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -2923,6 +2935,18 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
             bookworm) flags="piecewise 0.34:0.34,0.46:0.13,0.8:0.77";;
             caprine) flags="piecewise 0.44:0.27,0.52:0.12,0.61:0.29,0.63:0.33,0.99:0.92";;
             koreader) flags="piecewise 0.518:0.08,0.686:0.4,0.816:0.62,1.000:0.88";;
+            com.github.fabiocolacio.marker) flags="piecewise 0.24:0.92,0.66:0.56,0.71:0.47,0.8:0.3,0.84:0.22,0.86:0.18,0.89:0.13";;
+            io.github.cloose.CuteMarkEd) flags="piecewise 0.42:0.92,0.6:0.68,0.61:0.66,0.71:0.47,0.89:0.13,0.99:0.3";;
+            veracrypt) flags="piecewise 0.24:0.29,0.33:0.12,0.42:0.29,0.51:0.46,0.55:0.54,0.63:0.69";;
+            io.github.brunoherbelin.Vimix) flags="piecewise 0.255:0.08,0.490:0.4,0.663:0.62,0.973:0.88";;
+            org.asamk.SignalCli) flags="piecewise 0.024:0.88,0.369:0.62,0.631:0.4,0.996:0.08";;
+            dev.geopjr.Calligraphy) flags="piecewise 0.141:0.62,0.416:0.08,0.604:0.4,0.780:0.88";;
+            com.fanuriotimetracking.fanurio) flags="piecewise 0.651:0.08,0.745:0.4,0.843:0.62,0.922:0.88";;
+            io.github.moonlight_mod.moonlight-installer) flags="piecewise 0.271:0.08,0.953:0.88";;
+            com.popcornfx.PopcornFXEditor) flags="piecewise 0.141:0.08,0.369:0.4,0.627:0.62,0.984:0.88";;
+            net.darkradiant.DarkRadiant) flags="piecewise 0.145:0.08,0.349:0.4,0.573:0.62,0.784:0.88";;
+            org.kde.calligraplan) flags="piecewise 0.333:0.88,0.545:0.62,0.714:0.4,0.922:0.08";;
+            org.kde.calligraplanwork) flags="piecewise 0.322:0.88,0.490:0.62,0.749:0.4,0.922:0.08";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
