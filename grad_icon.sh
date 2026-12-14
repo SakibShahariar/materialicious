@@ -1595,6 +1595,106 @@ duotone_icons=(
     mattermost-desktop
     mattermost-desktop-bin
     md.obsidian.Obsidian
+    meld
+    mixxx-icon
+    mixxx_icon
+    net.ankiweb.Anki
+    net.codeindustry.MasterPDFEditor
+    net.fsuae.FS-UAE
+    net.lutris.Lutris
+    net.mediaarea.MediaInfo
+    net.pcsx2.PCSX2
+    net.worldofpadman.WoP
+    nl.hjdskes.gcolor3
+    nl.openoffice.bluefish
+    notepadqq
+    nz.mega.MEGAsync
+    openarena128
+    org.DolphinEmu.dolphin-emu
+    org.alienarena.alienarena
+    org.ardour.Ardour
+    org.atheme.audacious
+    org.audacityteam.Audacity
+    org.bleachbit.BleachBit
+    org.blender.Blender
+    org.bunkus.mkvtoolnix-gui
+    org.chromium.Chromium
+    org.claws_mail.Claws-Mail
+    org.clementine_player.Clementine
+    org.darktable.Darktable
+    org.denemo.Denemo
+    org.duckstation.DuckStation
+    org.dust3d.dust3d
+    org.ferdium.Ferdium
+    org.filezillaproject.Filezilla
+    org.flameshot.Flameshot
+    org.freecad.FreeCAD
+    org.freecadweb.FreeCAD
+    org.gabmus.giara
+    org.geogebra.GeoGebra
+    org.gimp.GIMP
+    org.gna.Warmux
+    org.gnome.ArchiveManager
+    org.gnome.Brasero
+    org.gnome.DejaDup
+    org.gnome.EasyTAG
+    org.gnome.Evince
+    org.gnome.Fractal
+    org.gnome.Gnote
+    org.gnome.Rhythmbox3
+    org.gnome.Shell.Extensions.GSConnect
+    org.gnome.gThumb
+    org.gnome.gitlab.YaLTeR.Identity
+    org.gnome.meld
+    org.gnumeric.Gnumeric
+    org.godotengine.Godot
+    org.godotengine.Godot3
+    org.jamovi.jamovi
+    org.jaspstats.JASP
+    org.jellyfin.JellyfinServer
+    org.js.nuclear.Nuclear
+    org.jupyter.JupyterLab
+    org.kde.akregator
+    org.kde.ark
+    org.kde.digikam
+    org.kde.dolphin
+    org.kde.elisa
+    org.kde.filelight
+    org.kde.gwenview
+    org.kde.haruna
+    org.kde.kalzium
+    org.kde.kate
+    org.kde.kcachegrind
+    org.kde.kdenlive
+    org.kde.kdiamond
+    org.kde.kid3
+    org.kde.knights
+    org.kde.kpat
+    org.kde.krecorder
+    org.kde.krita
+    org.kde.kteatime
+    org.kde.ktorrent
+    org.kde.okteta
+    org.kde.okular
+    org.kde.skanlite
+    org.kde.tokodon
+    org.kicad.KiCad
+    org.libreoffice.LibreOffice.base
+    org.libreoffice.LibreOffice.calc
+    org.libreoffice.LibreOffice.draw
+    org.libreoffice.LibreOffice.impress
+    org.libreoffice.LibreOffice.math
+    org.libreoffice.LibreOffice.startcenter
+    org.libreoffice.LibreOffice.writer
+    org.mixxx.Mixxx
+    org.mozilla.Thunderbird
+    org.mozilla.firefox
+    org.nicotine_plus.Nicotine
+    org.onlyoffice.desktopeditors
+    org.openmw.OpenMW
+    org.openmw.OpenMW.OpenCS
+    org.openrgb.OpenRGB
+    org.pitivi.Pitivi
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -2987,6 +3087,106 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             mattermost-desktop) flags="piecewise 0.49:0.12,1.0:0.92";;
             mattermost-desktop-bin) flags="piecewise 0.49:0.12,1.0:0.92";;
             md.obsidian.Obsidian) flags="piecewise 0.28:0.35,0.4:0.12,0.45:0.21,0.62:0.54";;
+            meld) flags="piecewise 0.48:0.56,0.65:0.13";;
+            mixxx-icon) flags="piecewise 0.31:0.12,0.38:0.25,0.57:0.61,0.78:0.92";;
+            mixxx_icon) flags="piecewise 0.31:0.12,0.38:0.25,0.57:0.61,0.78:0.92";;
+            net.ankiweb.Anki) flags="piecewise 0.44:0.92,0.89:0.13,0.9:0.13,0.91:0.15";;
+            net.codeindustry.MasterPDFEditor) flags="piecewise 0.37:0.12,0.44:0.26,0.49:0.35,1.0:0.92";;
+            net.fsuae.FS-UAE) flags="piecewise 0.23:0.13,0.27:0.2,0.3:0.26,0.58:0.79,0.79:0.92,1.0:0.92";;
+            net.lutris.Lutris) flags="piecewise 0.44:0.12,0.64:0.5,0.8:0.8";;
+            net.mediaarea.MediaInfo) flags="piecewise 0.28:0.92,0.33:0.92,0.39:0.92,0.44:0.92,0.72:0.45,0.89:0.13,0.9:0.13,1.0:0.32";;
+            net.pcsx2.PCSX2) flags="piecewise 0.24:0.92,0.38:0.92,0.44:0.92,0.55:0.77,0.83:0.24,0.87:0.17,0.89:0.13,0.91:0.15";;
+            net.worldofpadman.WoP) flags="piecewise 0.25:0.92,0.49:0.67,0.78:0.12";;
+            nl.hjdskes.gcolor3) flags="piecewise 0.25:0.69,0.36:0.48,0.39:0.42,0.48:0.25,0.55:0.12,0.66:0.33,0.81:0.62,1.0:0.92";;
+            nl.openoffice.bluefish) flags="piecewise 0.46:0.08,1.0:0.92";;
+            notepadqq) flags="piecewise 0.31:0.44,0.38:0.31,0.4:0.27,0.43:0.21,0.48:0.12,0.51:0.18,0.53:0.22,0.61:0.37,0.65:0.45,0.69:0.52,0.78:0.69,1.0:0.92";;
+            nz.mega.MEGAsync) flags="piecewise 0.29:0.13,1.0:0.92";;
+            openarena128) flags="piecewise 0.23:0.12,0.27:0.19,0.31:0.27,0.61:0.84";;
+            org.DolphinEmu.dolphin-emu) flags="piecewise 0.49:0.89,0.89:0.13,0.91:0.15";;
+            org.alienarena.alienarena) flags="piecewise 0.22:0.81,0.45:0.37,0.58:0.13";;
+            org.ardour.Ardour) flags="piecewise 0.32:0.08,0.33:0.11,0.39:0.32,0.44:0.49";;
+            org.atheme.audacious) flags="piecewise 0.31:0.12,0.38:0.25,1.0:0.92";;
+            org.audacityteam.Audacity) flags="piecewise 0.33:0.12,0.38:0.21,0.52:0.48,0.76:0.92";;
+            org.bleachbit.BleachBit) flags="piecewise 0.32:0.92,0.82:0.13";;
+            org.blender.Blender) flags="piecewise 0.52:0.51,0.73:0.13,0.76:0.18,0.78:0.22,1.0:0.64";;
+            org.bunkus.mkvtoolnix-gui) flags="piecewise 0.28:0.92,0.33:0.92,0.38:0.92,0.39:0.92,0.81:0.28,0.89:0.13,0.91:0.15";;
+            org.chromium.Chromium) flags="piecewise 0.41:0.77,0.51:0.58,0.58:0.44,0.75:0.12,1.0:0.6";;
+            org.claws_mail.Claws-Mail) flags="piecewise 0.52:0.88,0.64:0.65,0.74:0.46,0.75:0.45,0.8:0.35,0.92:0.12";;
+            org.clementine_player.Clementine) flags="piecewise 0.54:0.56,0.77:0.12,1.0:0.55";;
+            org.darktable.Darktable) flags="piecewise 0.2:0.13,0.24:0.19,0.33:0.36,0.43:0.55,0.5:0.68,0.52:0.72,0.73:0.92";;
+            org.denemo.Denemo) flags="piecewise 0.32:0.53,0.49:0.21,0.54:0.12,0.7:0.43,1.0:0.92";;
+            org.duckstation.DuckStation) flags="piecewise 0.25:0.6,0.28:0.54,0.4:0.31,0.5:0.12,0.55:0.21,0.63:0.36,0.66:0.42,0.76:0.61,0.79:0.67";;
+            org.dust3d.dust3d) flags="piecewise 0.31:0.12,0.38:0.25,1.0:0.92";;
+            org.ferdium.Ferdium) flags="piecewise 0.4:0.13,1.0:0.92";;
+            org.filezillaproject.Filezilla) flags="piecewise 0.29:0.27,0.37:0.13,0.4:0.18,0.43:0.24,1.0:0.92";;
+            org.flameshot.Flameshot) flags="piecewise 0.3:0.13,0.32:0.17,0.59:0.68,0.86:0.92";;
+            org.freecad.FreeCAD) flags="piecewise 0.41:0.13,0.47:0.24,0.52:0.34,0.63:0.55,0.67:0.62,0.89:0.92";;
+            org.freecadweb.FreeCAD) flags="piecewise 0.41:0.13,0.47:0.24,0.52:0.34,0.63:0.55,0.67:0.62,0.89:0.92";;
+            org.gabmus.giara) flags="piecewise 0.56:0.12,1.0:0.92";;
+            org.geogebra.GeoGebra) flags="piecewise 0.24:0.48,0.25:0.46,0.43:0.12,0.44:0.14";;
+            org.gimp.GIMP) flags="piecewise 0.25:0.32,0.36:0.12,0.54:0.47,0.65:0.68,1.0:0.92";;
+            org.gna.Warmux) flags="piecewise 0.31:0.12,0.38:0.25,0.8:0.92,0.84:0.92";;
+            org.gnome.ArchiveManager) flags="piecewise 0.29:0.66,0.46:0.34,0.58:0.13,1.0:0.92";;
+            org.gnome.Brasero) flags="piecewise 0.47:0.92,0.52:0.83,0.89:0.13,0.91:0.15,1.0:0.32";;
+            org.gnome.DejaDup) flags="piecewise 0.31:0.34,0.35:0.26,0.36:0.24,0.38:0.2,0.39:0.18,0.42:0.13,0.5:0.27,0.56:0.38,0.68:0.61,0.7:0.65,0.74:0.72,0.85:0.92";;
+            org.gnome.EasyTAG) flags="piecewise 0.25:0.92,0.59:0.9,0.78:0.54,1.0:0.12";;
+            org.gnome.Evince) flags="piecewise 0.44:0.92,0.54:0.79,0.71:0.47,0.8:0.3,0.81:0.28,0.89:0.13,0.91:0.15";;
+            org.gnome.Fractal) flags="piecewise 0.41:0.9,0.46:0.8,0.82:0.12";;
+            org.gnome.Gnote) flags="piecewise 0.29:0.92,0.32:0.92,0.33:0.92,0.36:0.92,0.66:0.77,0.71:0.67,0.85:0.4,1.0:0.12";;
+            org.gnome.Rhythmbox3) flags="piecewise 0.25:0.92,0.75:0.39,0.89:0.13,0.9:0.13,0.91:0.15";;
+            org.gnome.Shell.Extensions.GSConnect) flags="piecewise 0.2:0.21,0.22:0.17,0.25:0.13,0.3:0.22,0.89:0.92,0.91:0.92,1.0:0.92";;
+            org.gnome.gThumb) flags="piecewise 0.46:0.66,0.47:0.64,0.57:0.45,0.67:0.26,0.74:0.12,0.76:0.15,0.77:0.17,0.8:0.23,0.84:0.31";;
+            org.gnome.gitlab.YaLTeR.Identity) flags="piecewise 0.5:0.37,0.63:0.12,0.77:0.38,0.79:0.42,0.81:0.46,0.85:0.53,0.89:0.61,0.91:0.65";;
+            org.gnome.meld) flags="piecewise 0.48:0.56,0.65:0.13";;
+            org.gnumeric.Gnumeric) flags="piecewise 0.46:0.33,0.51:0.24,0.57:0.13,0.59:0.15,0.62:0.21,0.74:0.44,0.97:0.87";;
+            org.godotengine.Godot) flags="piecewise 0.21:0.64,0.39:0.3,0.48:0.13,0.71:0.55,0.73:0.59,1.0:0.92";;
+            org.godotengine.Godot3) flags="piecewise 0.21:0.64,0.39:0.3,0.48:0.13,0.71:0.55,0.73:0.59,1.0:0.92";;
+            org.jamovi.jamovi) flags="piecewise 0.39:0.13,1.0:0.92";;
+            org.jaspstats.JASP) flags="piecewise 0.61:0.12,1.0:0.92";;
+            org.jellyfin.JellyfinServer) flags="piecewise 0.25:0.08,0.39:0.56,0.5:0.92";;
+            org.js.nuclear.Nuclear) flags="piecewise 0.41:0.34,0.53:0.13,1.0:0.92";;
+            org.jupyter.JupyterLab) flags="piecewise 0.46:0.92,0.55:0.77,0.59:0.7,0.89:0.13,0.91:0.15";;
+            org.kde.akregator) flags="piecewise 0.63:0.12,1.0:0.92";;
+            org.kde.ark) flags="piecewise 0.29:0.66,0.46:0.34,0.58:0.13,1.0:0.92";;
+            org.kde.digikam) flags="piecewise 0.18:0.37,0.31:0.12,0.38:0.25,0.46:0.41,0.67:0.8";;
+            org.kde.dolphin) flags="piecewise 0.35:0.26,0.36:0.24,0.41:0.14,0.42:0.12,0.91:0.92,1.0:0.92";;
+            org.kde.elisa) flags="piecewise 0.2:0.21,0.22:0.17,0.25:0.13,0.28:0.18,0.29:0.2,0.31:0.24,0.32:0.26,0.42:0.45,0.59:0.77,0.63:0.85,0.67:0.92,0.8:0.92";;
+            org.kde.filelight) flags="piecewise 0.31:0.37,0.44:0.12,0.59:0.4,1.0:0.92";;
+            org.kde.gwenview) flags="piecewise 0.45:0.12,0.71:0.62,0.89:0.92";;
+            org.kde.haruna) flags="piecewise 0.26:0.23,0.28:0.2,0.32:0.12,0.35:0.18,0.39:0.25,0.8:0.92";;
+            org.kde.kalzium) flags="piecewise 0.25:0.49,0.41:0.19,0.45:0.13,0.55:0.32,0.56:0.34,0.71:0.62";;
+            org.kde.kate) flags="piecewise 0.46:0.92,0.6:0.68,0.64:0.6,0.89:0.13,0.91:0.15";;
+            org.kde.kcachegrind) flags="piecewise 0.25:0.92,0.35:0.88,0.36:0.86,0.37:0.84,0.44:0.71,0.47:0.65,0.6:0.41,0.75:0.12,1.0:0.59";;
+            org.kde.kdenlive) flags="piecewise 0.25:0.23,0.31:0.12,0.35:0.2,0.38:0.25,0.42:0.33,0.45:0.39,0.47:0.42,0.51:0.5,0.7:0.86,0.71:0.88,0.73:0.92";;
+            org.kde.kdiamond) flags="piecewise 0.43:0.92,0.58:0.72,0.59:0.7,0.64:0.6,0.89:0.13,0.91:0.15";;
+            org.kde.kid3) flags="piecewise 0.49:0.82,0.6:0.61,0.86:0.12";;
+            org.kde.knights) flags="piecewise 0.89:0.08,0.9:0.11,0.91:0.15";;
+            org.kde.kpat) flags="piecewise 0.42:0.92,0.89:0.13,0.91:0.15";;
+            org.kde.krecorder) flags="piecewise 0.43:0.12,1.0:0.92";;
+            org.kde.krita) flags="piecewise 0.25:0.92,0.31:0.92,0.44:0.82,0.5:0.7,0.61:0.5,0.81:0.12,0.94:0.37";;
+            org.kde.kteatime) flags="piecewise 0.58:0.13,0.74:0.43,1.0:0.92";;
+            org.kde.ktorrent) flags="piecewise 0.35:0.13,0.53:0.58";;
+            org.kde.okteta) flags="piecewise 0.31:0.12,0.35:0.2,0.38:0.25,0.4:0.29,0.48:0.44,0.65:0.77,1.0:0.92";;
+            org.kde.okular) flags="piecewise 0.49:0.89,0.76:0.37,0.81:0.28,0.85:0.2,0.89:0.13,0.91:0.15";;
+            org.kde.skanlite) flags="piecewise 0.25:0.92,0.28:0.92,0.31:0.92,0.35:0.92,0.38:0.92,0.4:0.92,0.6:0.68,0.64:0.6,0.89:0.13";;
+            org.kde.tokodon) flags="piecewise 0.31:0.8,0.67:0.13,0.89:0.54";;
+            org.kicad.KiCad) flags="piecewise 0.33:0.12,0.37:0.19,0.4:0.25,0.55:0.54,1.0:0.92";;
+            org.libreoffice.LibreOffice.base) flags="piecewise 0.27:0.25,0.34:0.13,0.48:0.39,0.59:0.6,0.65:0.71,0.87:0.92";;
+            org.libreoffice.LibreOffice.calc) flags="piecewise 0.43:0.32,0.47:0.24,0.48:0.22,0.53:0.13,0.61:0.27,0.83:0.68,0.94:0.89";;
+            org.libreoffice.LibreOffice.draw) flags="piecewise 0.56:0.38,0.62:0.27,0.65:0.21,0.7:0.13,0.92:0.54,0.98:0.66";;
+            org.libreoffice.LibreOffice.impress) flags="piecewise 0.38:0.31,0.41:0.25,0.43:0.21,0.48:0.12,0.79:0.71,1.0:0.92";;
+            org.libreoffice.LibreOffice.math) flags="piecewise 0.32:0.3,0.33:0.28,0.37:0.21,0.42:0.13,0.73:0.72,0.86:0.92";;
+            org.libreoffice.LibreOffice.startcenter) flags="piecewise 0.31:0.92,0.37:0.92,0.6:0.75,0.67:0.61,0.93:0.12";;
+            org.libreoffice.LibreOffice.writer) flags="piecewise 0.36:0.29,0.4:0.21,0.45:0.12,0.55:0.31,0.76:0.71,1.0:0.92";;
+            org.mixxx.Mixxx) flags="piecewise 0.31:0.12,0.38:0.25,0.57:0.61,0.78:0.92";;
+            org.mozilla.Thunderbird) flags="piecewise 0.3:0.48,0.39:0.31,0.49:0.12,0.84:0.79,0.89:0.88";;
+            org.mozilla.firefox) flags="piecewise 0.41:0.44,0.45:0.36,0.54:0.19,0.58:0.12,0.75:0.45,0.85:0.64";;
+            org.nicotine_plus.Nicotine) flags="piecewise 0.59:0.45,0.7:0.08,0.75:0.25,0.76:0.28";;
+            org.onlyoffice.desktopeditors) flags="piecewise 0.52:0.18,0.55:0.12,0.76:0.52";;
+            org.openmw.OpenMW) flags="piecewise 0.46:0.62,0.47:0.59,0.62:0.08";;
+            org.openmw.OpenMW.OpenCS) flags="piecewise 0.46:0.62,0.62:0.08";;
+            org.openrgb.OpenRGB) flags="piecewise 0.31:0.12,0.33:0.16,0.39:0.27,0.5:0.48,0.62:0.71,0.7:0.86,0.76:0.92,0.84:0.92";;
+            org.pitivi.Pitivi) flags="piecewise 0.17:0.3,0.21:0.23,0.24:0.17,0.26:0.13,0.27:0.13,0.75:0.92,0.89:0.92,0.96:0.92,1.0:0.92";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
