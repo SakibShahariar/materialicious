@@ -58,30 +58,30 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
-# GUI scope: conversion batch 2 (next 100 Papirus-sourced Solo icons
+# GUI scope: conversion batch 3 (next 100 Papirus-sourced Solo icons
 # converted to duotone). Replace with later batches to continue.
 # Remove this filter to restore the full list.
 NEW_ICONS = frozenset({
-    'com.teamspeak.TeamSpeak3', 'com.tutanota.Tutanota', 'com.ultimaker.cura', 'com.unity.UnityHub', 'com.usebottles.bottles',
-    'com.valvesoftware.Steam', 'com.viber.Viber', 'com.visualstudio.code', 'com.visualstudio.code-oss', 'com.visualstudio.code.oss',
-    'com.vivaldi.Vivaldi', 'com.vscodium.codium', 'com.vscodium.codium-insiders', 'com.xnview.XnConvert', 'com.xnview.XnViewMP',
-    'com.ylsoftware.qmmp.Qmmp', 'conky-logomark-violet', 'davinci-resolve', 'dbeaver-ee', 'deltachat-desktop',
-    'designer', 'dev.vencord.Vesktop', 'discord-bin', 'discord-canary', 'discord-ptb',
-    'display-im6.Q16', 'display-im6.q16', 'dog.unix.cantata.Cantata', 'draw.io', 'duckstation-qt',
-    'duckstation-sdl', 'electron34', 'electron35', 'electron37', 'fr.handbrake.ghb',
-    'fr.natron.Natron', 'freetube-bin', 'fs-uae-launcher', 'galculator', 'gdlauncher-bin',
-    'gedit', 'gedit-icon', 'gedit-logo', 'geogebra-classic', 'gnome-gnumeric',
-    'gnome-info', 'goa-account-google', 'goa-account-owncloud', 'goa-panel', 'godot-mono',
-    'google-chrome', 'google-earth', 'google-earth-pro', 'gtk3-icon-browser', 'hardinfo',
-    'hb-icon', 'ibus-bopomofo', 'ibus-pinyin', 'idea-community', 'idea-ultimate',
-    'im.gitter.Gitter', 'im.pidgin.Pidgin', 'in.cinny.Cinny', 'info.mumble.Mumble', 'intellij-idea-ce',
-    'intellij-idea-community', 'intellij-idea-ue-bundled-jre', 'intellij-idea-ultimate', 'intellij-idea-ultimate-edition', 'intellij_idea',
-    'io.atom.Atom', 'io.dbeaver.DBeaverCommunity', 'io.freetubeapp.FreeTube', 'io.gdevs.GDLauncher', 'io.github.NhekoReborn.Nheko',
-    'io.github.Qalculate.qalculate-qt', 'io.github.ec_.Quake3e.OpenArena', 'io.github.gtkwave.GTKWave', 'io.github.maurycyliebner.enve', 'io.github.purplehorrorrus.Meridius',
-    'io.github.sharkwouter.Minigalaxy', 'io.github.stella_emu.Stella', 'io.github.webcamoid.Webcamoid', 'io.github.zen_browser.zen', 'io.wavebox.Wavebox',
-    'jetbrains-dataspell', 'jetbrains-rustrover', 'jupyterlab-desktop', 'kid3-qt', 'klassy-settings',
-    'kompare', 'linguist', 'liteinfo', 'localsend', 'lxqt-archiver',
-    'masterpdfeditor4', 'masterpdfeditor5', 'mattermost-desktop', 'mattermost-desktop-bin', 'md.obsidian.Obsidian',
+    'meld', 'mixxx-icon', 'mixxx_icon', 'net.ankiweb.Anki', 'net.codeindustry.MasterPDFEditor',
+    'net.fsuae.FS-UAE', 'net.lutris.Lutris', 'net.mediaarea.MediaInfo', 'net.pcsx2.PCSX2', 'net.worldofpadman.WoP',
+    'nl.hjdskes.gcolor3', 'nl.openoffice.bluefish', 'notepadqq', 'nz.mega.MEGAsync', 'openarena128',
+    'org.DolphinEmu.dolphin-emu', 'org.alienarena.alienarena', 'org.ardour.Ardour', 'org.atheme.audacious', 'org.audacityteam.Audacity',
+    'org.bleachbit.BleachBit', 'org.blender.Blender', 'org.bunkus.mkvtoolnix-gui', 'org.chromium.Chromium', 'org.claws_mail.Claws-Mail',
+    'org.clementine_player.Clementine', 'org.darktable.Darktable', 'org.denemo.Denemo', 'org.duckstation.DuckStation', 'org.dust3d.dust3d',
+    'org.ferdium.Ferdium', 'org.filezillaproject.Filezilla', 'org.flameshot.Flameshot', 'org.freecad.FreeCAD', 'org.freecadweb.FreeCAD',
+    'org.gabmus.giara', 'org.geogebra.GeoGebra', 'org.gimp.GIMP', 'org.gna.Warmux', 'org.gnome.ArchiveManager',
+    'org.gnome.Brasero', 'org.gnome.DejaDup', 'org.gnome.EasyTAG', 'org.gnome.Evince', 'org.gnome.Fractal',
+    'org.gnome.Gnote', 'org.gnome.Rhythmbox3', 'org.gnome.Shell.Extensions.GSConnect', 'org.gnome.gThumb', 'org.gnome.gitlab.YaLTeR.Identity',
+    'org.gnome.meld', 'org.gnumeric.Gnumeric', 'org.godotengine.Godot', 'org.godotengine.Godot3', 'org.jamovi.jamovi',
+    'org.jaspstats.JASP', 'org.jellyfin.JellyfinServer', 'org.js.nuclear.Nuclear', 'org.jupyter.JupyterLab', 'org.kde.akregator',
+    'org.kde.ark', 'org.kde.digikam', 'org.kde.dolphin', 'org.kde.elisa', 'org.kde.filelight',
+    'org.kde.gwenview', 'org.kde.haruna', 'org.kde.kalzium', 'org.kde.kate', 'org.kde.kcachegrind',
+    'org.kde.kdenlive', 'org.kde.kdiamond', 'org.kde.kid3', 'org.kde.knights', 'org.kde.kpat',
+    'org.kde.krecorder', 'org.kde.krita', 'org.kde.kteatime', 'org.kde.ktorrent', 'org.kde.okteta',
+    'org.kde.okular', 'org.kde.skanlite', 'org.kde.tokodon', 'org.kicad.KiCad', 'org.libreoffice.LibreOffice.base',
+    'org.libreoffice.LibreOffice.calc', 'org.libreoffice.LibreOffice.draw', 'org.libreoffice.LibreOffice.impress', 'org.libreoffice.LibreOffice.math', 'org.libreoffice.LibreOffice.startcenter',
+    'org.libreoffice.LibreOffice.writer', 'org.mixxx.Mixxx', 'org.mozilla.Thunderbird', 'org.mozilla.firefox', 'org.nicotine_plus.Nicotine',
+    'org.onlyoffice.desktopeditors', 'org.openmw.OpenMW', 'org.openmw.OpenMW.OpenCS', 'org.openrgb.OpenRGB', 'org.pitivi.Pitivi',
 })
 
 
