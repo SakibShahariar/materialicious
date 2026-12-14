@@ -1856,6 +1856,14 @@ duotone_icons=(
     preferences-mouse
     page.kramo.Cartridges
     zuno
+    org.gnome.Settings-removable-media
+    preferences-touchpad
+    scanner-small
+    preferences-vpn
+    zorin-appearance
+    notifications-applet
+    supertuxkart-old
+    mendeley-reference-manager
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -3509,6 +3517,14 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             preferences-mouse) flags="piecewise 0.14:0.08";;
             page.kramo.Cartridges) flags="piecewise 0.039:0.88,0.302:0.4,0.498:0.08,0.733:0.62";;
             zuno) flags="piecewise 0.004:0.88,0.373:0.62,0.663:0.4,0.980:0.08";;
+            org.gnome.Settings-removable-media) flags="piecewise 0.22:0.1";;
+            preferences-touchpad) flags="piecewise 0.22:0.1";;
+            scanner-small) flags="piecewise 0.22:0.1";;
+            preferences-vpn) flags="piecewise 0.14:0.08";;
+            zorin-appearance) flags="piecewise 0.52:0.08";;
+            notifications-applet) flags="piecewise 0.14:0.08";;
+            supertuxkart-old) flags="piecewise 0.180:0.08,0.353:0.4,0.624:0.62,0.843:0.88";;
+            mendeley-reference-manager) flags="piecewise 0.204:0.08,0.741:0.62,0.976:0.88";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
