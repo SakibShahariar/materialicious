@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" version="1">
- <rect style="fill:#88c739" width="56" height="40" x="4" y="12" rx="2.8" ry="2.8"/>
- <circle style="opacity:.2" cx="11" cy="22" r="3" fill="#88c739"/>
- <circle style="opacity:.2" cx="21" cy="22" r="3" fill="#88c739"/>
- <circle style="opacity:.2" cx="31" cy="22" r="3" fill="#88c739"/>
- <circle style="opacity:.2" cx="41" cy="22" r="3" fill="#88c739"/>
- <circle style="opacity:.2" cx="51" cy="22" r="3" fill="#88c739"/>
- <circle style="opacity:.2" cx="17" cy="34" r="3" fill="#88c739"/>
- <circle style="opacity:.2" cx="27" cy="34" r="3" fill="#88c739"/>
- <circle style="opacity:.2" cx="37" cy="34" r="3" fill="#88c739"/>
- <circle style="opacity:.2" cx="47" cy="34" r="3" fill="#88c739"/>
- <rect style="opacity:.2" width="40" height="6" x="12" y="43" rx="1.5" ry="1.5" fill="#88c739"/>
- <circle style="fill:#2b4706" cx="11" cy="21" r="3"/>
- <circle style="fill:#2b4706" cx="21" cy="21" r="3"/>
- <circle style="fill:#2b4706" cx="31" cy="21" r="3"/>
- <circle style="fill:#2b4706" cx="41" cy="21" r="3"/>
- <circle style="fill:#2b4706" cx="51" cy="21" r="3"/>
- <circle style="fill:#2b4706" cx="17" cy="33" r="3"/>
- <circle style="fill:#2b4706" cx="27" cy="33" r="3"/>
- <circle style="fill:#2b4706" cx="37" cy="33" r="3"/>
- <circle style="fill:#2b4706" cx="47" cy="33" r="3"/>
- <rect style="fill:#2b4706" width="40" height="6" x="12" y="42" rx="1.5" ry="1.5"/>
- <path style="opacity:.1;fill:#2b4706" d="m6.8008 12c-1.5512 0-2.8008 1.25-2.8008 2.801v1c0-1.551 1.2496-2.801 2.8008-2.801h50.398c1.551 0 2.801 1.25 2.801 2.801v-1c0-1.551-1.25-2.801-2.801-2.801h-50.398z"/>
- <path style="opacity:.2" d="m4 49.199v1c0 1.551 1.2496 2.801 2.8008 2.801h50.398c1.551 0 2.801-1.25 2.801-2.801v-1c0 1.551-1.25 2.801-2.801 2.801h-50.398c-1.5514 0-2.801-1.25-2.801-2.801z" fill="#88c739"/>
+ <rect style="fill:#a0ba74" width="56" height="40" x="4" y="12" rx="2.8" ry="2.8"/>
+ <circle style="opacity:.2" cx="11" cy="22" r="3" fill="#a0bb75"/>
+ <circle style="opacity:.2" cx="21" cy="22" r="3" fill="#a0bb75"/>
+ <circle style="opacity:.2" cx="31" cy="22" r="3" fill="#a0bb75"/>
+ <circle style="opacity:.2" cx="41" cy="22" r="3" fill="#a0bb75"/>
+ <circle style="opacity:.2" cx="51" cy="22" r="3" fill="#a0bb75"/>
+ <circle style="opacity:.2" cx="17" cy="34" r="3" fill="#a0bb75"/>
+ <circle style="opacity:.2" cx="27" cy="34" r="3" fill="#a0bb75"/>
+ <circle style="opacity:.2" cx="37" cy="34" r="3" fill="#a0bb75"/>
+ <circle style="opacity:.2" cx="47" cy="34" r="3" fill="#a0bb75"/>
+ <rect style="opacity:.2" width="40" height="6" x="12" y="43" rx="1.5" ry="1.5" fill="#a0bb75"/>
+ <circle style="fill:#30450d" cx="11" cy="21" r="3"/>
+ <circle style="fill:#30450d" cx="21" cy="21" r="3"/>
+ <circle style="fill:#30450d" cx="31" cy="21" r="3"/>
+ <circle style="fill:#30450d" cx="41" cy="21" r="3"/>
+ <circle style="fill:#30450d" cx="51" cy="21" r="3"/>
+ <circle style="fill:#30450d" cx="17" cy="33" r="3"/>
+ <circle style="fill:#30450d" cx="27" cy="33" r="3"/>
+ <circle style="fill:#30450d" cx="37" cy="33" r="3"/>
+ <circle style="fill:#30450d" cx="47" cy="33" r="3"/>
+ <rect style="fill:#30450d" width="40" height="6" x="12" y="42" rx="1.5" ry="1.5"/>
+ <path style="opacity:.1;fill:#30450d" d="m6.8008 12c-1.5512 0-2.8008 1.25-2.8008 2.801v1c0-1.551 1.2496-2.801 2.8008-2.801h50.398c1.551 0 2.801 1.25 2.801 2.801v-1c0-1.551-1.25-2.801-2.801-2.801h-50.398z"/>
+ <path style="opacity:.2" d="m4 49.199v1c0 1.551 1.2496 2.801 2.8008 2.801h50.398c1.551 0 2.801-1.25 2.801-2.801v-1c0 1.551-1.25 2.801-2.801 2.801h-50.398c-1.5514 0-2.801-1.25-2.801-2.801z" fill="#a0bb75"/>
 </svg>

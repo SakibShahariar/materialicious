@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
 <!-- Rebuilt from official EoVPN icon (Flathub 128px measured): landscape white card, orange ring concentric with navy keyhole head, trapezoid below through ring gap. -->
-<rect x="6" y="24" width="116" height="80" rx="14" fill="#8ac93a"/>
-<path d="M42.7 74.5 A24 24 0 1 1 85.3 74.5" fill="none" stroke="#537f1c" stroke-width="15"/>
-<circle cx="64" cy="62" r="10" fill="#304f09"/>
-<path d="M58 66 L70 66 L74 92 L54 92 Z" fill="#304f09"/>
+<rect x="6" y="24" width="116" height="80" rx="14" fill="#a2bd76"/>
+<path d="M42.7 74.5 A24 24 0 1 1 85.3 74.5" fill="none" stroke="#61783a" stroke-width="15"/>
+<circle cx="64" cy="62" r="10" fill="#374c13"/>
+<path d="M58 66 L70 66 L74 92 L54 92 Z" fill="#374c13"/>
 </svg>
