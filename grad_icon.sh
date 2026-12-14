@@ -1486,6 +1486,44 @@ duotone_icons=(
     system-tray
     task-list
     zorin-os-upgrader
+    org.kde.kdevelop
+    org.kde.kstars
+    org.kde.skrooge
+    org.kde.cantor
+    org.kde.kalgebra
+    org.kde.kmplot
+    org.kde.kile
+    org.kde.labplot2
+    app.ryujinx.Ryujinx
+    io.anytype.anytype
+    io.appflowy.AppFlowy
+    org.briarproject.Briar
+    org.dbgate.DbGate
+    org.kde.calligra
+    org.kde.itinerary
+    org.kde.kwave
+    uk.org.greenend.chiark.sgtatham.puzzles
+    org.kde.ghostwriter
+    org.kde.kalk
+    org.kde.tellico
+    org.kde.marble
+    com.borgbase.Vorta
+    com.mongodb.Compass
+    com.redis.RedisInsight
+    com.seafile.Client
+    dev.lapce.lapce
+    io.beekeeperstudio.Studio
+    io.kopia.KopiaUI
+    net.jami.Jami
+    org.desmume.DeSmuME
+    org.geany.Geany
+    org.hydrogenmusic.Hydrogen
+    org.openscad.OpenSCAD
+    org.rncbc.qtractor
+    org.wxhexeditor.wxHexEditor
+    org.zulip.Zulip
+    openshot-qt
+    uk.org.greenend.chiark.sgtatham.putty
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -2811,6 +2849,44 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
             system-tray) flags="piecewise 0.125:0.4,0.333:0.62,0.478:0.88,0.690:0.08";;
             task-list) flags="piecewise 0.149:0.4,0.341:0.62,0.490:0.88,0.694:0.08";;
             zorin-os-upgrader) flags="piecewise 0.090:0.62,0.310:0.4,0.490:0.88,0.690:0.08";;
+            org.kde.kdevelop) flags="piecewise 0.52:0.83,0.59:0.7,0.61:0.66,0.68:0.53,0.71:0.47,0.78:0.34,0.8:0.3,0.87:0.17,0.89:0.13,0.91:0.15,0.94:0.21";;
+            org.kde.kstars) flags="piecewise 0.05:0.09,0.14:0.4,0.24:0.74,0.33:0.92,0.42:0.92,0.52:0.92,0.61:0.92,0.71:0.92,0.79:0.92,0.8:0.92,0.89:0.92";;
+            org.kde.skrooge) flags="piecewise 0.55:0.79,0.64:0.62,0.65:0.6,0.66:0.58,0.73:0.44,0.74:0.43,0.81:0.29,0.82:0.27,0.83:0.25,0.89:0.14,0.9:0.12";;
+            org.kde.cantor) flags="piecewise 0.24:0.25,0.31:0.12,0.33:0.16,0.34:0.18,0.54:0.56,0.63:0.73,0.73:0.92,0.8:0.92";;
+            org.kde.kalgebra) flags="piecewise 0.14:0.92,0.24:0.92,0.31:0.92,0.33:0.92,0.34:0.92,0.7:0.49,0.77:0.36,0.8:0.3,0.89:0.13,0.91:0.15,0.98:0.28";;
+            org.kde.kmplot) flags="piecewise 0.05:0.92,0.61:0.84,0.71:0.65,0.79:0.5,0.8:0.48,0.89:0.31,0.99:0.12";;
+            org.kde.kile) flags="piecewise 0.22:0.61,0.25:0.55,0.32:0.42,0.34:0.38,0.38:0.31,0.48:0.12,0.55:0.26,0.71:0.56,0.77:0.67,0.87:0.86,0.97:0.92";;
+            org.kde.labplot2) flags="piecewise 0.24:0.25,0.31:0.12,0.33:0.16,0.41:0.31,0.42:0.33,0.44:0.37,0.54:0.56,0.63:0.73,0.73:0.92,0.8:0.92";;
+            app.ryujinx.Ryujinx) flags="piecewise 0.180:0.08,0.420:0.4,0.608:0.62,0.878:0.88";;
+            io.anytype.anytype) flags="piecewise 0.008:0.08,0.357:0.4,0.647:0.62,0.894:0.88";;
+            io.appflowy.AppFlowy) flags="piecewise 0.271:0.08,0.627:0.62,0.784:0.88";;
+            org.briarproject.Briar) flags="piecewise 0.667:0.88,0.729:0.62,0.855:0.4,0.996:0.08";;
+            org.dbgate.DbGate) flags="piecewise 0.467:0.08,0.600:0.4,0.765:0.62,0.984:0.88";;
+            org.kde.calligra) flags="piecewise 0.204:0.88,0.471:0.62,0.643:0.4,0.878:0.08";;
+            org.kde.itinerary) flags="piecewise 0.188:0.88,0.392:0.4,0.576:0.08,0.922:0.62";;
+            org.kde.kwave) flags="piecewise 0.063:0.62,0.337:0.08,0.545:0.4,0.784:0.88";;
+            uk.org.greenend.chiark.sgtatham.puzzles) flags="piecewise 0.086:0.88,0.325:0.62,0.706:0.4,0.922:0.08";;
+            org.kde.ghostwriter) flags="piecewise 0.24:0.92,0.33:0.92,0.8:0.3,0.89:0.13";;
+            org.kde.kalk) flags="piecewise 0.33:0.67,0.42:0.5,0.52:0.31,0.61:0.14,0.62:0.12,0.71:0.29,0.99:0.82";;
+            org.kde.tellico) flags="piecewise 0.45:0.92,0.5:0.84,0.53:0.79,0.65:0.56,0.67:0.52,0.88:0.12,0.89:0.14";;
+            org.kde.marble) flags="piecewise 0.4:0.92,0.54:0.44,0.55:0.41,0.57:0.34,0.65:0.09,0.66:0.13,0.67:0.16,0.75:0.43,0.77:0.5,0.99:0.92";;
+            com.borgbase.Vorta) flags="piecewise 0.24:0.38,0.33:0.08,0.42:0.39,0.43:0.42,0.65:0.92";;
+            com.mongodb.Compass) flags="piecewise 0.4:0.55,0.47:0.31,0.52:0.14,0.54:0.08,0.59:0.25,0.71:0.66";;
+            com.redis.RedisInsight) flags="piecewise 0.24:0.08,0.26:0.14,0.35:0.45,0.37:0.52,0.45:0.79";;
+            com.seafile.Client) flags="piecewise 0.55:0.34,0.64:0.17,0.66:0.13,0.74:0.26,0.99:0.74";;
+            dev.lapce.lapce) flags="piecewise 0.29:0.8,0.36:0.66,0.43:0.53,0.5:0.4,0.57:0.27,0.64:0.13,0.65:0.13,0.67:0.16,0.75:0.32";;
+            io.beekeeperstudio.Studio) flags="piecewise 0.24:0.92,0.52:0.78,0.78:0.28,0.8:0.25,0.87:0.13,0.88:0.15";;
+            io.kopia.KopiaUI) flags="piecewise 0.47:0.12,0.49:0.15,0.58:0.33,0.89:0.91";;
+            net.jami.Jami) flags="piecewise 0.24:0.91,0.33:0.73,0.35:0.7,0.4:0.6,0.44:0.53,0.59:0.24,0.65:0.13,0.67:0.15,0.69:0.19";;
+            org.desmume.DeSmuME) flags="piecewise 0.24:0.13,0.34:0.32,0.35:0.34,0.36:0.36,0.44:0.51,0.45:0.53,0.54:0.7,0.64:0.89,0.73:0.92,0.89:0.92";;
+            org.geany.Geany) flags="piecewise 0.3:0.92,0.62:0.64,0.71:0.34,0.72:0.3,0.79:0.09,0.8:0.13,0.81:0.16";;
+            org.hydrogenmusic.Hydrogen) flags="piecewise 0.22:0.92,0.23:0.92,0.25:0.92,0.34:0.92,0.5:0.66,0.51:0.65,0.53:0.61,0.61:0.46,0.62:0.44,0.79:0.13,0.81:0.16,0.99:0.51";;
+            org.openscad.OpenSCAD) flags="piecewise 0.45:0.92,0.47:0.92,0.58:0.78,0.6:0.71,0.65:0.54,0.68:0.44,0.78:0.1,0.79:0.09";;
+            org.rncbc.qtractor) flags="piecewise 0.24:0.29,0.33:0.12,0.38:0.22,0.42:0.29,0.55:0.54,0.72:0.86,0.99:0.92";;
+            org.wxhexeditor.wxHexEditor) flags="piecewise 0.33:0.12,0.4:0.25,0.42:0.29,0.52:0.48,0.61:0.65,0.99:0.92";;
+            org.zulip.Zulip) flags="piecewise 0.43:0.44,0.5:0.31,0.6:0.12,0.62:0.16,0.72:0.35,0.79:0.48,0.99:0.86";;
+            openshot-qt) flags="piecewise 0.24:0.43,0.25:0.41,0.3:0.32,0.31:0.3,0.32:0.28,0.4:0.13,0.42:0.15,0.52:0.34,0.71:0.7,0.8:0.87,0.89:0.92";;
+            uk.org.greenend.chiark.sgtatham.putty) flags="piecewise 0.33:0.88,0.39:0.77,0.42:0.71,0.52:0.52,0.73:0.12";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
