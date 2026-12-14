@@ -23,7 +23,7 @@ button.secondary{background:var(--panel2);color:var(--text);border:1px solid var
 <h1>Duplicate icons — pick one per group</h1>
 <div class="sub">Same app under several names, each with its own duotone. Pick the keeper per group
 (or “keep separate”); the rest will be removed from the registry and linked to your choice.
-★ = shortest name (suggested). 4 groups.</div>
+★ = shortest name (suggested). 0 groups.</div>
 <div class="bar">
 <button id="export">Export choices (duplicate-choices.json)</button>
 <button id="copy" class="secondary">Copy JSON</button>
@@ -31,7 +31,7 @@ button.secondary{background:var(--panel2);color:var(--text);border:1px solid var
 </div>
 <div id="groups"></div>
 <script>
-const DATA = [{"id": "g0", "title": "gnome-calculator, org.gnome.Calculator", "suggested": "gnome-calculator", "candidates": [{"name": "gnome-calculator", "tune": "piecewise 0.31:0.9,0.52:0.79,0.55:0.73,0.89:0.09,1:0.28", "suggested": true, "samefile": "b5756113"}, {"name": "org.gnome.Calculator", "tune": "piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05", "suggested": false, "samefile": "dbf18d67"}]}, {"id": "g1", "title": "okteta, org.kde.okteta", "suggested": "okteta", "candidates": [{"name": "okteta", "tune": "piecewise 0.31:0.1,0.4:0.24,1:0.88", "suggested": true, "samefile": "00870719"}, {"name": "org.kde.okteta", "tune": "piecewise 0.31:0.12,0.35:0.2,0.38:0.25,0.4:0.29,0.48:0.44,0.65:0.77,1.0:0.92", "suggested": false, "samefile": "232e166d"}]}, {"id": "g2", "title": "org.gnome.Terminal, org.xfce.terminal", "suggested": "org.xfce.terminal", "candidates": [{"name": "org.gnome.Terminal", "tune": "", "suggested": false, "samefile": "babb8550"}, {"name": "org.xfce.terminal", "tune": "piecewise 0.31:0.08,0.64:0.71,0.71:0.84,1:0.9", "suggested": true, "samefile": "fa3c9125"}]}, {"id": "g3", "title": "steam_icon_1145360, steam_icon_1145360-alt", "suggested": "steam_icon_1145360", "candidates": [{"name": "steam_icon_1145360", "tune": "piecewise 0.95:0.08", "suggested": true, "samefile": "9d90ff5e"}, {"name": "steam_icon_1145360-alt", "tune": "piecewise 0.95:0.08", "suggested": false, "samefile": "92ccfef5"}]}];
+const DATA = [];
 const KEY = "duplicate-review-v1";
 let state = {};
 try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch(e) { state = {}; }
