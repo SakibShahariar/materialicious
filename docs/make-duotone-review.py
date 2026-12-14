@@ -66,9 +66,9 @@ def _mix(a, b, t):
 NEW_ICONS = frozenset({
     'legacy-launcher-alt', 'luanti-alt', 'media-eq', 'multimedia-equalizer', 'occt',
     'org.freedesktop.Xwayland', 'org.gtk.Shaper', 'org.gtk.Shaper.Devel', 'org.kde.kongsi', 'piavpn',
-    'preferences-dock', 'preferences-input-devices', 'preferences-panel', 'separator', 'snapper-tools',
-    'spacer', 'start-here-backup', 'system-tray', 'task-list', 'top_bar',
-    'xppentablet', 'zorin-os-upgrader'
+    'preferences-dock', 'preferences-input-devices', 'preferences-panel', 'separator', 'spacer',
+    'start-here-backup', 'system-tray', 'task-list', 'top_bar', 'xppentablet',
+    'zorin-os-upgrader'
 })
 
 
