@@ -175,6 +175,12 @@ if [[ "$need_sweep" == "1" ]]; then
     # every app icon's main color is the accent. on_primary is only kept for
     # contrast details — folder emblems (places sweep above) and duotone
     # ramp dark ends — so there is deliberately no on_primary sweep for apps.
+    # Material-Solo flat theme tracks the same primary accent: recolor its
+    # ColorScheme hexes too (it has no sweep hook of its own).
+    if [[ -d "$repo/Material-Solo" ]]; then
+        rg -0 -l -F "$old_hex" "$repo/Material-Solo" -g '*.svg' 2>/dev/null \
+            | xargs -r -0 -P 6 sed -i "s/$old_hex/$target_hex/gI"
+    fi
 fi
 
 # ── 6. Regenerate the duotone app icons from the repo's own sources ────────
