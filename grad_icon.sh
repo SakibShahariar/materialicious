@@ -1535,6 +1535,13 @@ duotone_icons=(
     io.github.vikdevelop.SaveDesktop
     org.kde.qmlkonsole
     me.kozec.syncthingtk
+    thorium
+    franz
+    beeper
+    rambox
+    bookworm
+    caprine
+    koreader
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -2909,6 +2916,13 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
             io.github.vikdevelop.SaveDesktop) flags="piecewise 0.137:0.7,0.459:0.08,0.635:0.45,0.941:0.92";;
             org.kde.qmlkonsole) flags="piecewise 0.263:0.08,0.420:0.4,0.671:0.62,0.910:0.88";;
             me.kozec.syncthingtk) flags="piecewise 0.392:0.4,0.518:0.08,0.694:0.62,0.984:0.88";;
+            thorium) flags="piecewise 0.5:0.27,0.58:0.12,0.6:0.16,0.69:0.33,0.77:0.48,0.99:0.9";;
+            franz) flags="piecewise 0.36:0.27,0.43:0.14,0.44:0.12,0.53:0.29,0.99:0.92";;
+            beeper) flags="piecewise 0.36:0.13,0.43:0.25,0.99:0.92";;
+            rambox) flags="piecewise 0.49:0.26,0.5:0.25,0.57:0.13,0.59:0.17,0.61:0.2,0.99:0.92";;
+            bookworm) flags="piecewise 0.34:0.34,0.46:0.13,0.8:0.77";;
+            caprine) flags="piecewise 0.44:0.27,0.52:0.12,0.61:0.29,0.63:0.33,0.99:0.92";;
+            koreader) flags="piecewise 0.518:0.08,0.686:0.4,0.816:0.62,1.000:0.88";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
