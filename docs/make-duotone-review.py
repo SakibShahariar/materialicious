@@ -58,18 +58,13 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
-# GUI scope: popular-app additions (38 apps missing from both themes,
-# added with Grad duotone + Solo flat). Remove this filter to restore
+# GUI scope: popular-app additions batch 2 (12 apps; org.kde.kmail2 is
+# alias-only and not registry-listed). Remove this filter to restore
 # the full registry list.
 NEW_ICONS = frozenset({
-    'org.kde.kdevelop', 'org.kde.kstars', 'org.kde.skrooge', 'org.kde.cantor', 'org.kde.kalgebra',
-    'org.kde.kmplot', 'org.kde.kile', 'org.kde.labplot2', 'app.ryujinx.Ryujinx', 'io.anytype.anytype',
-    'io.appflowy.AppFlowy', 'org.briarproject.Briar', 'org.dbgate.DbGate', 'org.kde.calligra', 'org.kde.itinerary',
-    'org.kde.kwave', 'uk.org.greenend.chiark.sgtatham.puzzles', 'org.kde.ghostwriter', 'org.kde.kalk', 'org.kde.tellico',
-    'org.kde.marble', 'com.borgbase.Vorta', 'com.mongodb.Compass', 'com.redis.RedisInsight', 'com.seafile.Client',
-    'dev.lapce.lapce', 'io.beekeeperstudio.Studio', 'io.kopia.KopiaUI', 'net.jami.Jami', 'org.desmume.DeSmuME',
-    'org.geany.Geany', 'org.hydrogenmusic.Hydrogen', 'org.openscad.OpenSCAD', 'org.rncbc.qtractor', 'org.wxhexeditor.wxHexEditor',
-    'org.zulip.Zulip', 'openshot-qt', 'uk.org.greenend.chiark.sgtatham.putty'
+    'org.kde.calligra.words', 'org.kde.calligra.sheets', 'org.kde.calligra.stage', 'org.kde.calligra.karbon', 'io.github.martchus.syncthingtray',
+    'org.kde.kfind', 'org.kde.marknote', 'com.rioterm.Rio', 'xyz.riothedev.emojify', 'io.github.vikdevelop.SaveDesktop',
+    'org.kde.qmlkonsole', 'me.kozec.syncthingtk'
 })
 
 
