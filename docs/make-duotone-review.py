@@ -58,30 +58,31 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
-# GUI scope: posterize batch 6 (first 100 no-source Solo icons
-# converted to duotone from 512px Solo renders). Replace with
-# later batches. Remove this filter to restore the full list.
+# GUI scope: the 94 truly unconverted Solo icons (not in the duotone
+# registry and not alias-linked to a converted canonical). Cards for
+# these show the current flat Grad art as a conversion preview;
+# their tune field is empty until converted. Remove this filter to
+# restore the full registry list.
 NEW_ICONS = frozenset({
-    '4kvideodownloaderplus', '4kvideodownloaderplus.png', 'DV-Resolve', 'J7Z', 'Jetbrains-goland',
-    'MTPlayer', 'Obsidian', 'Skanlite', 'Superposition', 'Superposition-alt',
-    'Warmux', 'antconc', 'appearance', 'application-default', 'application-sweethome3d',
-    'application-x-pml21free', 'application-x-prl21free', 'application-x-tml21free', 'appointment-soon', 'arch-update-blue',
-    'arch-update-dark', 'arch-update-light', 'arch-update_updates-available-blue', 'arch-update_updates-available-dark', 'arch-update_updates-available-light',
-    'audacious-alt', 'blueman-device', 'ca.desrt.dconf-editor.Devel', 'calf_plugin', 'canon-pixma-ts5055-complete-scangear-icon',
-    'classicube', 'clock-applet', 'com.Jetbrains.GoLand', 'com.brave.Browser.nightly', 'com.brave.Origin.nightly',
-    'com.ciscosecureclient.gui', 'com.georgefb.haruna', 'com.getferdi.Ferdi', 'com.github.lpereira.HardInfo', 'com.github.lpereira.hardinfo',
-    'com.jetbrains.PyCharm', 'com.microsoft.Teams', 'crx_agimnkijcaahngcdmfeangaknmldooml', 'deadbeef-alt', 'deepinwine-7zip',
-    'dev.warp.Warp', 'dev.zed.zed', 'devilutionx-hellfire', 'diagnostics', 'dialog-cancel',
-    'dialog-information', 'document-new', 'document-print-preview', 'emblem-music-symbolic', 'fedy',
-    'firefox.alt', 'garden.jamie.Morphosis', 'gcr-viewer', 'giara', 'gnome-disks-state-standby',
-    'goa-account-exchange', 'goa-account-fedora', 'goa-account-ms365', 'gogoland', 'golang',
-    'graphics-viewer-document', 'gs_icon', 'helio-workstation', 'help-about', 'help-contents',
-    'ibus-m17n', 'ibus-setup-m17n', 'icon-task-list', 'io.github.mujx.Nheko', 'island2localsend',
-    'java-java-openjdk', 'java-java11-openjdk', 'java-java17-openjdk', 'java-java21-openjdk', 'jconsole-java-openjdk',
-    'jconsole-java11-openjdk', 'jconsole-java17-openjdk', 'jconsole-java21-openjdk', 'jellyfin-mpv-shim', 'jellyfin-theater',
-    'jellyfin-theatre', 'jetbrains-clion', 'jetbrains-datagrip', 'jetbrains-intellij-idea', 'jetbrains-phpstorm',
-    'jetbrains-pycharm', 'jetbrains-pycharm-edu', 'jetbrains-rider', 'jetbrains-rubymine', 'jetbrains-webstorm',
-    'jshell-java-openjdk', 'jshell-java11-openjdk', 'jshell-java17-openjdk', 'jshell-java21-openjdk', 'kate-alt'
+    'kdenlive-alt', 'kdump', 'koi', 'korgac', 'legacy-launcher-alt',
+    'libreoffice-basic', 'losslesscut-alt1', 'losslesscut-alt2', 'losslesscut-alt3', 'luanti-alt',
+    'map-globe', 'media-eq', 'mendeley-reference-manager', 'multimedia-equalizer', 'nm-device-wired',
+    'nm-no-connection', 'notifications-applet', 'occt', 'org.fedoraproject.AnacondaInstaller', 'org.freedesktop.Passim',
+    'org.freedesktop.Xwayland', 'org.gnome.Calendar.Devel', 'org.gnome.DiskUtility.Devel', 'org.gnome.Extensions.Devel', 'org.gnome.Settings-about',
+    'org.gnome.Settings-applications', 'org.gnome.Settings-bluetooth', 'org.gnome.Settings-file-history', 'org.gnome.Settings-location', 'org.gnome.Settings-microphone',
+    'org.gnome.Settings-moblie-network', 'org.gnome.Settings-mouse', 'org.gnome.Settings-multitasking', 'org.gnome.Settings-printers', 'org.gnome.Settings-removable-media',
+    'org.gnome.Settings-screen-lock', 'org.gnome.Settings-thunderbolt', 'org.gnome.Settings-wacom', 'org.gnome.Settings.Devel', 'org.gnome.SystemMonitor.Devel',
+    'org.gnome.baobab.Devel', 'org.gtk.PrintEditor4.Devel', 'org.gtk.Shaper', 'org.gtk.Shaper.Devel', 'org.gtk.gtk4.NodeEditor.Devel',
+    'org.kde.kongsi', 'pacseek-alt-1', 'pacseek-alt-2', 'pacseek-alt-3', 'page.kramo.Cartridges',
+    'piavpn', 'plex-alt', 'pointing', 'preferences-appearance', 'preferences-date-and-time',
+    'preferences-desktop-appearance', 'preferences-desktop-apps', 'preferences-desktop-sharing', 'preferences-displays', 'preferences-dock',
+    'preferences-input-devices', 'preferences-mouse', 'preferences-panel', 'preferences-power-and-battery', 'preferences-region-and-language',
+    'preferences-system-details', 'preferences-system-devices', 'preferences-time-and-language', 'preferences-touchpad', 'preferences-vpn',
+    'preferences-wired', 'rofi', 'rygel-full', 'satty', 'scanner-small',
+    'scrcpy', 'screenshooter', 'separator', 'snapper-tools', 'spacer',
+    'start-here-backup', 'supertuxkart-old', 'system-run', 'system-tray', 'task-list',
+    'timeshift-alt', 'tools', 'tools-check-spelling', 'top_bar', 'xfce4_xicon1',
+    'xppentablet', 'zorin-appearance', 'zorin-os-upgrader', 'zuno'
 })
 
 
@@ -150,6 +151,9 @@ def metrics_for(name):
 def main():
     duo, cases = load_duotones()
     duo = [d for d in duo if d in NEW_ICONS]
+    # Scope may include not-yet-converted names (preview of remaining work):
+    # append those missing from the registry so they still get cards.
+    duo += sorted(n for n in NEW_ICONS if n not in set(duo))
     cards = []
     for name in duo:
         m = metrics_for(name) or {"mean": None, "std": None}

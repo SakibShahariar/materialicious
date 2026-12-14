@@ -57,6 +57,7 @@ No red result was confirmed from the status data retrieved during setup.
 
 | Date | Reviewed range / checkpoint | Result summary |
 |---|---|---|
+| 2026-12-14 | Partial session entry: `43008b666497bdfcf8323ec456ee3758cd75db3f` (docs: ledger row for zen-twilight alias link); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
 | 2026-12-14 | Partial session entry: `7e972938cdfce3a85d3f7d0321ab0f18db35a87b` (apps: link zen-twilight to zen duotone, channel variant); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
 | 2026-12-14 | Partial session entry: `c825e23a1e4569e00860bb2ec7bb272372718f54` (apps: link 12 perceptual-duplicate aliases to existing duotones); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
 | 2026-12-14 | Partial session entry: `53c80e1185eb5868ece4cc44c0f4347c1a90e1aa` (GUI regen after alias dedupe, 36 icons); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
