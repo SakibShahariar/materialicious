@@ -64,22 +64,12 @@ def _mix(a, b, t):
 # their tune field is empty until converted. Remove this filter to
 # restore the full registry list.
 NEW_ICONS = frozenset({
-    'kdump', 'koi', 'korgac', 'legacy-launcher-alt', 'libreoffice-basic',
-    'luanti-alt', 'map-globe', 'media-eq', 'mendeley-reference-manager', 'multimedia-equalizer',
-    'nm-device-wired', 'nm-no-connection', 'notifications-applet', 'occt', 'org.fedoraproject.AnacondaInstaller',
-    'org.freedesktop.Passim', 'org.freedesktop.Xwayland', 'org.gnome.Settings-about', 'org.gnome.Settings-applications', 'org.gnome.Settings-bluetooth',
-    'org.gnome.Settings-file-history', 'org.gnome.Settings-location', 'org.gnome.Settings-microphone', 'org.gnome.Settings-moblie-network', 'org.gnome.Settings-multitasking',
-    'org.gnome.Settings-printers', 'org.gnome.Settings-removable-media', 'org.gnome.Settings-screen-lock', 'org.gnome.Settings-thunderbolt', 'org.gnome.Settings-wacom',
-    'org.gtk.Shaper', 'org.gtk.Shaper.Devel', 'org.kde.kongsi', 'pacseek-alt-1', 'pacseek-alt-2',
-    'pacseek-alt-3', 'page.kramo.Cartridges', 'piavpn', 'pointing', 'preferences-appearance',
-    'preferences-date-and-time', 'preferences-desktop-appearance', 'preferences-desktop-apps', 'preferences-desktop-sharing', 'preferences-displays',
-    'preferences-dock', 'preferences-input-devices', 'preferences-mouse', 'preferences-panel', 'preferences-power-and-battery',
-    'preferences-region-and-language', 'preferences-system-details', 'preferences-system-devices', 'preferences-time-and-language', 'preferences-touchpad',
-    'preferences-vpn', 'preferences-wired', 'rofi', 'rygel-full', 'satty',
-    'scanner-small', 'scrcpy', 'separator', 'snapper-tools', 'spacer',
-    'start-here-backup', 'supertuxkart-old', 'system-run', 'system-tray', 'task-list',
-    'tools', 'tools-check-spelling', 'top_bar', 'xfce4_xicon1', 'xppentablet',
-    'zorin-appearance', 'zorin-os-upgrader', 'zuno'
+    'legacy-launcher-alt', 'luanti-alt', 'media-eq', 'mendeley-reference-manager', 'multimedia-equalizer',
+    'notifications-applet', 'occt', 'org.freedesktop.Xwayland', 'org.gnome.Settings-removable-media', 'org.gtk.Shaper',
+    'org.gtk.Shaper.Devel', 'org.kde.kongsi', 'piavpn', 'preferences-dock', 'preferences-input-devices',
+    'preferences-panel', 'preferences-touchpad', 'preferences-vpn', 'scanner-small', 'separator',
+    'snapper-tools', 'spacer', 'start-here-backup', 'supertuxkart-old', 'system-tray',
+    'task-list', 'top_bar', 'xppentablet', 'zorin-appearance', 'zorin-os-upgrader'
 })
 
 
