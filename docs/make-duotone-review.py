@@ -58,15 +58,13 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
-# GUI scope: the truly unconverted Solo icons (not in the duotone
-# registry and not alias-linked to a converted canonical). Cards for
-# these show the current flat Grad art as a conversion preview;
-# their tune field is empty until converted. Remove this filter to
-# restore the full registry list.
+# GUI scope: final 11 Solo icons converted as mono silhouettes
+# (single-key ramp). All Solo names are now either in the duotone
+# registry or alias-linked to a converted canonical.
 NEW_ICONS = frozenset({
-    'media-eq', 'multimedia-equalizer', 'occt', 'org.freedesktop.Xwayland',
-    'preferences-dock', 'preferences-input-devices', 'preferences-panel', 'spacer', 'start-here-backup',
-    'system-tray', 'task-list', 'zorin-os-upgrader'
+    'media-eq', 'occt', 'org.freedesktop.Xwayland', 'preferences-dock', 'preferences-input-devices',
+    'preferences-panel', 'spacer', 'start-here-backup', 'system-tray', 'task-list',
+    'zorin-os-upgrader'
 })
 
 
