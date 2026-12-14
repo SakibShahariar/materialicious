@@ -3186,7 +3186,7 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             org.openmw.OpenMW) flags="piecewise 0.46:0.62,0.47:0.59,0.62:0.08";;
             org.openmw.OpenMW.OpenCS) flags="piecewise 0.46:0.62,0.62:0.08";;
             org.openrgb.OpenRGB) flags="piecewise 0.31:0.12,0.33:0.16,0.39:0.27,0.5:0.48,0.62:0.71,0.7:0.86,0.76:0.92,0.84:0.92";;
-            org.pitivi.Pitivi) flags="piecewise 0.17:0.3,0.21:0.23,0.24:0.17,0.26:0.13,0.27:0.13,0.75:0.92,0.89:0.92,0.96:0.92,1.0:0.92";;
+            org.pitivi.Pitivi) flags="piecewise 0.17:0.29,0.21:0.25,0.24:0.21,0.26:0.19,0.27:0.19,0.75:0.63,0.89:0.63,0.96:0.63,1:0.63";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
