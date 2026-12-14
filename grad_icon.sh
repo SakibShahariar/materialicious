@@ -1867,6 +1867,8 @@ duotone_icons=(
     snapper-tools
     luanti-alt
     top_bar
+    piavpn
+    xppentablet
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -3531,6 +3533,8 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             snapper-tools) flags="piecewise 0.46:0.82,0.55:0.52,0.56:0.48,0.58:0.42,0.65:0.18,0.67:0.11,0.68:0.08";;
             luanti-alt) flags="piecewise 0.22:0.92,0.24:0.92,0.29:0.92,0.36:0.81,0.51:0.53,0.52:0.51,0.59:0.38,0.61:0.34,0.67:0.23,0.73:0.13,0.87:0.39";;
             top_bar) flags="piecewise 0.133:0.88,0.267:0.61,0.404:0.35,0.765:0.08";;
+            piavpn) flags="piecewise 0.44:0.37,0.5:0.16,0.52:0.1,0.6:0.34";;
+            xppentablet) flags="piecewise 0.051:0.08";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
