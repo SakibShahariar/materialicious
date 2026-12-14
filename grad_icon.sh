@@ -1773,105 +1773,41 @@ duotone_icons=(
     org.freeorion.FreeOrion
     org.godotengine.GodotSharp
     org.kde.amarok
-    4kvideodownloaderplus
-    4kvideodownloaderplus.png
-    DV-Resolve
-    J7Z
-    Jetbrains-goland
-    MTPlayer
-    Obsidian
-    Skanlite
     Superposition
     Superposition-alt
-    Warmux
     antconc
-    appearance
-    application-default
     application-sweethome3d
-    application-x-pml21free
-    application-x-prl21free
-    application-x-tml21free
     appointment-soon
     arch-update-blue
-    arch-update-dark
-    arch-update-light
     arch-update_updates-available-blue
-    arch-update_updates-available-dark
-    arch-update_updates-available-light
     audacious-alt
-    blueman-device
     ca.desrt.dconf-editor.Devel
     calf_plugin
-    canon-pixma-ts5055-complete-scangear-icon
     classicube
-    clock-applet
-    com.Jetbrains.GoLand
-    com.brave.Browser.nightly
-    com.brave.Origin.nightly
-    com.ciscosecureclient.gui
-    com.georgefb.haruna
-    com.getferdi.Ferdi
-    com.github.lpereira.HardInfo
-    com.github.lpereira.hardinfo
-    com.jetbrains.PyCharm
     com.microsoft.Teams
-    crx_agimnkijcaahngcdmfeangaknmldooml
     deadbeef-alt
-    deepinwine-7zip
     dev.warp.Warp
-    dev.zed.zed
-    devilutionx-hellfire
     diagnostics
     dialog-cancel
     dialog-information
     document-new
-    document-print-preview
     emblem-music-symbolic
     fedy
     firefox.alt
     garden.jamie.Morphosis
     gcr-viewer
-    giara
     gnome-disks-state-standby
     goa-account-exchange
     goa-account-fedora
     goa-account-ms365
-    gogoland
-    golang
     graphics-viewer-document
     gs_icon
-    helio-workstation
     help-about
     help-contents
     ibus-m17n
     ibus-setup-m17n
     icon-task-list
-    io.github.mujx.Nheko
     island2localsend
-    java-java-openjdk
-    java-java11-openjdk
-    java-java17-openjdk
-    java-java21-openjdk
-    jconsole-java-openjdk
-    jconsole-java11-openjdk
-    jconsole-java17-openjdk
-    jconsole-java21-openjdk
-    jellyfin-mpv-shim
-    jellyfin-theater
-    jellyfin-theatre
-    jetbrains-clion
-    jetbrains-datagrip
-    jetbrains-intellij-idea
-    jetbrains-phpstorm
-    jetbrains-pycharm
-    jetbrains-pycharm-edu
-    jetbrains-rider
-    jetbrains-rubymine
-    jetbrains-webstorm
-    jshell-java-openjdk
-    jshell-java11-openjdk
-    jshell-java17-openjdk
-    jshell-java21-openjdk
     kate-alt
 )
 
@@ -3443,105 +3379,41 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             org.freeorion.FreeOrion) flags="piecewise 0.24:0.08,0.42:0.3,0.68:0.45,0.87:0.45";;
             org.godotengine.GodotSharp) flags="piecewise 0.25:0.9,0.51:0.08,0.68:0.35,0.97:0.6";;
             org.kde.amarok) flags="piecewise 0.28:0.08,0.47:0.3,0.71:0.55,0.86:0.85";;
-            4kvideodownloaderplus) flags="piecewise 0.765:0.08";;
-            4kvideodownloaderplus.png) flags="piecewise 0.765:0.08";;
-            DV-Resolve) flags="piecewise 0.765:0.08";;
-            J7Z) flags="piecewise 0.765:0.08";;
-            Jetbrains-goland) flags="piecewise 0.765:0.08";;
-            MTPlayer) flags="piecewise 0.765:0.08";;
-            Obsidian) flags="piecewise 0.765:0.08";;
-            Skanlite) flags="piecewise 0.765:0.08";;
             Superposition) flags="piecewise 0.765:0.08";;
             Superposition-alt) flags="piecewise 0.765:0.08";;
-            Warmux) flags="piecewise 0.765:0.08";;
             antconc) flags="piecewise 0.765:0.08";;
-            appearance) flags="piecewise 0.765:0.08";;
-            application-default) flags="piecewise 0.765:0.08";;
             application-sweethome3d) flags="piecewise 0.765:0.08";;
-            application-x-pml21free) flags="piecewise 0.765:0.08";;
-            application-x-prl21free) flags="piecewise 0.765:0.08";;
-            application-x-tml21free) flags="piecewise 0.765:0.08";;
             appointment-soon) flags="piecewise 0.141:0.88,0.373:0.62,0.612:0.4,0.922:0.08";;
             arch-update-blue) flags="piecewise 0.765:0.08";;
-            arch-update-dark) flags="piecewise 0.765:0.08";;
-            arch-update-light) flags="piecewise 0.765:0.08";;
             arch-update_updates-available-blue) flags="piecewise 0.765:0.08";;
-            arch-update_updates-available-dark) flags="piecewise 0.765:0.08";;
-            arch-update_updates-available-light) flags="piecewise 0.765:0.08";;
             audacious-alt) flags="piecewise 0.765:0.08";;
-            blueman-device) flags="piecewise 0.765:0.08";;
             ca.desrt.dconf-editor.Devel) flags="piecewise 0.48:0.91,0.52:0.83,0.61:0.66,0.71:0.47,0.8:0.3,0.89:0.13,0.99:0.3";;
             calf_plugin) flags="piecewise 0.765:0.08";;
-            canon-pixma-ts5055-complete-scangear-icon) flags="piecewise 0.765:0.08";;
             classicube) flags="piecewise 0.765:0.08";;
-            clock-applet) flags="piecewise 0.765:0.08";;
-            com.Jetbrains.GoLand) flags="piecewise 0.765:0.08";;
-            com.brave.Browser.nightly) flags="piecewise 0.765:0.08";;
-            com.brave.Origin.nightly) flags="piecewise 0.765:0.08";;
-            com.ciscosecureclient.gui) flags="piecewise 0.765:0.08";;
-            com.georgefb.haruna) flags="piecewise 0.765:0.08";;
-            com.getferdi.Ferdi) flags="piecewise 0.765:0.08";;
-            com.github.lpereira.HardInfo) flags="piecewise 0.765:0.08";;
-            com.github.lpereira.hardinfo) flags="piecewise 0.765:0.08";;
-            com.jetbrains.PyCharm) flags="piecewise 0.765:0.08";;
             com.microsoft.Teams) flags="piecewise 0.353:0.08,0.533:0.4,0.627:0.62,0.949:0.88";;
-            crx_agimnkijcaahngcdmfeangaknmldooml) flags="piecewise 0.765:0.08";;
             deadbeef-alt) flags="piecewise 0.765:0.08";;
-            deepinwine-7zip) flags="piecewise 0.765:0.08";;
             dev.warp.Warp) flags="piecewise 0.765:0.08";;
-            dev.zed.zed) flags="piecewise 0.765:0.08";;
-            devilutionx-hellfire) flags="piecewise 0.765:0.08";;
             diagnostics) flags="piecewise 0.765:0.08";;
             dialog-cancel) flags="piecewise 0.765:0.08";;
             dialog-information) flags="piecewise 0.765:0.08";;
             document-new) flags="piecewise 0.765:0.08";;
-            document-print-preview) flags="piecewise 0.765:0.08";;
             emblem-music-symbolic) flags="piecewise 0.765:0.08";;
             fedy) flags="piecewise 0.765:0.08";;
             firefox.alt) flags="piecewise 0.765:0.08";;
             garden.jamie.Morphosis) flags="piecewise 0.133:0.88,0.388:0.62,0.667:0.4,0.933:0.08";;
             gcr-viewer) flags="piecewise 0.765:0.08";;
-            giara) flags="piecewise 0.765:0.08";;
             gnome-disks-state-standby) flags="piecewise 0.765:0.08";;
             goa-account-exchange) flags="piecewise 0.36:0.27,0.44:0.12,0.53:0.29,0.6:0.43,0.64:0.5,0.78:0.77,0.8:0.81,0.99:0.92";;
             goa-account-fedora) flags="piecewise 0.57:0.91,0.66:0.74,0.68:0.71,0.87:0.34,0.99:0.12";;
             goa-account-ms365) flags="piecewise 0.37:0.92,0.46:0.92,0.48:0.92,0.49:0.92,0.5:0.92,0.52:0.92,0.54:0.92,0.56:0.92,0.58:0.9,0.64:0.78,0.71:0.65,0.99:0.12";;
-            gogoland) flags="piecewise 0.765:0.08";;
-            golang) flags="piecewise 0.765:0.08";;
             graphics-viewer-document) flags="piecewise 0.05:0.92,0.3:0.92,0.46:0.92,0.47:0.92,0.54:0.92,0.61:0.84,0.71:0.65,0.77:0.53,0.8:0.48,0.89:0.31,0.99:0.12";;
             gs_icon) flags="piecewise 0.765:0.08";;
-            helio-workstation) flags="piecewise 0.765:0.08";;
             help-about) flags="piecewise 0.14:0.08";;
             help-contents) flags="piecewise 0.765:0.08";;
             ibus-m17n) flags="piecewise 0.32:0.9,0.53:0.5,0.54:0.49,0.56:0.45,0.65:0.28,0.67:0.24,0.7:0.18,0.72:0.14,0.73:0.12,0.79:0.23,0.83:0.31";;
             ibus-setup-m17n) flags="piecewise 0.765:0.08";;
             icon-task-list) flags="piecewise 0.765:0.08";;
-            io.github.mujx.Nheko) flags="piecewise 0.765:0.08";;
             island2localsend) flags="piecewise 0.478:0.08,0.651:0.4,0.796:0.62,0.976:0.88";;
-            java-java-openjdk) flags="piecewise 0.765:0.08";;
-            java-java11-openjdk) flags="piecewise 0.765:0.08";;
-            java-java17-openjdk) flags="piecewise 0.765:0.08";;
-            java-java21-openjdk) flags="piecewise 0.765:0.08";;
-            jconsole-java-openjdk) flags="piecewise 0.765:0.08";;
-            jconsole-java11-openjdk) flags="piecewise 0.765:0.08";;
-            jconsole-java17-openjdk) flags="piecewise 0.765:0.08";;
-            jconsole-java21-openjdk) flags="piecewise 0.765:0.08";;
-            jellyfin-mpv-shim) flags="piecewise 0.765:0.08";;
-            jellyfin-theater) flags="piecewise 0.765:0.08";;
-            jellyfin-theatre) flags="piecewise 0.765:0.08";;
-            jetbrains-clion) flags="piecewise 0.765:0.08";;
-            jetbrains-datagrip) flags="piecewise 0.765:0.08";;
-            jetbrains-intellij-idea) flags="piecewise 0.765:0.08";;
-            jetbrains-phpstorm) flags="piecewise 0.765:0.08";;
-            jetbrains-pycharm) flags="piecewise 0.765:0.08";;
-            jetbrains-pycharm-edu) flags="piecewise 0.765:0.08";;
-            jetbrains-rider) flags="piecewise 0.765:0.08";;
-            jetbrains-rubymine) flags="piecewise 0.765:0.08";;
-            jetbrains-webstorm) flags="piecewise 0.765:0.08";;
-            jshell-java-openjdk) flags="piecewise 0.765:0.08";;
-            jshell-java11-openjdk) flags="piecewise 0.765:0.08";;
-            jshell-java17-openjdk) flags="piecewise 0.765:0.08";;
-            jshell-java21-openjdk) flags="piecewise 0.765:0.08";;
             kate-alt) flags="piecewise 0.765:0.08";;
             *)                               flags="";;
         esac
