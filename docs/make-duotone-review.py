@@ -58,24 +58,12 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
-# GUI scope: conversion batch 4 (final 68 Papirus-sourced Solo icons
-# converted to duotone). Replace with later batches to continue.
+# GUI scope: Flathub-PNG posterize batch (10 Solo icons converted
+# to duotone from Flathub PNG artwork). Replace with later batches.
 # Remove this filter to restore the full list.
 NEW_ICONS = frozenset({
-    'org.ppsspp.PPSSPP', 'org.pulseaudio.pavucontrol', 'org.qbittorrent.qBittorrent', 'org.remmina.Remmina', 'org.signal.Signal',
-    'org.stellarium.Stellarium', 'org.strawberrymusicplayer.strawberry', 'org.torproject.torbrowser-launcher', 'org.turbowarp.TurboWarp', 'org.tuxfamily.hatari',
-    'org.upscayl.Upscayl', 'org.x.Warpinator', 'org.xfce.settings.color', 'org.xfce.settings.default-applications', 'org.xfce.settings.editor',
-    'org.xfce.settings.keyboard', 'org.xfce.settings.manager', 'org.xfce.xfwm4-tweaks', 'p7zip', 'peazip',
-    'plex-media-player', 'plexhometheater', 'plexmediaplayer', 'proton-mail', 'proton-pass',
-    'proton-vpn-logo', 'pycharm-community', 'pycharm-education', 'pycharm-professional', 'qdbusviewer',
-    'qvidcap', 'sh.cider.Cider', 'signal-desktop-beta', 'skanpage', 'smartcode-stremio',
-    'smb4k', 'solstice-discord-discord', 'solstice-microsoft-365-teams', 'sublime-text-2', 'sublime-text-3',
-    'supertux2', 'teams-for-linux', 'tor-browser', 'tor-browser-alpha', 'tor-browser-nightly',
-    'torbrowser', 'turbowarp-desktop', 'tv.plex.PlexDesktop', 'us.zoom.Zoom', 'viewnior',
-    'visual-studio-code', 'vivaldi-stable', 'vmware-workstation', 'vscode-insiders', 'vscodium-insiders',
-    'vuescan', 'webcamoid', 'wine-uninstaller', 'winetricks', 'ws.openarena.OpenArena',
-    'xarchiver', 'xnviewmp', 'xterm', 'xterm-color', 'xviewer',
-    'zed', 'zoom-desktop', 'zoom-icon'
+    'com.warlordsoftwares.youtube-downloader-4ktube', 'dev.edfloreshz.Calculator', 'fm.helio.Workstation', 'io.github.Faugus.faugus-launcher', 'io.github.alainm23.planify',
+    'moe.launcher.the-honkers-railway-launcher', 'one.ablaze.floorp', 'org.freeorion.FreeOrion', 'org.godotengine.GodotSharp', 'org.kde.amarok'
 })
 
 
