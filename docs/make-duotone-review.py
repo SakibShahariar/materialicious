@@ -58,31 +58,28 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
-# GUI scope: the 94 truly unconverted Solo icons (not in the duotone
+# GUI scope: the truly unconverted Solo icons (not in the duotone
 # registry and not alias-linked to a converted canonical). Cards for
 # these show the current flat Grad art as a conversion preview;
 # their tune field is empty until converted. Remove this filter to
 # restore the full registry list.
 NEW_ICONS = frozenset({
-    'kdenlive-alt', 'kdump', 'koi', 'korgac', 'legacy-launcher-alt',
-    'libreoffice-basic', 'losslesscut-alt1', 'losslesscut-alt2', 'losslesscut-alt3', 'luanti-alt',
-    'map-globe', 'media-eq', 'mendeley-reference-manager', 'multimedia-equalizer', 'nm-device-wired',
-    'nm-no-connection', 'notifications-applet', 'occt', 'org.fedoraproject.AnacondaInstaller', 'org.freedesktop.Passim',
-    'org.freedesktop.Xwayland', 'org.gnome.Calendar.Devel', 'org.gnome.DiskUtility.Devel', 'org.gnome.Extensions.Devel', 'org.gnome.Settings-about',
-    'org.gnome.Settings-applications', 'org.gnome.Settings-bluetooth', 'org.gnome.Settings-file-history', 'org.gnome.Settings-location', 'org.gnome.Settings-microphone',
-    'org.gnome.Settings-moblie-network', 'org.gnome.Settings-mouse', 'org.gnome.Settings-multitasking', 'org.gnome.Settings-printers', 'org.gnome.Settings-removable-media',
-    'org.gnome.Settings-screen-lock', 'org.gnome.Settings-thunderbolt', 'org.gnome.Settings-wacom', 'org.gnome.Settings.Devel', 'org.gnome.SystemMonitor.Devel',
-    'org.gnome.baobab.Devel', 'org.gtk.PrintEditor4.Devel', 'org.gtk.Shaper', 'org.gtk.Shaper.Devel', 'org.gtk.gtk4.NodeEditor.Devel',
-    'org.kde.kongsi', 'pacseek-alt-1', 'pacseek-alt-2', 'pacseek-alt-3', 'page.kramo.Cartridges',
-    'piavpn', 'plex-alt', 'pointing', 'preferences-appearance', 'preferences-date-and-time',
-    'preferences-desktop-appearance', 'preferences-desktop-apps', 'preferences-desktop-sharing', 'preferences-displays', 'preferences-dock',
-    'preferences-input-devices', 'preferences-mouse', 'preferences-panel', 'preferences-power-and-battery', 'preferences-region-and-language',
-    'preferences-system-details', 'preferences-system-devices', 'preferences-time-and-language', 'preferences-touchpad', 'preferences-vpn',
-    'preferences-wired', 'rofi', 'rygel-full', 'satty', 'scanner-small',
-    'scrcpy', 'screenshooter', 'separator', 'snapper-tools', 'spacer',
+    'kdump', 'koi', 'korgac', 'legacy-launcher-alt', 'libreoffice-basic',
+    'luanti-alt', 'map-globe', 'media-eq', 'mendeley-reference-manager', 'multimedia-equalizer',
+    'nm-device-wired', 'nm-no-connection', 'notifications-applet', 'occt', 'org.fedoraproject.AnacondaInstaller',
+    'org.freedesktop.Passim', 'org.freedesktop.Xwayland', 'org.gnome.Settings-about', 'org.gnome.Settings-applications', 'org.gnome.Settings-bluetooth',
+    'org.gnome.Settings-file-history', 'org.gnome.Settings-location', 'org.gnome.Settings-microphone', 'org.gnome.Settings-moblie-network', 'org.gnome.Settings-multitasking',
+    'org.gnome.Settings-printers', 'org.gnome.Settings-removable-media', 'org.gnome.Settings-screen-lock', 'org.gnome.Settings-thunderbolt', 'org.gnome.Settings-wacom',
+    'org.gtk.Shaper', 'org.gtk.Shaper.Devel', 'org.kde.kongsi', 'pacseek-alt-1', 'pacseek-alt-2',
+    'pacseek-alt-3', 'page.kramo.Cartridges', 'piavpn', 'pointing', 'preferences-appearance',
+    'preferences-date-and-time', 'preferences-desktop-appearance', 'preferences-desktop-apps', 'preferences-desktop-sharing', 'preferences-displays',
+    'preferences-dock', 'preferences-input-devices', 'preferences-mouse', 'preferences-panel', 'preferences-power-and-battery',
+    'preferences-region-and-language', 'preferences-system-details', 'preferences-system-devices', 'preferences-time-and-language', 'preferences-touchpad',
+    'preferences-vpn', 'preferences-wired', 'rofi', 'rygel-full', 'satty',
+    'scanner-small', 'scrcpy', 'separator', 'snapper-tools', 'spacer',
     'start-here-backup', 'supertuxkart-old', 'system-run', 'system-tray', 'task-list',
-    'timeshift-alt', 'tools', 'tools-check-spelling', 'top_bar', 'xfce4_xicon1',
-    'xppentablet', 'zorin-appearance', 'zorin-os-upgrader', 'zuno'
+    'tools', 'tools-check-spelling', 'top_bar', 'xfce4_xicon1', 'xppentablet',
+    'zorin-appearance', 'zorin-os-upgrader', 'zuno'
 })
 
 
