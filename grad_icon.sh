@@ -193,7 +193,6 @@ sources_dir="$repo/sources"
 target_apps="$mono_theme/apps/scalable"
 
 duotone_icons=(
-    org.gnome.Calculator
     org.gnome.Nautilus
     kitty
     gnome-control-center
@@ -924,7 +923,6 @@ duotone_icons=(
     io.github.shiftey.Desktop
     system-software-install
     system-software-installer
-    org.xfce.terminal
     preferences-system-privacy
     com.transmissionbt.Transmission
     preferences-desktop-remote-desktop
@@ -1320,7 +1318,6 @@ duotone_icons=(
     org.kde.knights
     org.kde.kpat
     org.kde.ktorrent
-    org.kde.okteta
     org.kde.okular
     org.kde.tokodon
     org.kicad.KiCad
@@ -1577,7 +1574,6 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
             org.kde.optiimage) flags="piecewise 0.2:0.1,0.36:0.65,0.51:0.85,0.54:0.1,0.55:0.55,0.58:0.95,0.92:0.15";;
             nekobox) flags="piecewise 0.125:0.9,0.23:0.85,0.38:0.6,0.44:0.55,0.56:0.3,0.62:0.38,0.66:0.35,0.69:0.33,0.72:0.3,0.78:0.25,0.85:0.18,0.91:0.08";;
             dialog-password) flags="linear";;
-            org.gnome.Calculator) flags="piecewise 0.0:0.95,0.3:0.85,0.45:0.55,0.6:0.30,1.0:0.05";;
             spotify-client)      flags="piecewise 0.25:0.95,0.66:0.02,1.0:0.95";;
             zen-browser)         flags="linear";;
             io.github.giantpinkrobots.varia) flags="piecewise 0.31:0.92,0.5:0.92,0.56:0.78,0.63:0.63,0.75:0.37,0.88:0.08,0.94:0.21";;
@@ -2252,7 +2248,6 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
             io.github.shiftey.Desktop) flags="piecewise 0.3:0.08,1:0.9";;
             system-software-install) flags="piecewise 0.41:0.9,0.55:0.74,0.62:0.6,0.89:0.09,1:0.28";;
             system-software-installer) flags="piecewise 0.41:0.9,0.55:0.74,0.62:0.6,0.89:0.09,1:0.28";;
-            org.xfce.terminal) flags="piecewise 0.31:0.08,0.64:0.71,0.71:0.84,1:0.9";;
             preferences-system-privacy) flags="piecewise 0.34:0.41,0.51:0.09,1:0.9";;
             com.transmissionbt.Transmission) flags="piecewise 0.29:0.9,0.39:0.9,0.53:0.9,0.62:0.8,0.75:0.55,0.89:0.29,1:0.08";;
             preferences-desktop-remote-desktop) flags="piecewise 0.25:0.52,0.48:0.08,0.56:0.23,0.64:0.38,1:0.9";;
@@ -2648,7 +2643,6 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
             org.kde.knights) flags="piecewise 0.89:0.12,1:0.75";;
             org.kde.kpat) flags="piecewise 0.42:0.92,0.89:0.13,0.91:0.15";;
             org.kde.ktorrent) flags="piecewise 0.35:0.13,0.53:0.58";;
-            org.kde.okteta) flags="piecewise 0.31:0.12,0.35:0.2,0.38:0.25,0.4:0.29,0.48:0.44,0.65:0.77,1.0:0.92";;
             org.kde.okular) flags="piecewise 0.49:0.89,0.76:0.37,0.81:0.28,0.85:0.2,0.89:0.13,0.91:0.15";;
             org.kde.tokodon) flags="piecewise 0.31:0.8,0.67:0.13,0.89:0.54";;
             org.kicad.KiCad) flags="piecewise 0.33:0.12,0.37:0.19,0.4:0.25,0.55:0.54,1.0:0.92";;
