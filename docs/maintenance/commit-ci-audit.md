@@ -24,9 +24,9 @@ Persistent repository-specific record of commit-level CI checks and red-cross in
 
 - Repository: `SakibShahariar/materialicious`
 - Default branch: `main`
-- Checkpoint SHA: `2652f16a6949f1451a6b149d1eb2a42a14ded0f4`
+- Checkpoint SHA: `75707161641e0754dbd2430f283516efad1aace2`
 - Initialized: 2026-11-02
-- Advanced: 2026-12-14, after full-range audit of `f0545943e..2652f16a6` (493 commits, 484 CI runs since 2026-11-02: 481 success, 3 failures from one root cause, all fixed — see Red-cross investigation log). Commits that were not run-heads are covered by their push head's run.
+- Advanced: 2026-12-14, after full-range audit of `f0545943e..2652f16a6` (493 commits, 484 CI runs since 2026-11-02: 481 success, 3 failures from one root cause, all fixed — see Red-cross investigation log). Commits that were not run-heads are covered by their push head's run. Advanced again 2026-12-14 to `757071616` after reviewing the 8 intervening commits (all observed green; see session history).
 - Baseline (superseded): latest branch tip queried through combined commit-status endpoint; empty status list recorded as **unavailable**, not green/red. Older history was not retroactively audited during setup.
 - Next session: review commits after this checkpoint; investigate any older red/pending commit specifically identified by the owner. Pre-baseline (pre-2026-11-02) failures remain out of scope unless specifically identified.
 
@@ -99,6 +99,7 @@ Three red runs confirmed during the 2026-12-14 range audit, all from one root ca
 |---|---|---|
 | 2026-12-14 | Partial session entry: `46b1fc1102b43ee5caed02ab950bfe5fd408bb32` (apps: apply duplicate-picker choices grouped by app, 365 aliases linked); checkpoint `2652f16a6949f1451a6b149d1eb2a42a14ded0f4` | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending for post-checkpoint commits. |
 | 2026-12-14 | Partial session entry: `a104da2359cb121b04bdfe8b34c1a87257ad6ad6` (docs: add duplicate-icon picker GUI, 303 groups); checkpoint `2652f16a6949f1451a6b149d1eb2a42a14ded0f4` | Observed green via `gh run list --branch main` (completed success). |
+| 2026-12-14 | Checkpoint advanced to `75707161641e0754dbd2430f283516efad1aace2`: the 8 commits since `2652f16a6` (`341e4596a`, `a104da235`, `46b1fc110`, `affbd1da8`, `096a28852`, `f25f1e672`, `3e09b3bdd`, `757071616`) were each observed green at push time and ledgered below. Also verified this session: forced full Matugen sweep regenerated all 1287 duotones byte-identical (only icon-theme.cache changed). | All 8 post-checkpoint commits observed completed success via `gh run list --branch main`. |
 | 2026-12-14 | Partial session entry: `3e09b3bdd3ea97ae028bbdf2a3d39e0f70b7d183` (apps: apply final app-group choices, calculator/okteta/terminal); checkpoint `2652f16a6949f1451a6b149d1eb2a42a14ded0f4` | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending for post-checkpoint commits. |
 | 2026-12-14 | Partial session entry: `f25f1e6724ac9a89aa49d5146a91a89827baf744` (docs: regroup duplicate picker by app, 39 pairs left); checkpoint `2652f16a6949f1451a6b149d1eb2a42a14ded0f4` | Observed green via `gh run list --branch main` (completed success). |
 | 2026-12-14 | Partial session entry: `096a2885254ad80d6b42d39cd53b615b3204b592` (apps: apply app-group duplicate choices, 35 aliases linked); checkpoint `2652f16a6949f1451a6b149d1eb2a42a14ded0f4` | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending for post-checkpoint commits. |
