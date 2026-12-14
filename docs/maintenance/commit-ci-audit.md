@@ -57,6 +57,7 @@ No red result was confirmed from the status data retrieved during setup.
 
 | Date | Reviewed range / checkpoint | Result summary |
 |---|---|---|
+| 2026-12-14 | Partial session entry: `027e17a61464af3a7488454065164850a3c2e4fb` (GUI regen for Denemo fix); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
 | 2026-12-14 | Partial session entry: `4166a4de83084fb52c2e6a3784d0fa776eaad8d0` (apps: primary-base ramps for 11 flagged icons); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
 | 2026-12-14 | Partial session entry: `6cc109ca6d2fcac84fb1f008b03e76b9b0c45079` (GUI regen for primary-base fixes); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
 | 2026-12-14 | Partial session entry: `135f0e9c4bd5c7d78ac77ecc6312f68fb163442f` (apps: mixxx-icon raised floor (darkest wedge t0.95->0.62)); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
