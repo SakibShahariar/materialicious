@@ -24,10 +24,11 @@ Persistent repository-specific record of commit-level CI checks and red-cross in
 
 - Repository: `SakibShahariar/materialicious`
 - Default branch: `main`
-- Checkpoint SHA: `a54d5a1d32e75f1412f0273c59d3a5b46d637978`
+- Checkpoint SHA: `2652f16a6949f1451a6b149d1eb2a42a14ded0f4`
 - Initialized: 2026-11-02
-- Baseline: latest branch tip queried through combined commit-status endpoint; empty status list recorded as **unavailable**, not green/red. Older history was not retroactively audited during setup.
-- Next session: review commits after this checkpoint, including the ledger and `AGENTS.md` setup commits; investigate any older red/pending commit specifically identified by the owner.
+- Advanced: 2026-12-14, after full-range audit of `f0545943e..2652f16a6` (493 commits, 484 CI runs since 2026-11-02: 481 success, 3 failures from one root cause, all fixed — see Red-cross investigation log). Commits that were not run-heads are covered by their push head's run.
+- Baseline (superseded): latest branch tip queried through combined commit-status endpoint; empty status list recorded as **unavailable**, not green/red. Older history was not retroactively audited during setup.
+- Next session: review commits after this checkpoint; investigate any older red/pending commit specifically identified by the owner. Pre-baseline (pre-2026-11-02) failures remain out of scope unless specifically identified.
 
 ## Initial baseline
 
@@ -37,7 +38,46 @@ Persistent repository-specific record of commit-level CI checks and red-cross in
 
 ## Red-cross investigation log
 
-No red result was confirmed from the status data retrieved during setup.
+Three red runs confirmed during the 2026-12-14 range audit, all from one root cause (dangling Meld symlinks in `Material-Grad/apps`), introduced by the first and inherited by the next two pushes; fixed by `52ff1018f040d1d9bc422654eaba276134d86975` ("Material-Grad/apps: repair dangling Meld symlinks", 2026-11-19). Every run after the fix through the audited HEAD completed success; current tree verified free of dangling symlinks.
+
+### Failure: dead054a13 dangling symlinks (introduced)
+- Commit SHA: `dead054a13ea3f27082c910bb73ec0172b8eae2c`
+- Commit subject: Material-Solo/apps: add a flat terminal-box mark for Boxxy Terminal
+- First observed (date): 2026-12-14 (range audit); run created 2026-11-10
+- Workflow / run URL: https://github.com/SakibShahariar/materialicious/actions/runs/42753405580
+- Failed job / step: tests / Check for dangling icon symlinks
+- Failure summary: dangling icon symlinks in the theme (later identified as Meld symlinks in Material-Grad/apps)
+- Classification: regression (introduced in-range)
+- Fix commit(s): `52ff1018f040d1d9bc422654eaba276134d86975`
+- Rerun attempt(s) and result: subsequent pushes inherited the failure (below) until the fix; runs from the fix commit onward all success
+- Final verified outcome: green — fix run and all runs through audited HEAD `2652f16a6` completed success; `find Material-Grad Material-Solo -xtype l` empty
+- Remaining follow-up: none
+
+### Failure: 3603d5a3c2 inherited dangling symlinks
+- Commit SHA: `3603d5a3c2f9d8809a2f46f0856cf20343178c11`
+- Commit subject: actions: add contrast-symbolic to both themes
+- First observed (date): 2026-12-14 (range audit); run created 2026-11-16
+- Workflow / run URL: https://github.com/SakibShahariar/materialicious/actions/runs/43822046708
+- Failed job / step: tests / Check for dangling icon symlinks
+- Failure summary: same dangling Meld symlinks, inherited from dead054a13; this commit's own change unrelated
+- Classification: regression (inherited, same root cause)
+- Fix commit(s): `52ff1018f040d1d9bc422654eaba276134d86975`
+- Rerun attempt(s) and result: next push (91ea904978) also red for the same step; green from the fix commit onward
+- Final verified outcome: green
+- Remaining follow-up: none
+
+### Failure: 91ea904978 inherited dangling symlinks
+- Commit SHA: `91ea904978011316c08d18055711fcdc06af20d5`
+- Commit subject: Material-Solo/apps: add flat monochrome MediaGrab icon
+- First observed (date): 2026-12-14 (range audit); run created 2026-11-19
+- Workflow / run URL: https://github.com/SakibShahariar/materialicious/actions/runs/44449845475
+- Failed job / step: tests / Check for dangling icon symlinks
+- Failure summary: same dangling Meld symlinks, inherited; this commit's own change unrelated
+- Classification: regression (inherited, same root cause)
+- Fix commit(s): `52ff1018f040d1d9bc422654eaba276134d86975` (same day, next push)
+- Rerun attempt(s) and result: fix commit run success; all 481 post-baseline success runs include every run from the fix onward
+- Final verified outcome: green
+- Remaining follow-up: none
 
 ### Failure record template
 
@@ -57,6 +97,7 @@ No red result was confirmed from the status data retrieved during setup.
 
 | Date | Reviewed range / checkpoint | Result summary |
 |---|---|---|
+| 2026-12-14 | Range audit complete: `f0545943e..2652f16a6949f1451a6b149d1eb2a42a14ded0f4` (493 commits) audited against 484 CI runs since 2026-11-02 (481 success, 3 failures — one dangling-symlink root cause introduced at `dead054a13`, inherited by `3603d5a3c2`/`91ea904978`, fixed at `52ff1018f040d1d9bc422654eaba276134d86975`); checkpoint advanced to `2652f16a6`. Pre-baseline (pre-2026-11-02) failures excluded per original baseline scope. | Every run from the fix commit through audited HEAD completed success (observed via `gh run list`/`gh run view`); failures preserved in Red-cross investigation log. |
 | 2026-12-14 | Partial session entry: `c9970e58804488f46f7d3043e55d88c7ca217098` (apps: add gradient shading to final 11 mono icons); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
 | 2026-12-14 | Partial session entry: `bd2a1bb17ca7596ca85ca0d00192ef3f2f007a10` (GUI scoped to final 11 mono conversions); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
 | 2026-12-14 | Partial session entry: `6969a232910b38c69a2df3a8955ee2e5dbbdeb97` (apps: convert final 11 Solo icons as mono silhouettes, full coverage); checkpoint `a54d5a1d32e75f1412f0273c59d3a5b46d637978` still not advanced (intervening range not yet audited) | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending. |
