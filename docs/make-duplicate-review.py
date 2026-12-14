@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate docs/duplicate-review.html — pick ONE icon per duplicate-app group.
 
-Groups come from docs/duplicate-groups.json (registry names sharing the same
+Groups come from docs/duplicate-groups.json (registry names for the same app,
 Solo artwork, plus perceptual/name-variant matches). For each group the page
 shows every candidate's current Grad duotone; pick one (or "keep separate").
 Choices persist in localStorage and can be exported as JSON
