@@ -64,12 +64,11 @@ def _mix(a, b, t):
 # their tune field is empty until converted. Remove this filter to
 # restore the full registry list.
 NEW_ICONS = frozenset({
-    'legacy-launcher-alt', 'luanti-alt', 'media-eq', 'mendeley-reference-manager', 'multimedia-equalizer',
-    'notifications-applet', 'occt', 'org.freedesktop.Xwayland', 'org.gnome.Settings-removable-media', 'org.gtk.Shaper',
-    'org.gtk.Shaper.Devel', 'org.kde.kongsi', 'piavpn', 'preferences-dock', 'preferences-input-devices',
-    'preferences-panel', 'preferences-touchpad', 'preferences-vpn', 'scanner-small', 'separator',
-    'snapper-tools', 'spacer', 'start-here-backup', 'supertuxkart-old', 'system-tray',
-    'task-list', 'top_bar', 'xppentablet', 'zorin-appearance', 'zorin-os-upgrader'
+    'legacy-launcher-alt', 'luanti-alt', 'media-eq', 'multimedia-equalizer', 'occt',
+    'org.freedesktop.Xwayland', 'org.gtk.Shaper', 'org.gtk.Shaper.Devel', 'org.kde.kongsi', 'piavpn',
+    'preferences-dock', 'preferences-input-devices', 'preferences-panel', 'separator', 'snapper-tools',
+    'spacer', 'start-here-backup', 'system-tray', 'task-list', 'top_bar',
+    'xppentablet', 'zorin-os-upgrader'
 })
 
 
