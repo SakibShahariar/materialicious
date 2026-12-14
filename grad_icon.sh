@@ -1763,6 +1763,16 @@ duotone_icons=(
     zed
     zoom-desktop
     zoom-icon
+    com.warlordsoftwares.youtube-downloader-4ktube
+    dev.edfloreshz.Calculator
+    fm.helio.Workstation
+    io.github.Faugus.faugus-launcher
+    io.github.alainm23.planify
+    moe.launcher.the-honkers-railway-launcher
+    one.ablaze.floorp
+    org.freeorion.FreeOrion
+    org.godotengine.GodotSharp
+    org.kde.amarok
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -3323,6 +3333,16 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             zed) flags="piecewise 0.25:0.23,0.28:0.18,0.31:0.12,0.38:0.25,0.45:0.39,0.89:0.92";;
             zoom-desktop) flags="piecewise 0.54:0.13,1.0:0.92";;
             zoom-icon) flags="piecewise 0.54:0.13,1.0:0.92";;
+            com.warlordsoftwares.youtube-downloader-4ktube) flags="piecewise 0.31:0.08,0.41:0.3,0.69:0.45,0.99:0.45";;
+            dev.edfloreshz.Calculator) flags="piecewise 0.16:0.88,0.42:0.65,0.66:0.45,0.89:0.08";;
+            fm.helio.Workstation) flags="piecewise 0.24:0.08,0.47:0.3,0.69:0.45,0.88:0.45";;
+            io.github.Faugus.faugus-launcher) flags="piecewise 0.24:0.88,0.42:0.65,0.67:0.45,0.91:0.08";;
+            io.github.alainm23.planify) flags="piecewise 0.25:0.88,0.5:0.65,0.68:0.45,0.97:0.08";;
+            moe.launcher.the-honkers-railway-launcher) flags="piecewise 0.18:0.45,0.38:0.08,0.62:0.3,0.91:0.45";;
+            one.ablaze.floorp) flags="piecewise 0.14:0.08,0.4:0.3,0.64:0.45,0.9:0.45";;
+            org.freeorion.FreeOrion) flags="piecewise 0.24:0.08,0.42:0.3,0.68:0.45,0.87:0.45";;
+            org.godotengine.GodotSharp) flags="piecewise 0.25:0.45,0.51:0.08,0.68:0.3,0.97:0.45";;
+            org.kde.amarok) flags="piecewise 0.28:0.08,0.47:0.3,0.71:0.45,0.86:0.45";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
