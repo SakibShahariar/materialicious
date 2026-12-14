@@ -58,30 +58,24 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
-# GUI scope: conversion batch 3 (next 100 Papirus-sourced Solo icons
+# GUI scope: conversion batch 4 (final 68 Papirus-sourced Solo icons
 # converted to duotone). Replace with later batches to continue.
 # Remove this filter to restore the full list.
 NEW_ICONS = frozenset({
-    'meld', 'mixxx-icon', 'mixxx_icon', 'net.ankiweb.Anki', 'net.codeindustry.MasterPDFEditor',
-    'net.fsuae.FS-UAE', 'net.lutris.Lutris', 'net.mediaarea.MediaInfo', 'net.pcsx2.PCSX2', 'net.worldofpadman.WoP',
-    'nl.hjdskes.gcolor3', 'nl.openoffice.bluefish', 'notepadqq', 'nz.mega.MEGAsync', 'openarena128',
-    'org.DolphinEmu.dolphin-emu', 'org.alienarena.alienarena', 'org.ardour.Ardour', 'org.atheme.audacious', 'org.audacityteam.Audacity',
-    'org.bleachbit.BleachBit', 'org.blender.Blender', 'org.bunkus.mkvtoolnix-gui', 'org.chromium.Chromium', 'org.claws_mail.Claws-Mail',
-    'org.clementine_player.Clementine', 'org.darktable.Darktable', 'org.denemo.Denemo', 'org.duckstation.DuckStation', 'org.dust3d.dust3d',
-    'org.ferdium.Ferdium', 'org.filezillaproject.Filezilla', 'org.flameshot.Flameshot', 'org.freecad.FreeCAD', 'org.freecadweb.FreeCAD',
-    'org.gabmus.giara', 'org.geogebra.GeoGebra', 'org.gimp.GIMP', 'org.gna.Warmux', 'org.gnome.ArchiveManager',
-    'org.gnome.Brasero', 'org.gnome.DejaDup', 'org.gnome.EasyTAG', 'org.gnome.Evince', 'org.gnome.Fractal',
-    'org.gnome.Gnote', 'org.gnome.Rhythmbox3', 'org.gnome.Shell.Extensions.GSConnect', 'org.gnome.gThumb', 'org.gnome.gitlab.YaLTeR.Identity',
-    'org.gnome.meld', 'org.gnumeric.Gnumeric', 'org.godotengine.Godot', 'org.godotengine.Godot3', 'org.jamovi.jamovi',
-    'org.jaspstats.JASP', 'org.jellyfin.JellyfinServer', 'org.js.nuclear.Nuclear', 'org.jupyter.JupyterLab', 'org.kde.akregator',
-    'org.kde.ark', 'org.kde.digikam', 'org.kde.dolphin', 'org.kde.elisa', 'org.kde.filelight',
-    'org.kde.gwenview', 'org.kde.haruna', 'org.kde.kalzium', 'org.kde.kate', 'org.kde.kcachegrind',
-    'org.kde.kdenlive', 'org.kde.kdiamond', 'org.kde.kid3', 'org.kde.knights', 'org.kde.kpat',
-    'org.kde.krecorder', 'org.kde.krita', 'org.kde.kteatime', 'org.kde.ktorrent', 'org.kde.okteta',
-    'org.kde.okular', 'org.kde.skanlite', 'org.kde.tokodon', 'org.kicad.KiCad', 'org.libreoffice.LibreOffice.base',
-    'org.libreoffice.LibreOffice.calc', 'org.libreoffice.LibreOffice.draw', 'org.libreoffice.LibreOffice.impress', 'org.libreoffice.LibreOffice.math', 'org.libreoffice.LibreOffice.startcenter',
-    'org.libreoffice.LibreOffice.writer', 'org.mixxx.Mixxx', 'org.mozilla.Thunderbird', 'org.mozilla.firefox', 'org.nicotine_plus.Nicotine',
-    'org.onlyoffice.desktopeditors', 'org.openmw.OpenMW', 'org.openmw.OpenMW.OpenCS', 'org.openrgb.OpenRGB', 'org.pitivi.Pitivi',
+    'org.ppsspp.PPSSPP', 'org.pulseaudio.pavucontrol', 'org.qbittorrent.qBittorrent', 'org.remmina.Remmina', 'org.signal.Signal',
+    'org.stellarium.Stellarium', 'org.strawberrymusicplayer.strawberry', 'org.torproject.torbrowser-launcher', 'org.turbowarp.TurboWarp', 'org.tuxfamily.hatari',
+    'org.upscayl.Upscayl', 'org.x.Warpinator', 'org.xfce.settings.color', 'org.xfce.settings.default-applications', 'org.xfce.settings.editor',
+    'org.xfce.settings.keyboard', 'org.xfce.settings.manager', 'org.xfce.xfwm4-tweaks', 'p7zip', 'peazip',
+    'plex-media-player', 'plexhometheater', 'plexmediaplayer', 'proton-mail', 'proton-pass',
+    'proton-vpn-logo', 'pycharm-community', 'pycharm-education', 'pycharm-professional', 'qdbusviewer',
+    'qvidcap', 'sh.cider.Cider', 'signal-desktop-beta', 'skanpage', 'smartcode-stremio',
+    'smb4k', 'solstice-discord-discord', 'solstice-microsoft-365-teams', 'sublime-text-2', 'sublime-text-3',
+    'supertux2', 'teams-for-linux', 'tor-browser', 'tor-browser-alpha', 'tor-browser-nightly',
+    'torbrowser', 'turbowarp-desktop', 'tv.plex.PlexDesktop', 'us.zoom.Zoom', 'viewnior',
+    'visual-studio-code', 'vivaldi-stable', 'vmware-workstation', 'vscode-insiders', 'vscodium-insiders',
+    'vuescan', 'webcamoid', 'wine-uninstaller', 'winetricks', 'ws.openarena.OpenArena',
+    'xarchiver', 'xnviewmp', 'xterm', 'xterm-color', 'xviewer',
+    'zed', 'zoom-desktop', 'zoom-icon'
 })
 
 
