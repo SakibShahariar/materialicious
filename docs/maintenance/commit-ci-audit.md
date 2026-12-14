@@ -24,9 +24,9 @@ Persistent repository-specific record of commit-level CI checks and red-cross in
 
 - Repository: `SakibShahariar/materialicious`
 - Default branch: `main`
-- Checkpoint SHA: `75707161641e0754dbd2430f283516efad1aace2`
+- Checkpoint SHA: `9ab4ea28f60aee86fe76070fa76fee869ee66ea0`
 - Initialized: 2026-11-02
-- Advanced: 2026-12-14, after full-range audit of `f0545943e..2652f16a6` (493 commits, 484 CI runs since 2026-11-02: 481 success, 3 failures from one root cause, all fixed — see Red-cross investigation log). Commits that were not run-heads are covered by their push head's run. Advanced again 2026-12-14 to `757071616` after reviewing the 8 intervening commits (all observed green; see session history).
+- Advanced: 2026-12-14, after full-range audit of `f0545943e..2652f16a6` (493 commits, 484 CI runs since 2026-11-02: 481 success, 3 failures from one root cause, all fixed — see Red-cross investigation log). Commits that were not run-heads are covered by their push head's run. Advanced again 2026-12-14 to `757071616`, then to `9ab4ea28f` after reviewing the intervening commits (all observed green; see session history).
 - Baseline (superseded): latest branch tip queried through combined commit-status endpoint; empty status list recorded as **unavailable**, not green/red. Older history was not retroactively audited during setup.
 - Next session: review commits after this checkpoint; investigate any older red/pending commit specifically identified by the owner. Pre-baseline (pre-2026-11-02) failures remain out of scope unless specifically identified.
 
@@ -99,6 +99,8 @@ Three red runs confirmed during the 2026-12-14 range audit, all from one root ca
 |---|---|---|
 | 2026-12-14 | Partial session entry: `46b1fc1102b43ee5caed02ab950bfe5fd408bb32` (apps: apply duplicate-picker choices grouped by app, 365 aliases linked); checkpoint `2652f16a6949f1451a6b149d1eb2a42a14ded0f4` | Observed green via `gh run list --branch main` (completed success). Full-range audit still pending for post-checkpoint commits. |
 | 2026-12-14 | Partial session entry: `a104da2359cb121b04bdfe8b34c1a87257ad6ad6` (docs: add duplicate-icon picker GUI, 303 groups); checkpoint `2652f16a6949f1451a6b149d1eb2a42a14ded0f4` | Observed green via `gh run list --branch main` (completed success). |
+| 2026-12-14 | Checkpoint advanced to `9ab4ea28f60aee86fe76070fa76fee869ee66ea0`: the 18 commits since `757071616` were verified green in bulk (`gh run list`, no non-success heads; non-head commits covered by their push heads, each previously ledgered). | All 18 post-checkpoint commits covered by completed-success runs observed via `gh run list --branch main`. |
+| 2026-12-14 | Partial session entry: `9ab4ea28f60aee86fe76070fa76fee869ee66ea0` (docs: regenerate duotone review GUI for stage/kfind fixes); checkpoint `75707161641e0754dbd2430f283516efad1aace2` | Observed green via `gh run list --branch main` (completed success). |
 | 2026-12-14 | Partial session entry: `6fdea1ca1e240267db08d1868252f2d36e4a9a23` (apps: fix stage/kfind shapes, fine posterize light bodies); checkpoint `75707161641e0754dbd2430f283516efad1aace2` | Observed green via `gh run list --branch main` (completed success). |
 | 2026-12-14 | Partial session entry: `d7458df3065a33df0b9970c86370308ad3ffff70` (docs: regenerate duotone review GUI for sheets/stage/kfind fixes); checkpoint `75707161641e0754dbd2430f283516efad1aace2` | Observed green via `gh run list --branch main` (completed success). |
 | 2026-12-14 | Partial session entry: `d34a93d4b3b4cf9af3d79d433341570c9ce4fea9` (apps: fix sheets/stage/kfind shapes); checkpoint `75707161641e0754dbd2430f283516efad1aace2` | Observed green via `gh run list --branch main` (completed success). |

@@ -58,14 +58,7 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
-# GUI scope: popular-app additions batch 2 (12 apps; org.kde.kmail2 is
-# alias-only and not registry-listed). Remove this filter to restore
-# the full registry list.
-NEW_ICONS = frozenset({
-    'org.kde.calligra.words', 'org.kde.calligra.sheets', 'org.kde.calligra.stage', 'org.kde.calligra.karbon', 'io.github.martchus.syncthingtray',
-    'org.kde.kfind', 'org.kde.marknote', 'com.rioterm.Rio', 'xyz.riothedev.emojify', 'io.github.vikdevelop.SaveDesktop',
-    'org.kde.qmlkonsole', 'me.kozec.syncthingtk'
-})
+NEW_ICONS = None  # full registry scope
 
 
 def load_palette():
@@ -132,10 +125,11 @@ def metrics_for(name):
 
 def main():
     duo, cases = load_duotones()
-    duo = [d for d in duo if d in NEW_ICONS]
-    # Scope may include not-yet-converted names (preview of remaining work):
-    # append those missing from the registry so they still get cards.
-    duo += sorted(n for n in NEW_ICONS if n not in set(duo))
+    if NEW_ICONS is not None:
+        duo = [d for d in duo if d in NEW_ICONS]
+        # Scope may include not-yet-converted names (preview of remaining work):
+        # append those missing from the registry so they still get cards.
+        duo += sorted(n for n in NEW_ICONS if n not in set(duo))
     cards = []
     for name in duo:
         m = metrics_for(name) or {"mean": None, "std": None}
