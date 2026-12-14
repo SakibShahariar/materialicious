@@ -1809,6 +1809,53 @@ duotone_icons=(
     icon-task-list
     island2localsend
     kate-alt
+    nm-device-wired
+    nm-no-connection
+    korgac
+    system-run
+    tools-check-spelling
+    tools
+    map-globe
+    org.fedoraproject.AnacondaInstaller
+    xfce4_xicon1
+    kdump
+    rygel-full
+    org.freedesktop.Passim
+    libreoffice-basic
+    scrcpy
+    satty
+    rofi
+    koi
+    pacseek-alt-1
+    pacseek-alt-2
+    pacseek-alt-3
+    org.gnome.Settings-about
+    org.gnome.Settings-applications
+    org.gnome.Settings-bluetooth
+    org.gnome.Settings-file-history
+    org.gnome.Settings-location
+    org.gnome.Settings-microphone
+    org.gnome.Settings-moblie-network
+    org.gnome.Settings-multitasking
+    org.gnome.Settings-printers
+    org.gnome.Settings-screen-lock
+    org.gnome.Settings-thunderbolt
+    org.gnome.Settings-wacom
+    preferences-desktop-apps
+    preferences-desktop-appearance
+    preferences-desktop-sharing
+    preferences-system-details
+    preferences-system-devices
+    preferences-region-and-language
+    preferences-power-and-battery
+    preferences-wired
+    preferences-appearance
+    preferences-time-and-language
+    preferences-displays
+    preferences-date-and-time
+    preferences-mouse
+    page.kramo.Cartridges
+    zuno
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -3415,6 +3462,53 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             icon-task-list) flags="piecewise 0.765:0.08";;
             island2localsend) flags="piecewise 0.478:0.08,0.651:0.4,0.796:0.62,0.976:0.88";;
             kate-alt) flags="piecewise 0.765:0.08";;
+            nm-device-wired) flags="piecewise 0.14:0.08";;
+            nm-no-connection) flags="piecewise 0.14:0.08";;
+            korgac) flags="piecewise 0.24:0.92,0.31:0.92,0.34:0.92,0.44:0.92,0.52:0.83,0.53:0.81,0.57:0.74,0.78:0.34,0.89:0.13,0.9:0.13,0.97:0.26,0.99:0.3";;
+            system-run) flags="piecewise 0.4:0.92,0.58:0.9,0.61:0.84,0.62:0.82,0.67:0.72,0.8:0.48,0.81:0.46,0.87:0.34,0.89:0.31,0.99:0.12";;
+            tools-check-spelling) flags="piecewise 0.14:0.08";;
+            tools) flags="piecewise 0.14:0.08";;
+            map-globe) flags="piecewise 0.14:0.08";;
+            org.fedoraproject.AnacondaInstaller) flags="piecewise 0.48:0.92,0.57:0.91,0.71:0.65,0.8:0.48,0.89:0.31,0.99:0.12";;
+            xfce4_xicon1) flags="piecewise 0.57:0.09";;
+            kdump) flags="piecewise 0.71:0.09";;
+            rygel-full) flags="piecewise 0.15:0.44,0.26:0.09";;
+            org.freedesktop.Passim) flags="piecewise 0.52:0.92,0.61:0.92,0.71:0.71,0.8:0.4,0.89:0.09,0.99:0.41";;
+            libreoffice-basic) flags="piecewise 0.24:0.92,0.33:0.92,0.42:0.92,0.52:0.83,0.53:0.81,0.6:0.68,0.61:0.66,0.89:0.13,0.99:0.3";;
+            scrcpy) flags="piecewise 0.34:0.13,0.43:0.28,0.61:0.63,0.73:0.85,0.75:0.89,0.8:0.92,0.89:0.92,0.99:0.92";;
+            satty) flags="piecewise 0.5:0.26,0.55:0.09";;
+            rofi) flags="piecewise 0.05:0.92,0.14:0.92,0.24:0.92,0.33:0.92,0.51:0.92,0.67:0.72,0.71:0.65,0.76:0.55,0.79:0.5,0.8:0.48,0.89:0.31,0.99:0.12";;
+            koi) flags="piecewise 0.05:0.13,0.14:0.3,0.24:0.49,0.41:0.81,0.43:0.85,0.5:0.92,0.57:0.92,0.58:0.92,0.6:0.92";;
+            pacseek-alt-1) flags="piecewise 0.24:0.13,0.33:0.3,0.89:0.92,0.99:0.92";;
+            pacseek-alt-2) flags="piecewise 0.24:0.13,0.33:0.3,0.89:0.92,0.99:0.92";;
+            pacseek-alt-3) flags="piecewise 0.24:0.13,0.33:0.3,0.89:0.92,0.99:0.92";;
+            org.gnome.Settings-about) flags="piecewise 0.14:0.08";;
+            org.gnome.Settings-applications) flags="piecewise 0.22:0.1";;
+            org.gnome.Settings-bluetooth) flags="piecewise 0.22:0.1";;
+            org.gnome.Settings-file-history) flags="piecewise 0.14:0.08";;
+            org.gnome.Settings-location) flags="piecewise 0.14:0.08";;
+            org.gnome.Settings-microphone) flags="piecewise 0.14:0.08";;
+            org.gnome.Settings-moblie-network) flags="piecewise 0.22:0.1";;
+            org.gnome.Settings-multitasking) flags="piecewise 0.14:0.08";;
+            org.gnome.Settings-printers) flags="piecewise 0.14:0.08";;
+            org.gnome.Settings-screen-lock) flags="piecewise 0.14:0.08";;
+            org.gnome.Settings-thunderbolt) flags="piecewise 0.14:0.08";;
+            org.gnome.Settings-wacom) flags="piecewise 0.22:0.1";;
+            preferences-desktop-apps) flags="piecewise 0.22:0.1";;
+            preferences-desktop-appearance) flags="piecewise 0.22:0.1";;
+            preferences-desktop-sharing) flags="piecewise 0.14:0.08";;
+            preferences-system-details) flags="piecewise 0.24:0.1";;
+            preferences-system-devices) flags="piecewise 0.24:0.1";;
+            preferences-region-and-language) flags="piecewise 0.14:0.08";;
+            preferences-power-and-battery) flags="piecewise 0.22:0.1";;
+            preferences-wired) flags="piecewise 0.14:0.08";;
+            preferences-appearance) flags="piecewise 0.14:0.08";;
+            preferences-time-and-language) flags="piecewise 0.14:0.08";;
+            preferences-displays) flags="piecewise 0.22:0.1";;
+            preferences-date-and-time) flags="piecewise 0.14:0.08";;
+            preferences-mouse) flags="piecewise 0.14:0.08";;
+            page.kramo.Cartridges) flags="piecewise 0.039:0.88,0.302:0.4,0.498:0.08,0.733:0.62";;
+            zuno) flags="piecewise 0.004:0.88,0.373:0.62,0.663:0.4,0.980:0.08";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
