@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" version="1">
- <circle style="opacity:.2" cx="32" cy="33" r="28" fill="#7ea181"/>
- <circle style="fill:#98bc9b" cx="32" cy="32" r="28"/>
- <circle style="opacity:.3" cx="34.5" cy="29.5" r="20.5" fill="#7ea181"/>
- <circle style="opacity:.2" cx="32" cy="33" r="14" fill="#7ea181"/>
- <circle style="fill:#25462c" cx="32" cy="32" r="14"/>
- <path style="fill:#7fa283" transform="matrix(1.5155445,0,0,1.5,-3.653879,-4.9873848)" d="m27.154517 24.658257-3.464101 2-3.464102 1.999999v-4-3.999999l3.464102 2z"/>
- <path style="fill:#25462c;opacity:.1" d="M 32 4 A 28 28 0 0 0 4 32 A 28 28 0 0 0 4.0214844 32.585938 A 28 28 0 0 1 32 5 A 28 28 0 0 1 59.978516 32.414062 A 28 28 0 0 0 60 32 A 28 28 0 0 0 32 4 z"/>
+ <circle style="opacity:.2" cx="32" cy="33" r="28" fill="#cb848e"/>
+ <circle style="fill:#e99fa8" cx="32" cy="32" r="28"/>
+ <circle style="opacity:.3" cx="34.5" cy="29.5" r="20.5" fill="#cb848e"/>
+ <circle style="opacity:.2" cx="32" cy="33" r="14" fill="#cb848e"/>
+ <circle style="fill:#662b35" cx="32" cy="32" r="14"/>
+ <path style="fill:#cc858f" transform="matrix(1.5155445,0,0,1.5,-3.653879,-4.9873848)" d="m27.154517 24.658257-3.464101 2-3.464102 1.999999v-4-3.999999l3.464102 2z"/>
+ <path style="fill:#662b35;opacity:.1" d="M 32 4 A 28 28 0 0 0 4 32 A 28 28 0 0 0 4.0214844 32.585938 A 28 28 0 0 1 32 5 A 28 28 0 0 1 59.978516 32.414062 A 28 28 0 0 0 60 32 A 28 28 0 0 0 32 4 z"/>
 </svg>

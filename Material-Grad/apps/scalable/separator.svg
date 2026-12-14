@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#abd0ad">
- <g transform="translate(64 64) scale(9.84615) translate(-7.99219 -7.99219)" style="color:#abd0ad">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#ffb2bb">
+ <g transform="translate(64 64) scale(9.84615) translate(-7.99219 -7.99219)" style="color:#ffb2bb">
 
  <defs>
   <style id="current-color-scheme" type="text/css">
-   .ColorScheme-Text { color:#abd0ad; } .ColorScheme-Highlight { color:#abd0ad; } .ColorScheme-NeutralText { color:#abd0ad; } .ColorScheme-PositiveText { color:#abd0ad; } .ColorScheme-NegativeText { color:#abd0ad; }
+   .ColorScheme-Text { color:#ffb2bb; } .ColorScheme-Highlight { color:#ffb2bb; } .ColorScheme-NeutralText { color:#ffb2bb; } .ColorScheme-PositiveText { color:#ffb2bb; } .ColorScheme-NegativeText { color:#ffb2bb; }
   </style>
  </defs>
  <rect style="fill:currentColor" class="ColorScheme-Text" width="2" height="12" x="7" y="2"/>

@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
 <!-- Mid-trace (5 luminance bands, potrace turdsize 12, alphamax 1) from original artwork for shape clarity. Band fills are greys at band luminance. -->
 <g transform="translate(0 128) scale(0.025 -0.025)">
-<path fill="#98bd9b" d="M2385 4784 c-123 -30 -253 -79 -399 -153 -198 -99 -225 -125 -293
+<path fill="#ea9fa8" d="M2385 4784 c-123 -30 -253 -79 -399 -153 -198 -99 -225 -125 -293
 -287 -62 -147 -202 -571 -210 -634 -6 -57 -8 -55 279 -415 403 -507 540 -691
 653 -872 31 -51 63 -93 70 -93 8 0 28 17 45 37 28 35 32 37 42 19 16 -29 47
 -56 62 -56 8 0 31 28 52 63 109 181 251 373 584 792 302 380 360 456 367 484

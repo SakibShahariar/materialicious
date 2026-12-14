@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="-8 -8 144 144" width="128" height="128">
-<rect x="6" y="20" width="116" height="88" rx="14" fill="#9cc09f"/>
-<rect x="18" y="32" width="26" height="26" rx="6" fill="#709375"/>
-<rect x="51" y="32" width="26" height="26" rx="6" fill="#2d4d34"/>
-<rect x="84" y="32" width="26" height="26" rx="6" fill="#90b493"/>
-<rect x="18" y="66" width="26" height="26" rx="6" fill="#90b493"/>
-<rect x="51" y="66" width="26" height="26" rx="6" fill="#90b493"/>
-<rect x="84" y="66" width="26" height="26" rx="6" fill="#507255"/>
-<circle cx="31" cy="45" r="6" fill="#2c4d33"/>
-<polygon points="60,37 60,53 73,45" fill="#2c4d33"/>
-<circle cx="92" cy="40" r="2.6" fill="#2c4d33"/><circle cx="102" cy="40" r="2.6" fill="#2c4d33"/><circle cx="92" cy="50" r="2.6" fill="#2c4d33"/><circle cx="102" cy="50" r="2.6" fill="#2c4d33"/>
-<path d="M31 86 C21 76 23 68 31 74 C39 68 41 76 31 86 Z" fill="#2c4d33"/>
-<rect x="58" y="73" width="12" height="12" rx="2" fill="#2c4d33"/>
-<rect x="89" y="77" width="13" height="4" fill="#2c4d33"/>
-<polygon points="100,72 100,86 109,79" fill="#2c4d33"/>
+<rect x="6" y="20" width="116" height="88" rx="14" fill="#eea3ac"/>
+<rect x="18" y="32" width="26" height="26" rx="6" fill="#bc7780"/>
+<rect x="51" y="32" width="26" height="26" rx="6" fill="#6f333d"/>
+<rect x="84" y="32" width="26" height="26" rx="6" fill="#e096a0"/>
+<rect x="18" y="66" width="26" height="26" rx="6" fill="#e096a0"/>
+<rect x="51" y="66" width="26" height="26" rx="6" fill="#e096a0"/>
+<rect x="84" y="66" width="26" height="26" rx="6" fill="#975660"/>
+<circle cx="31" cy="45" r="6" fill="#6e323c"/>
+<polygon points="60,37 60,53 73,45" fill="#6e323c"/>
+<circle cx="92" cy="40" r="2.6" fill="#6e323c"/><circle cx="102" cy="40" r="2.6" fill="#6e323c"/><circle cx="92" cy="50" r="2.6" fill="#6e323c"/><circle cx="102" cy="50" r="2.6" fill="#6e323c"/>
+<path d="M31 86 C21 76 23 68 31 74 C39 68 41 76 31 86 Z" fill="#6e323c"/>
+<rect x="58" y="73" width="12" height="12" rx="2" fill="#6e323c"/>
+<rect x="89" y="77" width="13" height="4" fill="#6e323c"/>
+<polygon points="100,72 100,86 109,79" fill="#6e323c"/>
 </svg>

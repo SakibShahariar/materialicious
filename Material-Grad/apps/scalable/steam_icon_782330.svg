@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
 <!-- Posterize-traced (4 luminance bands, potrace) from the theme's embedded Steam artwork rendered at 256px. Band fills are greys at band luminance for the duotone ramp. -->
 <g transform="translate(0 128) scale(0.05 -0.05)">
-<path fill="#98bd9b" d="M190 1990 c19 -16 38 -29 43 -30 4 0 7 -245 7 -545 0 -429 3 -545 13
+<path fill="#ea9fa8" d="M190 1990 c19 -16 38 -29 43 -30 4 0 7 -245 7 -545 0 -429 3 -545 13
 -545 6 0 121 83 255 183 l243 183 -1 369 0 370 -28 22 c-26 22 -33 22 -297 23
 l-269 0 34 -30z m354 -176 c14 -5 16 -34 16 -214 l0 -208 -55 -41 c-31 -23
 -60 -39 -65 -36 -6 4 -10 103 -10 256 l0 249 49 0 c27 0 56 -3 65 -6z M796 1999 l-26 -20 0 -352 1 -352 152 -114 c84 -63 157 -116 162
