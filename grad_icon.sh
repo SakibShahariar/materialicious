@@ -1695,6 +1695,74 @@ duotone_icons=(
     org.openmw.OpenMW.OpenCS
     org.openrgb.OpenRGB
     org.pitivi.Pitivi
+    org.ppsspp.PPSSPP
+    org.pulseaudio.pavucontrol
+    org.qbittorrent.qBittorrent
+    org.remmina.Remmina
+    org.signal.Signal
+    org.stellarium.Stellarium
+    org.strawberrymusicplayer.strawberry
+    org.torproject.torbrowser-launcher
+    org.turbowarp.TurboWarp
+    org.tuxfamily.hatari
+    org.upscayl.Upscayl
+    org.x.Warpinator
+    org.xfce.settings.color
+    org.xfce.settings.default-applications
+    org.xfce.settings.editor
+    org.xfce.settings.keyboard
+    org.xfce.settings.manager
+    org.xfce.xfwm4-tweaks
+    p7zip
+    peazip
+    plex-media-player
+    plexhometheater
+    plexmediaplayer
+    proton-mail
+    proton-pass
+    proton-vpn-logo
+    pycharm-community
+    pycharm-education
+    pycharm-professional
+    qdbusviewer
+    qvidcap
+    sh.cider.Cider
+    signal-desktop-beta
+    skanpage
+    smartcode-stremio
+    smb4k
+    solstice-discord-discord
+    solstice-microsoft-365-teams
+    sublime-text-2
+    sublime-text-3
+    supertux2
+    teams-for-linux
+    tor-browser
+    tor-browser-alpha
+    tor-browser-nightly
+    torbrowser
+    turbowarp-desktop
+    tv.plex.PlexDesktop
+    us.zoom.Zoom
+    viewnior
+    visual-studio-code
+    vivaldi-stable
+    vmware-workstation
+    vscode-insiders
+    vscodium-insiders
+    vuescan
+    webcamoid
+    wine-uninstaller
+    winetricks
+    ws.openarena.OpenArena
+    xarchiver
+    xnviewmp
+    xterm
+    xterm-color
+    xviewer
+    zed
+    zoom-desktop
+    zoom-icon
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -3187,6 +3255,74 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             org.openmw.OpenMW.OpenCS) flags="piecewise 0.46:0.62,0.62:0.08";;
             org.openrgb.OpenRGB) flags="piecewise 0.31:0.12,0.33:0.16,0.39:0.27,0.5:0.48,0.62:0.71,0.7:0.86,0.76:0.92,0.84:0.92";;
             org.pitivi.Pitivi) flags="piecewise 0.17:0.29,0.21:0.25,0.24:0.21,0.26:0.19,0.27:0.19,0.75:0.63,0.89:0.63,0.96:0.63,1:0.63";;
+            org.ppsspp.PPSSPP) flags="piecewise 0.56:0.08,0.65:0.6";;
+            org.pulseaudio.pavucontrol) flags="piecewise 0.31:0.23,0.37:0.12,0.75:0.84";;
+            org.qbittorrent.qBittorrent) flags="piecewise 0.38:0.12,0.75:0.82,1.0:0.92";;
+            org.remmina.Remmina) flags="piecewise 0.49:0.92,0.54:0.92,1.0:0.12";;
+            org.signal.Signal) flags="piecewise 0.45:0.92,0.73:0.63,1.0:0.12";;
+            org.stellarium.Stellarium) flags="piecewise 0.52:0.65,0.62:0.46,0.71:0.28,0.8:0.13";;
+            org.strawberrymusicplayer.strawberry) flags="piecewise 0.27:0.29,0.36:0.12,0.6:0.58";;
+            org.torproject.torbrowser-launcher) flags="piecewise 0.23:0.13,1.0:0.92";;
+            org.turbowarp.TurboWarp) flags="piecewise 0.45:0.13,0.51:0.24,0.56:0.33,1.0:0.92";;
+            org.tuxfamily.hatari) flags="piecewise 0.37:0.22,0.41:0.08,0.44:0.18,0.46:0.25";;
+            org.upscayl.Upscayl) flags="piecewise 0.24:0.66,0.31:0.53,0.36:0.43,0.52:0.13,0.71:0.47,0.77:0.59";;
+            org.x.Warpinator) flags="piecewise 0.3:0.12,1.0:0.92";;
+            org.xfce.settings.color) flags="piecewise 0.39:0.25,0.4:0.23,0.46:0.12,0.55:0.29,0.58:0.35,0.76:0.69";;
+            org.xfce.settings.default-applications) flags="piecewise 0.58:0.13,0.62:0.2,0.66:0.28,1.0:0.92";;
+            org.xfce.settings.editor) flags="piecewise 0.37:0.12,0.6:0.56,1.0:0.92";;
+            org.xfce.settings.keyboard) flags="piecewise 0.25:0.23,0.28:0.18,0.31:0.12,0.35:0.2,0.38:0.25,0.89:0.92";;
+            org.xfce.settings.manager) flags="piecewise 0.4:0.12,0.54:0.39,0.89:0.92,1.0:0.92";;
+            org.xfce.xfwm4-tweaks) flags="piecewise 0.48:0.91,0.68:0.53,0.81:0.28,0.89:0.13,0.91:0.15,1.0:0.32";;
+            p7zip) flags="piecewise 0.29:0.66,0.46:0.34,0.58:0.13,1.0:0.92";;
+            peazip) flags="piecewise 0.3:0.9,0.42:0.5,0.76:0.08,0.77:0.08,1.0:0.03";;
+            plex-media-player) flags="piecewise 0.25:0.13,0.29:0.2,0.32:0.26,0.74:0.92";;
+            plexhometheater) flags="piecewise 0.25:0.13,0.29:0.2,0.32:0.26,0.74:0.92";;
+            plexmediaplayer) flags="piecewise 0.25:0.13,0.29:0.2,0.32:0.26,0.74:0.92";;
+            proton-mail) flags="piecewise 0.33:0.13,0.68:0.92";;
+            proton-pass) flags="piecewise 0.38:0.12,0.61:0.71";;
+            proton-vpn-logo) flags="piecewise 0.45:0.13,0.54:0.3,0.63:0.47,0.81:0.81";;
+            pycharm-community) flags="piecewise 0.25:0.13,0.44:0.49,0.51:0.62,0.64:0.87,0.78:0.92,0.8:0.92,0.82:0.92,1.0:0.92";;
+            pycharm-education) flags="piecewise 0.25:0.13,0.44:0.49,0.51:0.62,0.64:0.87,0.67:0.92,0.78:0.92,1.0:0.92";;
+            pycharm-professional) flags="piecewise 0.25:0.13,0.44:0.49,0.51:0.62,0.64:0.87,0.67:0.92,0.78:0.92,1.0:0.92";;
+            qdbusviewer) flags="piecewise 0.55:0.13,0.7:0.41,0.74:0.49,0.76:0.53,1.0:0.92";;
+            qvidcap) flags="piecewise 0.25:0.54,0.38:0.29,0.4:0.25,0.47:0.12,0.52:0.21,0.61:0.39,0.66:0.48,0.81:0.77,0.85:0.84";;
+            sh.cider.Cider) flags="piecewise 0.13:0.78,0.23:0.08";;
+            signal-desktop-beta) flags="piecewise 0.45:0.92,0.73:0.63,1.0:0.12";;
+            skanpage) flags="piecewise 0.31:0.12,0.35:0.2,0.38:0.25,0.48:0.44,0.56:0.6,0.63:0.73,0.78:0.92,0.86:0.92,1.0:0.92";;
+            smartcode-stremio) flags="piecewise 0.23:0.23,0.26:0.17,0.29:0.12,0.38:0.29,0.42:0.37,1.0:0.92";;
+            smb4k) flags="piecewise 0.62:0.12,1.0:0.92";;
+            solstice-discord-discord) flags="piecewise 0.43:0.13,1.0:0.92";;
+            solstice-microsoft-365-teams) flags="piecewise 0.37:0.13,0.4:0.17,0.43:0.23,0.54:0.44,1.0:0.92";;
+            sublime-text-2) flags="piecewise 0.31:0.12,0.35:0.2,0.38:0.25,0.71:0.88";;
+            sublime-text-3) flags="piecewise 0.31:0.12,0.35:0.2,0.38:0.25,0.71:0.88";;
+            supertux2) flags="piecewise 0.31:0.12,0.38:0.25,0.42:0.33,1.0:0.92";;
+            teams-for-linux) flags="piecewise 0.37:0.13,0.4:0.17,0.43:0.23,0.54:0.44,1.0:0.92";;
+            tor-browser) flags="piecewise 0.23:0.13,1.0:0.92";;
+            tor-browser-alpha) flags="piecewise 0.25:0.92,0.73:0.13";;
+            tor-browser-nightly) flags="piecewise 0.25:0.62,0.44:0.13";;
+            torbrowser) flags="piecewise 0.23:0.13,1.0:0.92";;
+            turbowarp-desktop) flags="piecewise 0.45:0.13,0.51:0.24,0.56:0.33,1.0:0.92";;
+            tv.plex.PlexDesktop) flags="piecewise 0.25:0.13,0.29:0.2,0.32:0.26,0.74:0.92";;
+            us.zoom.Zoom) flags="piecewise 0.54:0.13,1.0:0.92";;
+            viewnior) flags="piecewise 0.38:0.53,0.46:0.38,0.6:0.12,0.67:0.26,0.68:0.28,0.85:0.6,1.0:0.88";;
+            visual-studio-code) flags="piecewise 0.37:0.79,0.46:0.49,0.57:0.11,0.58:0.08";;
+            vivaldi-stable) flags="piecewise 0.29:0.28,0.38:0.13,1.0:0.92";;
+            vmware-workstation) flags="piecewise 0.37:0.29,0.41:0.22,0.46:0.12,0.49:0.17,0.52:0.23,0.59:0.36,0.88:0.91";;
+            vscode-insiders) flags="piecewise 0.38:0.56,0.5:0.33,0.61:0.12";;
+            vscodium-insiders) flags="piecewise 0.58:0.72,0.89:0.13,0.91:0.15";;
+            vuescan) flags="piecewise 0.25:0.92,0.28:0.92,0.31:0.92,0.35:0.92,0.38:0.92,0.4:0.92,0.6:0.68,0.64:0.6,0.89:0.13";;
+            webcamoid) flags="piecewise 0.43:0.92,0.55:0.77,0.65:0.58,0.89:0.13,0.91:0.15";;
+            wine-uninstaller) flags="piecewise 0.26:0.12,0.35:0.29,1.0:0.92";;
+            winetricks) flags="piecewise 0.26:0.12,0.67:0.9,1.0:0.92";;
+            ws.openarena.OpenArena) flags="piecewise 0.23:0.12,0.27:0.19,0.31:0.27,0.61:0.84";;
+            xarchiver) flags="piecewise 0.29:0.66,0.46:0.34,0.58:0.13,1.0:0.92";;
+            xnviewmp) flags="piecewise 0.48:0.37,0.61:0.12,1.0:0.86";;
+            xterm) flags="piecewise 0.26:0.25,0.31:0.08,0.38:0.32,0.43:0.49,0.62:0.92";;
+            xterm-color) flags="piecewise 0.26:0.25,0.31:0.08,0.38:0.32,0.43:0.49,0.62:0.92";;
+            xviewer) flags="piecewise 0.38:0.53,0.46:0.38,0.6:0.12,0.67:0.26,0.68:0.28,0.85:0.6,1.0:0.88";;
+            zed) flags="piecewise 0.25:0.23,0.28:0.18,0.31:0.12,0.38:0.25,0.45:0.39,0.89:0.92";;
+            zoom-desktop) flags="piecewise 0.54:0.13,1.0:0.92";;
+            zoom-icon) flags="piecewise 0.54:0.13,1.0:0.92";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"

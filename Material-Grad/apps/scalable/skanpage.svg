@@ -1,1 +1,17 @@
-skanlite.svg
+<svg width="64" height="64" version="1" xmlns="http://www.w3.org/2000/svg">
+ <rect transform="matrix(0,-1,-1,0,0,0)" x="-61" y="-54" width="56" height="44" rx="2.8" ry="2.75" style="opacity:.2" fill="#e39aa3"/>
+ <rect transform="matrix(0,-1,-1,0,0,0)" x="-60" y="-54" width="56" height="44" rx="2.8" ry="2.75" style="fill:#e39aa3"/>
+ <rect transform="matrix(0,-1,-1,0,0,0)" x="-44" y="-49" width="34" height="28" ry="4.1999998" style="opacity:.2" fill="#e39aa3"/>
+ <rect transform="matrix(0,-1,-1,0,0,0)" x="-56" y="-43" width="34" height="28" ry="4.1999998" style="opacity:.2" fill="#e39aa3"/>
+ <rect transform="matrix(0,-1,-1,0,0,0)" x="-43" y="-49" width="34" height="28" ry="4.1999998" style="fill:#632832"/>
+ <rect transform="matrix(0,-1,-1,0,0,0)" x="-55" y="-43" width="34" height="28" ry="4.1999998" style="fill:#632832"/>
+ <rect x="18" y="26" width="22" height="3" style="fill:#975760"/>
+ <rect x="18" y="32" width="8" height="3" style="fill:#975760"/>
+ <rect x="18" y="38" width="22" height="3" style="fill:#975760"/>
+ <rect x="18" y="44" width="14" height="3" style="fill:#975760"/>
+ <rect x="24" y="12" width="17" height="3" style="fill:#81434d"/>
+ <rect x="24" y="18" width="22" height="3" style="fill:#81434d"/>
+ <rect x="4" y="21" width="56" height="6" rx="1.4" ry="1.5" style="opacity:.2" fill="#e39aa3"/>
+ <rect x="4" y="20" width="56" height="6" rx="1.4" ry="1.5" style="fill:#af6b75"/>
+ <path transform="matrix(0,-1,-1,0,0,0)" d="m-4-12.75c0 1.5235-1.2495813 2.75-2.8007812 2.75h-1c1.5511999 0 2.8007812-1.2265 2.8007812-2.75v-38.5c0-1.5235-1.2495813-2.75-2.8007812-2.75h1c1.5511999 0 2.8007812 1.2265 2.8007812 2.75v38.5z" style="fill:#632832;opacity:.1"/>
+</svg>
