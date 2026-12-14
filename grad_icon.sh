@@ -1864,6 +1864,7 @@ duotone_icons=(
     notifications-applet
     supertuxkart-old
     mendeley-reference-manager
+    snapper-tools
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -3525,6 +3526,7 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             notifications-applet) flags="piecewise 0.14:0.08";;
             supertuxkart-old) flags="piecewise 0.180:0.08,0.353:0.4,0.624:0.62,0.843:0.88";;
             mendeley-reference-manager) flags="piecewise 0.204:0.08,0.741:0.62,0.976:0.88";;
+            snapper-tools) flags="piecewise 0.46:0.82,0.55:0.52,0.56:0.48,0.58:0.42,0.65:0.18,0.67:0.11,0.68:0.08";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
