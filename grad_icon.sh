@@ -1869,6 +1869,8 @@ duotone_icons=(
     top_bar
     piavpn
     xppentablet
+    org.gtk.Shaper
+    org.gtk.Shaper.Devel
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -3535,6 +3537,8 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             top_bar) flags="piecewise 0.133:0.88,0.267:0.61,0.404:0.35,0.765:0.08";;
             piavpn) flags="piecewise 0.44:0.37,0.5:0.16,0.52:0.1,0.6:0.34";;
             xppentablet) flags="piecewise 0.051:0.08";;
+            org.gtk.Shaper) flags="piecewise 0.24:0.92,0.34:0.92,0.39:0.92,0.48:0.92,0.61:0.84,0.71:0.65,0.8:0.48,0.89:0.31,0.99:0.12";;
+            org.gtk.Shaper.Devel) flags="piecewise 0.05:0.92,0.14:0.92,0.24:0.92,0.34:0.92,0.39:0.92,0.48:0.92,0.79:0.5,0.86:0.36,0.88:0.33,0.89:0.31,0.99:0.12";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
