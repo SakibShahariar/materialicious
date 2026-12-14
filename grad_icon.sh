@@ -1872,6 +1872,17 @@ duotone_icons=(
     org.gtk.Shaper
     org.gtk.Shaper.Devel
     separator
+    media-eq
+    occt
+    org.freedesktop.Xwayland
+    preferences-dock
+    preferences-input-devices
+    preferences-panel
+    spacer
+    start-here-backup
+    system-tray
+    task-list
+    zorin-os-upgrader
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -3541,6 +3552,17 @@ org.gnome.Characters) flags="piecewise 0.25:0.92,0.39:0.92,0.52:0.89,0.53:0.87,0
             org.gtk.Shaper) flags="piecewise 0.24:0.92,0.34:0.92,0.39:0.92,0.48:0.92,0.61:0.84,0.71:0.65,0.8:0.48,0.89:0.31,0.99:0.12";;
             org.gtk.Shaper.Devel) flags="piecewise 0.05:0.92,0.14:0.92,0.24:0.92,0.34:0.92,0.39:0.92,0.48:0.92,0.79:0.5,0.86:0.36,0.88:0.33,0.89:0.31,0.99:0.12";;
             separator) flags="piecewise 0.42:0.09";;
+            media-eq) flags="piecewise 0.5:0.08";;
+            occt) flags="piecewise 0.5:0.08";;
+            org.freedesktop.Xwayland) flags="piecewise 0.5:0.08";;
+            preferences-dock) flags="piecewise 0.5:0.08";;
+            preferences-input-devices) flags="piecewise 0.5:0.08";;
+            preferences-panel) flags="piecewise 0.5:0.08";;
+            spacer) flags="piecewise 0.5:0.08";;
+            start-here-backup) flags="piecewise 0.5:0.08";;
+            system-tray) flags="piecewise 0.5:0.08";;
+            task-list) flags="piecewise 0.5:0.08";;
+            zorin-os-upgrader) flags="piecewise 0.5:0.08";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
