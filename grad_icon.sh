@@ -2955,16 +2955,16 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
             com.popcornfx.PopcornFXEditor) flags="piecewise 0.141:0.08,0.369:0.4,0.627:0.62,0.984:0.88";;
             net.darkradiant.DarkRadiant) flags="piecewise 0.106:0.25,0.235:0.08,0.384:0.45,0.553:0.7,0.690:0.92";;
             org.kde.calligraplan) flags="piecewise 0.333:0.88,0.545:0.62,0.714:0.4,0.922:0.08";;
-            org.kde.CrowTranslate) flags="piecewise 0.42:0.92,0.44:0.92,0.45:0.92,0.46:0.92,0.47:0.9,0.48:0.88,0.54:0.77,0.79:0.29,0.86:0.16,0.88:0.12,0.9:0.16,0.97:0.29";;
+            org.kde.CrowTranslate) flags="piecewise 0.188:0.92,0.455:0.6,0.537:0.35,0.878:0.08";;
             org.kde.kontrast) flags="piecewise 0.22:0.25,0.29:0.12,0.57:0.65,0.64:0.79,0.73:0.92,0.8:0.92";;
             org.kde.lokalize) flags="piecewise 0.31:0.92,0.33:0.92,0.4:0.92,0.62:0.82,0.8:0.48,0.81:0.46,0.87:0.34,0.89:0.31,0.99:0.12";;
-            org.kde.juk) flags="piecewise 0.14:0.3,0.15:0.28,0.22:0.15,0.24:0.13,0.33:0.3,0.54:0.7,0.6:0.81,0.61:0.83,0.68:0.92,0.69:0.92";;
+            org.kde.juk) flags="piecewise 0.173:0.25,0.235:0.08,0.392:0.45,0.553:0.7,0.659:0.92";;
             com.pikatorrent.PikaTorrent) flags="piecewise 0.275:0.08,0.529:0.4,0.647:0.62,0.984:0.88";;
             io.github.hihebark.QuranReader) flags="piecewise 0.239:0.88,0.349:0.62,0.655:0.4,0.984:0.08";;
             net.sourceforge.lgames.LMarbles) flags="piecewise 0.090:0.08,0.337:0.4,0.541:0.62,0.753:0.88";;
-            art.darkly.Darkly) flags="piecewise 0.004:0.08,0.247:0.4,0.475:0.62,0.659:0.88";;
-            io.github.brunoanc.eternalmodmanager) flags="piecewise 0.212:0.08";;
-            org.scratchmark.Scratchmark) flags="piecewise 0.392:0.88,0.592:0.62,0.737:0.4,0.945:0.08";;
+            art.darkly.Darkly) flags="piecewise 0.078:0.45,0.231:0.08,0.369:0.25,0.533:0.7,0.682:0.92";;
+            io.github.brunoanc.eternalmodmanager) flags="piecewise 0.000:0.08,0.078:0.45,0.133:0.7,0.208:0.92";;
+            org.scratchmark.Scratchmark) flags="piecewise 0.106:0.92,0.341:0.7,0.549:0.45,0.678:0.25,0.937:0.08";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
