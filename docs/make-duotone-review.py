@@ -58,13 +58,14 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
-# GUI scope: popular-app additions batch 5 (10 apps). Remove this
-# filter to restore the full registry list.
+# GUI scope: popular-app additions batch 6 (10 new duotones +
+# Eloston UngoogledChromium alias preview). Remove this filter to
+# restore the full registry list.
 NEW_ICONS = frozenset({
-    'org.kde.CrowTranslate', 'org.kde.kontrast', 'org.kde.lokalize', 'org.kde.juk', 'com.pikatorrent.PikaTorrent',
-    'io.github.hihebark.QuranReader', 'net.sourceforge.lgames.LMarbles', 'art.darkly.Darkly', 'io.github.brunoanc.eternalmodmanager', 'org.scratchmark.Scratchmark'
+    'org.kde.kbackup', 'org.kde.kjournaldbrowser', 'org.kde.kommit', 'com.github.vikdevelop.timer', 'com.basemark.BasemarkGPU',
+    'io.edcd.EDMarketConnector', 'com.markdeepwell.GitY', 'io.github.aginies.watermark', 'com.inochi2d.inochi-session', 'net.sourceforge.wxEDID',
+    'com.github.Eloston.UngoogledChromium'
 })
-
 
 def load_palette():
     """Current Matugen palette (for GUI colors), with sane fallbacks."""
