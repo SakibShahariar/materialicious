@@ -1,3 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128"><g transform="translate(64 64) scale(5.55294) translate(-62.25 -56.4375)"><g transform="translate(43 43)"><g transform="translate(0.000000,27.000000) scale(0.100000,-0.100000)"><path d="M151 192 l-64 -77 51 -3 c57 -3 59 -6 43 -74 -5 -21 -6 -38 -2 -38 7
-1 121 145 121 154 0 3 -23 6 -51 6 -50 0 -51 1 -45 26 12 47 19 84 15 83 -2 0
--33 -35 -68 -77z" fill="#ffb5a0"/></g></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 512 512" style="color:#ffb5a0">
+ <defs>
+  <style id="current-color-scheme" type="text/css">
+   .ColorScheme-Text { color:#ffb5a0; } .ColorScheme-Highlight { color:#ffb5a0; } .ColorScheme-NeutralText { color:#ffb5a0; } .ColorScheme-PositiveText { color:#ffb5a0; } .ColorScheme-NegativeText { color:#ffb5a0; }
+  </style>
+ </defs>
+ <path style="fill:currentColor" class="ColorScheme-Text" d="M 80.0 252.0 l 0.0 132.0 -23.9 0.2 -23.9 0.3 23.6 27.7 23.7 27.7 176.5 -0.0 176.5 -0.0 23.7 -27.7 23.6 -27.7 -23.9 -0.3 -23.9 -0.2 0.0 -132.0 0.0 -132.0 -176.0 -0.0 -176.0 -0.0 0.0 132.0 z m 324.0 -0.0 l 0.0 104.0 -148.0 -0.0 -148.0 -0.0 0.0 -104.0 0.0 -104.0 148.0 -0.0 148.0 -0.0 0.0 104.0 z"/>
+ <path style="fill:currentColor" class="ColorScheme-Text" d="M 136.0 260.0 l 0.0 60.0 47.9 -0.0 48.0 -0.0 2.0 -5.5 c 1.1 -3.0 2.3 -6.6 2.7 -8.0 l 0.6 -2.5 -42.6 -0.0 -42.6 -0.0 0.0 -44.0 0.0 -44.0 44.9 -0.0 44.9 -0.0 4.1 -7.6 c 2.3 -4.1 4.1 -7.7 4.1 -8.0 0.0 -0.2 -25.6 -0.4 -57.0 -0.4 l -57.0 -0.0 0.0 60.0 z"/>
+ <path style="fill:currentColor" class="ColorScheme-Text" d="M 288.7 207.5 c -2.0 4.2 -3.7 7.8 -3.7 8.0 0.0 0.3 16.9 0.5 37.5 0.5 l 37.5 -0.0 0.0 44.0 0.0 44.0 -50.8 -0.0 -50.9 -0.0 -6.7 8.0 -6.7 8.0 65.6 -0.0 65.5 -0.0 0.0 -20.0 0.0 -20.0 10.0 -0.0 10.0 -0.0 0.0 -20.0 0.0 -20.0 -10.0 -0.0 -10.0 -0.0 0.0 -20.0 0.0 -20.0 -41.8 -0.0 -41.8 -0.0 -3.7 7.5 z"/>
+ <path style="fill:currentColor" class="ColorScheme-Text" d="M 164.0 260.0 l 0.0 36.0 24.0 -0.0 24.0 -0.0 0.0 -36.0 0.0 -36.0 -24.0 -0.0 -24.0 -0.0 0.0 36.0 z"/>
+</svg>
