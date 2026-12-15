@@ -2964,7 +2964,7 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
             net.sourceforge.lgames.LMarbles) flags="piecewise 0.090:0.08,0.337:0.4,0.541:0.62,0.753:0.88";;
             art.darkly.Darkly) flags="piecewise 0.004:0.08,0.227:0.45,0.369:0.65,0.533:0.8,0.682:0.92";;
             io.github.brunoanc.eternalmodmanager) flags="piecewise 0.000:0.08,0.078:0.45,0.133:0.7,0.208:0.92";;
-            org.scratchmark.Scratchmark) flags="piecewise 0.078:0.92,0.290:0.8,0.439:0.65,0.608:0.55,0.765:0.25,0.945:0.08";;
+            org.scratchmark.Scratchmark) flags="piecewise 0.580:0.4,0.631:0.55,0.659:0.92,0.808:0.3,0.953:0.08";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
