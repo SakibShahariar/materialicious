@@ -146,27 +146,57 @@ def audit_card(name, canon, solo_png, src_png):
     return card
 
 
+def solo_resolved_stem(name):
+    p = SOLO_DIR / f"{name}.svg"
+    return p.resolve().stem if p.exists() else name
+
+
+def group_names(names):
+    """Group alias names sharing (Grad canonical, resolved Solo file).
+
+    One card per group: every name in a group has byte-identical Solo
+    artwork (usually a symlink) built from the same source, so checking
+    the representative once covers the whole group. The representative
+    prefers the canonical name itself, then the Solo file's own stem.
+    """
+    groups = {}
+    for n in names:
+        key = (canon_of(n), solo_resolved_stem(n))
+        groups.setdefault(key, []).append(n)
+    reps = []
+    for (canon, solo_stem), members in sorted(groups.items()):
+        members = sorted(members)
+        rep = canon if canon in members else (
+            solo_stem if solo_stem in members else members[0])
+        reps.append((rep, canon, solo_stem, members))
+    return reps
+
+
 def main():
     names = sorted(p.stem for p in SOLO_DIR.glob("*.svg"))
-    canon_of_map = {n: canon_of(n) for n in names}
-    canons = sorted({c for c in canon_of_map.values() if c})
-    print(f"solo names: {len(names)}, distinct sources: {len(canons)}",
-          file=sys.stderr)
+    reps = group_names(names)
+    canons = sorted({c for _, c, _, _ in reps if c})
+    print(f"solo names: {len(names)}, unique checks: {len(reps)}, "
+          f"distinct sources: {len(canons)}", file=sys.stderr)
     with tempfile.TemporaryDirectory(prefix="solo-review-") as td:
         td = pathlib.Path(td)
-        jobs = [(SOLO_DIR / f"{n}.svg", td / "solo" / f"{n}.png")
-                for n in names]
+        jobs = [(SOLO_DIR / f"{rep}.svg", td / "solo" / f"{rep}.png")
+                for rep, _, _, _ in reps]
         jobs += [(SRC_DIR / f"{c}.svg", td / "src" / f"{c}.png")
                  for c in canons if (SRC_DIR / f"{c}.svg").exists()]
         for _, out in jobs:
             out.parent.mkdir(parents=True, exist_ok=True)
         with ThreadPoolExecutor(max_workers=8) as ex:
             list(ex.map(lambda j: render(j[0], j[1]), jobs))
-        cards = [audit_card(n, canon_of_map[n],
-                            td / "solo" / f"{n}.png",
-                            td / "src" / f"{canon_of_map[n]}.png"
-                            if canon_of_map[n] else td / "src" / "-.png")
-                 for n in names]
+        cards = []
+        for rep, canon, solo_stem, members in reps:
+            card = audit_card(rep, canon,
+                              td / "solo" / f"{rep}.png",
+                              td / "src" / f"{canon}.png"
+                              if canon else td / "src" / "-.png")
+            card["aliases"] = members
+            card["solo_stem"] = solo_stem
+            cards.append(card)
     html = TEMPLATE.replace("/*__DATA__*/", json.dumps(cards)).replace(
         "__COUNT__", str(len(cards)))
     for key, value in load_palette().items():
@@ -225,7 +255,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 <body>
 <header>
   <h1>Materialicious — Solo vs source review (__COUNT__ icons)</h1>
-  <div class="sub">Left: vendored source artwork (Grad canonical). Right: Solo silhouette. Tick what doesn't match, then export/copy.</div>
+  <div class="sub">Left: vendored source artwork (Grad canonical). Right: Solo silhouette. Alias names sharing identical Solo artwork + source are grouped into one card (aliases listed under the name). Tick what doesn't match, then export/copy.</div>
   <div class="bar">
     <input type="search" id="q" placeholder="Search icon name…">
     <button class="chip on" data-filter="all">All</button>
@@ -291,7 +321,7 @@ function render(filter="all", q="") {
     if (filter === "nonperfect" && e.perfect) continue;
     if (filter === "nonselected" && (flagged || e.perfect)) continue;
     if (ISSUE_KEYS.includes(filter) && !e.issues.includes(filter)) continue;
-    if (q && !c.name.toLowerCase().includes(q) && !(c.canon || "").toLowerCase().includes(q)) continue;
+    if (q && !c.name.toLowerCase().includes(q) && !(c.canon || "").toLowerCase().includes(q) && !(c.aliases || []).join(" ").toLowerCase().includes(q)) continue;
     shown++;
     const card = document.createElement("div");
     card.className = "card" + (flagged ? " flagged" : "") + (e.perfect ? " perfect perfect-badge" : "");
@@ -309,7 +339,9 @@ function render(filter="all", q="") {
     const nm = document.createElement("div"); nm.className = "name"; nm.textContent = c.name; card.appendChild(nm);
     const meta = document.createElement("div"); meta.className = "meta";
     meta.textContent = (c.canon && c.canon !== c.name ? "source: " + c.canon + " · " : "") +
-      `raw p${fmt(c.prec)}/r${fmt(c.rec)}/iou${fmt(c.iou)} · aligned p${fmt(c.aprec)}/r${fmt(c.arec)}/iou${fmt(c.aiou)}`;
+      `raw p${fmt(c.prec)}/r${fmt(c.rec)}/iou${fmt(c.iou)} · aligned p${fmt(c.aprec)}/r${fmt(c.arec)}/iou${fmt(c.aiou)}` +
+      ((c.aliases && c.aliases.length > 1) ? ` · +${c.aliases.length - 1} alias${c.aliases.length > 2 ? "es" : ""}: ` +
+        c.aliases.filter(a => a !== c.name).join(", ") : "");
     card.appendChild(meta);
     const au = document.createElement("div");
     const bad = c.prefill.length > 0;
@@ -351,11 +383,17 @@ function render(filter="all", q="") {
 }
 function flaggedList() {
   return ICONS.filter(c => { const e = ensure(c.name); return e.issues.length || e.note.trim(); })
-    .map(c => ({icon:c.name, canon:c.canon, issues:ensure(c.name).issues, note:ensure(c.name).note.trim(),
+    .map(c => ({icon:c.name, aliases:c.aliases, canon:c.canon, issues:ensure(c.name).issues, note:ensure(c.name).note.trim(),
                 prec:c.prec, rec:c.rec, iou:c.iou, aprec:c.aprec, arec:c.arec, aiou:c.aiou, prefill:c.prefill}));
 }
 function perfectList() {
-  return ICONS.filter(c => ensure(c.name).perfect).map(c => c.name);
+  const out = [];
+  for (const c of ICONS) if (ensure(c.name).perfect) out.push(...(c.aliases && c.aliases.length ? c.aliases : [c.name]));
+  return out;
+}
+function perfectReps() {
+  return ICONS.filter(c => ensure(c.name).perfect)
+    .map(c => c.aliases && c.aliases.length > 1 ? `${c.name} (+${c.aliases.length - 1})` : c.name);
 }
 function updateStats(shown) {
   const f = flaggedList().length;
@@ -381,10 +419,11 @@ document.getElementById("export").onclick = () => {
   toast(`Exported ${payload.selections.length} flagged icons`);
 };
 document.getElementById("copy").onclick = async () => {
-  const lines = flaggedList().map(s => `- ${s.icon}: ${s.issues.join(", ") || "note"}${s.note ? " — " + s.note : ""}`);
+  const lines = flaggedList().map(s => `- ${s.icon}${s.aliases && s.aliases.length > 1 ? " (+" + s.aliases.filter(a => a !== s.icon).join(", ") + ")" : ""}: ${s.issues.join(", ") || "note"}${s.note ? " — " + s.note : ""}`);
   const perf = perfectList();
+  const perfReps = perfectReps();
   await navigator.clipboard.writeText("Solo issues to fix:\n" + (lines.join("\n") || "- (none flagged)") +
-    "\n\n✓ Match (" + perf.length + "): " + (perf.join(", ") || "- (none)"));
+    "\n\n✓ Match (" + perf.length + " names / " + perfReps.length + " checks): " + (perfReps.join(", ") || "- (none)"));
   toast("Summary copied — paste it in chat");
 };
 document.getElementById("audit").onclick = () => {
