@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#fcc5b6">
- <g transform="translate(64 64) scale(6.55413) translate(-11.00000 -11.04297)" style="color:#fcc5b6">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#f8c45d">
+ <g transform="translate(64 64) scale(6.55413) translate(-11.00000 -11.04297)" style="color:#f8c45d">
 
   <defs
      id="defs10" />
@@ -8,7 +8,7 @@
      type="text/css"
      id="current-color-scheme">
       .ColorScheme-Text {
-        color:#fcc5b6;
+        color:#f8c45d;
       }
       </style>
   <g
