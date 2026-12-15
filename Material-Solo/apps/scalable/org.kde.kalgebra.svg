@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 512 512" style="color:#f8c45d">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 512 512" style="color:#ffb5a0">
  <defs>
   <style id="current-color-scheme" type="text/css">
-   .ColorScheme-Text { color:#f8c45d; } .ColorScheme-Highlight { color:#f8c45d; } .ColorScheme-NeutralText { color:#f8c45d; } .ColorScheme-PositiveText { color:#f8c45d; } .ColorScheme-NegativeText { color:#f8c45d; }
+   .ColorScheme-Text { color:#ffb5a0; } .ColorScheme-Highlight { color:#ffb5a0; } .ColorScheme-NeutralText { color:#ffb5a0; } .ColorScheme-PositiveText { color:#ffb5a0; } .ColorScheme-NegativeText { color:#ffb5a0; }
   </style>
  </defs>
  <path style="fill:currentColor" class="ColorScheme-Text" d="M 64.0 256.5 l 0.0 213.5 192.0 -0.0 192.0 -0.0 0.0 -213.5 0.0 -213.5 -192.0 -0.0 -192.0 -0.0 0.0 213.5 z"/>

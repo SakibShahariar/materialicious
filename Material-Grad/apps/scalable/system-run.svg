@@ -56,11 +56,11 @@
     <linearGradient
        id="linearGradient4393">
       <stop
-         style="stop-color:#4f3807;stop-opacity:1;"
+         style="stop-color:#6b210c;stop-opacity:1;"
          offset="0"
          id="stop8" />
       <stop
-         style="stop-color:#4f3807;stop-opacity:0;"
+         style="stop-color:#6b210c;stop-opacity:0;"
          offset="1"
          id="stop10" />
     </linearGradient>
@@ -77,11 +77,11 @@
        inkscape:collect="always"
        id="linearGradient4298">
       <stop
-         style="stop-color:#513a08"
+         style="stop-color:#6d230e"
          id="stop4300" />
       <stop
          offset="1"
-         style="stop-color:#806120"
+         style="stop-color:#964c37"
          id="stop4302" />
     </linearGradient>
     <linearGradient
@@ -107,11 +107,11 @@
        inkscape:collect="always"
        id="linearGradient4303-6">
       <stop
-         style="stop-color:#9b772e"
+         style="stop-color:#ae644f"
          id="stop4305-7" />
       <stop
          offset="1"
-         style="stop-color:#ba913e"
+         style="stop-color:#c97f6a"
          id="stop4307-0" />
     </linearGradient>
     <linearGradient
@@ -141,35 +141,35 @@
      sodipodi:nodetypes="cccccc" />
   <rect
      id="rect4645-7-7"
-     style="fill:#634911"
+     style="fill:#7c321d"
      height="0.99992979"
      y="41"
      x="3.9999969"
      width="39.999939" />
   <rect
      id="rect4647-8"
-     style="fill:#4f3807"
+     style="fill:#6b210c"
      height="4.9999995"
      y="6.000001"
      x="3.9999969"
      width="39.999977" />
   <rect
      id="rect4649-8"
-     style="fill:#5b420d"
+     style="fill:#762c17"
      height="1.0000002"
      y="11"
      x="4.0000811"
      width="39.99992" />
   <rect
      id="rect4653-5"
-     style="fill:#daab4e"
+     style="fill:#e59b86"
      height="26.000002"
      y="14"
      x="6"
      width="36" />
   <rect
      id="rect4661-1"
-     style="fill:#ca9e45"
+     style="fill:#d78d78"
      height="2.9999998"
      rx="1.5000007"
      y="7"

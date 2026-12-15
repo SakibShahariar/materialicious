@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
 <!-- Rebuilt from measured official Collabora Office icon (128px Flathub): pentagon diamond cut off at left, grey middle triangle with apex near diamond axis, small dark triangle below. Colors sampled from official PNG. -->
-<polygon points="54.5,7.5 111.5,63.5 54.5,120 29.5,94.5 29.5,32" fill="#a07c31"/>
-<polygon points="30,95 56,85 44,104" fill="#533c09"/>
-<polygon points="28.5,33 60.5,63.5 28.5,94.5" fill="#e1b151"/>
+<polygon points="54.5,7.5 111.5,63.5 54.5,120 29.5,94.5 29.5,32" fill="#b26853"/>
+<polygon points="30,95 56,85 44,104" fill="#6e240f"/>
+<polygon points="28.5,33 60.5,63.5 28.5,94.5" fill="#eba18c"/>
 </svg>

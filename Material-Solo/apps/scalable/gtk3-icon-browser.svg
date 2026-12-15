@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
-  <defs><style type="text/css">.ColorScheme-Text {color:#f8c45d} .ColorScheme-Highlight {color:#f8c45d}</style></defs>
-    <g fill="#f8c45d" stroke="none" class="ColorScheme-Text">
+  <defs><style type="text/css">.ColorScheme-Text {color:#ffb5a0} .ColorScheme-Highlight {color:#ffb5a0}</style></defs>
+    <g fill="#ffb5a0" stroke="none" class="ColorScheme-Text">
     <rect x="37" y="37" width="26" height="26" rx="7"/><rect x="65" y="37" width="26" height="26" rx="7"/><rect x="37" y="65" width="26" height="26" rx="7"/><rect x="65" y="65" width="26" height="26" rx="7"/>
   </g>
 </svg>

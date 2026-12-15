@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
   <!-- Simple package/cube icon for COPR hub -->
-  <rect x="6" y="10" width="36" height="30" rx="4" ry="4" fill="#836422"/>
-  <path d="M6 16 L24 6 L42 16 L24 26 Z" fill="#e9b855"/>
-  <path d="M6 16 L24 26 L24 40 L6 30 Z" fill="#97742c"/>
-  <path d="M42 16 L24 26 L24 40 L42 30 Z" fill="#bd933f"/>
+  <rect x="6" y="10" width="36" height="30" rx="4" ry="4" fill="#994f3a"/>
+  <path d="M6 16 L24 6 L42 16 L24 26 Z" fill="#f2a893"/>
+  <path d="M6 16 L24 26 L24 40 L6 30 Z" fill="#aa604b"/>
+  <path d="M42 16 L24 26 L24 40 L42 30 Z" fill="#cb816c"/>
   <!-- hub dot -->
-  <circle cx="24" cy="22" r="3" fill="#795b1d"/>
+  <circle cx="24" cy="22" r="3" fill="#904631"/>
 </svg>
