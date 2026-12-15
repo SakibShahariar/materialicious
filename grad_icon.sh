@@ -1573,6 +1573,16 @@ duotone_icons=(
     io.github.aginies.watermark
     com.inochi2d.inochi-session
     net.sourceforge.wxEDID
+    com.usebottles.bottles
+    com.github.libresprite.LibreSprite
+    org.triliumnotes.Trilium
+    org.zim_wiki.Zim
+    com.logseq.Logseq
+    org.kde.labplot
+    org.kde.kaffeine
+    org.kde.artikulate
+    org.kde.kig
+    org.kde.kmahjongg
 )
 
 if [[ "$need_sweep" == "1" ]]; then
@@ -2985,6 +2995,16 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
             io.github.aginies.watermark) flags="piecewise 0.463:0.88,0.576:0.62,0.769:0.4,0.922:0.08";;
             com.inochi2d.inochi-session) flags="piecewise 0.369:0.62,0.451:0.08,0.533:0.4,0.600:0.88";;
             net.sourceforge.wxEDID) flags="piecewise 0.059:0.88,0.424:0.62,0.620:0.4,0.871:0.08";;
+            com.usebottles.bottles) flags="piecewise 0.336:0.08,0.463:0.22,0.724:0.34,0.777:0.42,0.949:0.88";;
+            com.github.libresprite.LibreSprite) flags="piecewise 0.299:0.08,0.473:0.35,0.954:0.61,1.000:0.88";;
+            org.triliumnotes.Trilium) flags="piecewise 0.547:0.08,0.740:0.35,0.945:0.61,1.000:0.88";;
+            org.zim_wiki.Zim) flags="piecewise 0.137:0.08,0.192:0.28,0.336:0.48,0.532:0.55,0.812:0.88";;
+            com.logseq.Logseq) flags="piecewise 0.136:0.08,0.536:0.48,0.729:0.88";;
+            org.kde.labplot) flags="piecewise 0.267:0.08,0.295:0.24,0.329:0.40,0.410:0.56,0.559:0.72,0.775:0.88";;
+            org.kde.kaffeine) flags="piecewise 0.264:0.08,0.569:0.24,0.713:0.40,0.856:0.56,0.941:0.72,0.975:0.88";;
+            org.kde.artikulate) flags="piecewise 0.314:0.08,0.421:0.14,0.481:0.20,0.535:0.30,0.602:0.45,0.804:0.88";;
+            org.kde.kig) flags="piecewise 0.284:0.08,0.486:0.24,0.663:0.40,0.838:0.56,0.909:0.72,0.987:0.88";;
+            org.kde.kmahjongg) flags="piecewise 0.061:0.08,0.122:0.24,0.175:0.40,0.359:0.56,0.522:0.72,0.900:0.88";;
             *)                               flags="";;
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
