@@ -58,13 +58,13 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
-# GUI scope: popular-app additions batch 6 (10 new duotones +
-# Eloston UngoogledChromium alias preview). Remove this filter to
+# GUI scope: popular-app additions batch 7 (10 new duotones +
+# RawTherapee alias preview). Remove this filter to
 # restore the full registry list.
 NEW_ICONS = frozenset({
-    'org.kde.kbackup', 'org.kde.kjournaldbrowser', 'org.kde.kommit', 'com.github.vikdevelop.timer', 'com.basemark.BasemarkGPU',
-    'io.edcd.EDMarketConnector', 'com.markdeepwell.GitY', 'io.github.aginies.watermark', 'com.inochi2d.inochi-session', 'net.sourceforge.wxEDID',
-    'com.github.Eloston.UngoogledChromium'
+    'com.usebottles.bottles', 'com.github.libresprite.LibreSprite', 'org.triliumnotes.Trilium', 'org.zim_wiki.Zim', 'com.logseq.Logseq',
+    'org.kde.labplot', 'org.kde.kaffeine', 'org.kde.artikulate', 'org.kde.kig', 'org.kde.kmahjongg',
+    'com.rawtherapee.RawTherapee'
 })
 
 def load_palette():
