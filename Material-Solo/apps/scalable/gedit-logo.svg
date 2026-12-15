@@ -1,1 +1,9 @@
-accessories-text-editor.svg
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 512 512" style="color:#ffb5a0">
+ <defs>
+  <style id="current-color-scheme" type="text/css">
+   .ColorScheme-Text { color:#ffb5a0; } .ColorScheme-Highlight { color:#ffb5a0; } .ColorScheme-NeutralText { color:#ffb5a0; } .ColorScheme-PositiveText { color:#ffb5a0; } .ColorScheme-NegativeText { color:#ffb5a0; }
+  </style>
+ </defs>
+ <path style="fill:currentColor" class="ColorScheme-Text" d="M 315.2 155.3 l -115.2 115.2 0.0 40.8 0.0 40.7 35.8 -0.0 35.7 -0.0 72.3 -72.3 c 63.5 -63.5 72.2 -72.6 72.2 -75.2 0.0 -2.6 5.5 -8.6 44.0 -47.0 l 44.0 -44.0 0.0 -16.5 0.0 -16.5 -20.3 -20.3 -20.2 -20.2 -16.5 -0.0 -16.5 -0.0 -115.3 115.3 z"/>
+ <path style="fill:currentColor" class="ColorScheme-Text" d="M 300.5 354.4 c -5.9 2.7 -7.7 4.6 -10.4 10.6 -2.0 4.3 -2.1 6.4 -2.1 55.7 l 0.0 51.3 3.8 -0.0 c 3.6 -0.0 5.7 -2.0 63.7 -60.0 l 60.0 -60.0 -55.0 -0.0 -55.0 -0.0 -5.0 2.4 z"/>
+</svg>

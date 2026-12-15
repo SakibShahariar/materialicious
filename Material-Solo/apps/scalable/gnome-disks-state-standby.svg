@@ -1,12 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#ffb5a0">
- <g transform="translate(64 64) scale(9.08785) translate(-8.49219 -7.99219)" style="color:#ffb5a0">
-
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 512 512" style="color:#ffb5a0">
  <defs>
   <style id="current-color-scheme" type="text/css">
    .ColorScheme-Text { color:#ffb5a0; } .ColorScheme-Highlight { color:#ffb5a0; } .ColorScheme-NeutralText { color:#ffb5a0; } .ColorScheme-PositiveText { color:#ffb5a0; } .ColorScheme-NegativeText { color:#ffb5a0; }
   </style>
  </defs>
- <path style="fill:currentColor" class="ColorScheme-Text" d="M 2,2 V 3 H 5.46 L 2,7.32 V 8 H 7 V 7 H 3.54 L 7,2.68 V 2 Z"/>
- <path style="fill:currentColor" class="ColorScheme-Text" d="M 6,5 V 6 H 9.46 L 6,10.32 V 11 H 11 V 10 H 7.54 L 11,5.68 V 5 Z"/>
- <path style="fill:currentColor" class="ColorScheme-Text" d="M 10,8 V 9 H 13.46 L 10,13.32 V 14 H 15 V 13 H 11.54 L 15,8.68 V 8 Z"/>
-</g></svg>
+ <path style="fill:currentColor" class="ColorScheme-Text" d="M 20.0 56.5 l 0.0 18.5 31.3 0.1 c 17.1 0.1 45.1 0.4 62.0 0.8 l 30.8 0.6 -62.1 77.4 -62.0 77.4 0.0 12.3 0.0 12.4 91.0 -0.0 91.0 -0.0 0.0 -18.0 0.0 -18.0 -62.5 -0.0 c -34.4 -0.0 -62.5 -0.2 -62.5 -0.5 0.0 -0.3 28.0 -35.5 62.3 -78.3 l 62.2 -77.7 0.3 -12.8 0.4 -12.7 -91.1 -0.0 -91.1 -0.0 0.0 18.5 z"/>
+ <path style="fill:currentColor" class="ColorScheme-Text" d="M 167.3 147.7 c -2.3 0.4 -2.3 0.6 -2.3 18.4 l 0.0 17.9 58.3 0.1 c 32.0 -0.0 59.9 0.3 61.9 0.7 l 3.8 0.7 -4.7 6.0 c -2.6 3.3 -30.5 38.3 -62.0 77.8 l -57.3 71.7 0.0 12.0 0.0 12.0 91.0 -0.0 91.0 -0.0 0.0 -18.0 0.0 -18.0 -31.2 -0.1 c -17.2 -0.1 -45.2 -0.4 -62.2 -0.8 l -30.8 -0.6 56.4 -70.5 c 31.0 -38.8 58.9 -73.6 62.1 -77.4 l 5.7 -7.0 0.0 -12.8 0.0 -12.8 -88.7 0.1 c -48.9 0.1 -89.8 0.4 -91.0 0.6 z"/>
+ <path style="fill:currentColor" class="ColorScheme-Text" d="M 311.0 274.5 l 0.0 18.5 31.3 0.1 c 17.1 0.1 45.0 0.4 61.8 0.8 l 30.7 0.6 -23.2 29.0 c -12.7 15.9 -40.6 50.8 -61.9 77.4 l -38.7 48.3 0.0 12.4 0.0 12.4 91.0 -0.0 91.0 -0.0 0.0 -18.0 0.0 -18.0 -31.2 -0.1 c -17.2 -0.1 -45.3 -0.4 -62.5 -0.8 l -31.1 -0.6 38.1 -47.6 c 21.0 -26.2 49.1 -61.3 62.5 -77.8 l 24.2 -30.2 0.0 -12.5 0.0 -12.4 -91.0 -0.0 -91.0 -0.0 0.0 18.5 z"/>
+</svg>

@@ -1,58 +1,9 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<svg
-   width="64"
-   height="64"
-   version="1.1"
-   viewBox="0 0 16.933 16.933"
-   id="svg7"
-   sodipodi:docname="gnucash-icon.svg"
-   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
-   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
-   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
-   xmlns="http://www.w3.org/2000/svg"
-   xmlns:svg="http://www.w3.org/2000/svg"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:cc="http://creativecommons.org/ns#"
-   xmlns:dc="http://purl.org/dc/elements/1.1/">
-  <sodipodi:namedview
-     id="namedview7"
-     pagecolor="#9c4444"
-     bordercolor="#000000"
-     borderopacity="0.25"
-     inkscape:showpageshadow="2"
-     inkscape:pageopacity="0.0"
-     inkscape:pagecheckerboard="0"
-     inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="6.15625"
-     inkscape:cx="57.258883"
-     inkscape:cy="38.010152"
-     inkscape:window-width="2560"
-     inkscape:window-height="1388"
-     inkscape:window-x="0"
-     inkscape:window-y="0"
-     inkscape:window-maximized="1"
-     inkscape:current-layer="svg7"
-     showgrid="false" />
-  <defs
-     id="defs2">
-    <style
-       id="current-color-scheme"
-       type="text/css">.ColorScheme-Text {color:#ffb5a0} .ColorScheme-Highlight {color:#ffb5a0}</style>
-  </defs>
-  <metadata
-     id="metadata2">
-    <rdf:RDF>
-      <cc:Work
-         rdf:about="">
-        <dc:format>image/svg+xml</dc:format>
-        <dc:type
-           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-      </cc:Work>
-    </rdf:RDF>
-  </metadata>
-  <path
-     id="path5"
-     style="fill:#ffb5a0"
-     d="m 4.5641585,1.4551797 c -1.722523,0 -3.108979,1.3864548 -3.108979,3.108978 v 0.9754567 6.8292286 c 0,1.722523 1.386456,3.108977 3.108979,3.108977 h 7.8046845 c 1.722523,0 3.108978,-1.386454 3.108978,-3.108977 V 5.5396144 4.5641577 c 0,-1.7225232 -1.386455,-3.108978 -3.108978,-3.108978 z m 6.7972445,6.4789719 h 1.959168 c 0.230617,0 0.416284,0.1856666 0.416284,0.4162843 V 13.12094 c 0,0.230617 -0.185667,0.416284 -0.416284,0.416284 h -1.959168 c -0.230617,0 -0.416283,-0.185667 -0.416283,-0.416284 V 8.3504359 c 0,-0.2306177 0.185666,-0.4162843 0.416283,-0.4162843 z m -7.6700485,1.489235 h 1.95865 c 0.230618,0 0.416285,0.1856666 0.416285,0.4162842 V 13.12094 c 0,0.230617 -0.185667,0.416284 -0.416285,0.416284 h -1.95865 c -0.230619,0 -0.416285,-0.185667 -0.416285,-0.416284 V 9.8396708 c 0,-0.2306176 0.185666,-0.4162842 0.416285,-0.4162842 z m 3.834766,0.9176824 h 1.959167 c 0.230618,0 0.416285,0.185667 0.416285,0.416284 v 2.363587 c 0,0.230617 -0.185667,0.416284 -0.416285,0.416284 h -1.959167 c -0.230618,0 -0.416284,-0.185667 -0.416284,-0.416284 v -2.363587 c 0,-0.230617 0.185666,-0.416284 0.416284,-0.416284 z"
-     class="ColorScheme-Text" />
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 512 512" style="color:#ffb5a0">
+ <defs>
+  <style id="current-color-scheme" type="text/css">
+   .ColorScheme-Text { color:#ffb5a0; } .ColorScheme-Highlight { color:#ffb5a0; } .ColorScheme-NeutralText { color:#ffb5a0; } .ColorScheme-PositiveText { color:#ffb5a0; } .ColorScheme-NegativeText { color:#ffb5a0; }
+  </style>
+ </defs>
+ <path style="fill:currentColor" class="ColorScheme-Text" d="M 185.7 60.0 c -58.6 20.9 -106.0 68.6 -126.1 126.8 l -3.6 10.4 0.0 59.3 0.0 59.3 3.1 8.9 c 7.1 20.4 21.0 45.4 34.6 62.3 7.3 9.0 23.3 24.9 32.3 32.1 16.2 12.9 42.0 27.2 61.3 33.8 l 8.9 3.1 59.8 -0.0 59.8 -0.0 8.9 -3.1 c 12.0 -4.1 34.9 -15.4 45.8 -22.6 23.5 -15.5 45.2 -37.3 60.5 -60.8 6.6 -10.2 18.0 -33.4 21.9 -44.8 l 3.1 -8.9 0.0 -59.3 0.0 -59.3 -3.6 -10.4 c -7.1 -20.7 -20.7 -45.1 -34.4 -61.8 -24.3 -29.8 -57.7 -53.3 -92.8 -65.4 l -10.4 -3.6 -59.1 0.1 -59.2 -0.0 -10.8 3.9 z m 101.5 22.9 c 62.7 10.8 115.2 56.0 135.3 116.3 14.9 44.9 11.7 93.2 -9.0 135.3 -42.5 86.6 -148.5 122.0 -236.0 79.0 -71.6 -35.1 -110.2 -115.4 -93.5 -194.3 15.8 -74.8 76.5 -129.4 153.5 -138.2 11.9 -1.3 36.2 -0.4 49.7 1.9 z"/>
+ <path style="fill:currentColor" class="ColorScheme-Text" d="M 236.0 129.5 c -40.2 6.5 -75.2 32.1 -93.9 68.4 l -5.2 10.1 -12.4 -0.0 -12.5 -0.0 -8.0 16.0 -8.0 16.0 16.5 -0.0 16.4 -0.0 -0.6 8.2 c -0.6 7.8 -1.1 9.2 -8.4 24.0 l -7.9 15.7 10.1 0.3 10.0 0.3 2.9 8.7 c 6.3 18.7 16.0 34.0 30.9 48.9 18.9 18.8 39.1 29.9 65.1 35.5 11.9 2.6 38.1 2.6 50.0 -0.0 26.3 -5.7 48.4 -17.8 67.0 -36.8 l 8.2 -8.3 -23.4 -0.3 -23.3 -0.3 -8.5 4.5 c -38.0 19.8 -82.6 13.2 -112.6 -16.8 -9.4 -9.4 -18.9 -24.0 -21.8 -33.4 l -0.7 -2.2 53.0 -0.0 53.1 -0.0 8.0 -16.0 8.0 -16.0 -64.1 -0.0 -64.2 -0.0 0.7 -6.1 c 0.3 -3.4 0.6 -7.0 0.6 -8.0 0.0 -1.8 2.3 -1.9 63.5 -1.9 l 63.5 -0.0 8.0 -16.0 8.0 -16.0 -65.5 -0.0 -65.6 -0.0 3.9 -5.8 c 9.7 -14.1 22.0 -24.7 37.6 -32.2 28.1 -13.5 58.8 -13.0 86.5 1.6 l 8.3 4.4 22.9 -0.0 c 12.6 -0.0 22.9 -0.4 22.9 -0.9 0.0 -1.7 -20.8 -20.8 -27.5 -25.3 -13.9 -9.2 -29.7 -15.7 -46.5 -19.4 -10.3 -2.2 -34.2 -2.7 -45.0 -0.9 z"/>
 </svg>
