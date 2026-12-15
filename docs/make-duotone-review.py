@@ -58,14 +58,14 @@ def _mix(a, b, t):
         f"{round(x + (y - x) * t):02x}" for x, y in zip(ca, cb))
 
 
-# GUI scope: popular-app additions batch 4 (12 new duotones +
-# ungoogled-chromium alias preview). Remove this filter to restore
-# the full registry list.
+# GUI scope: popular-app additions batch 5 (10 apps). Remove this
+# filter to restore the full registry list.
 NEW_ICONS = frozenset({
-    'com.github.fabiocolacio.marker', 'io.github.cloose.CuteMarkEd', 'veracrypt', 'io.github.brunoherbelin.Vimix', 'org.asamk.SignalCli',
-    'dev.geopjr.Calligraphy', 'com.fanuriotimetracking.fanurio', 'io.github.moonlight_mod.moonlight-installer', 'com.popcornfx.PopcornFXEditor', 'net.darkradiant.DarkRadiant',
-    'org.kde.calligraplan', 'org.kde.calligraplanwork', 'io.github.ungoogled_software.ungoogled_chromium'
+    'org.kde.CrowTranslate', 'org.kde.kontrast', 'org.kde.lokalize', 'org.kde.juk', 'com.pikatorrent.PikaTorrent',
+    'io.github.hihebark.QuranReader', 'net.sourceforge.lgames.LMarbles', 'art.darkly.Darkly', 'io.github.brunoanc.eternalmodmanager', 'org.scratchmark.Scratchmark'
 })
+
+
 def load_palette():
     """Current Matugen palette (for GUI colors), with sane fallbacks."""
     css_path = pathlib.Path.home() / ".config/matugen/matugen-colors.css"
