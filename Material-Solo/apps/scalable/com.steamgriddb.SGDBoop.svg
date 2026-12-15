@@ -1,6 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128"><g transform="translate(64 64) scale(0.989518) translate(-68.25 -59.625)"><g transform="translate(8 0)"><g transform="translate(0.000000,120.000000) scale(0.100000,-0.100000)"><path d="M440 1177 c-256 -76 -431 -302 -433 -562 -2 -107 13 -175 59 -270 76
--161 230 -285 404 -326 77 -18 213 -16 285 5 153 45 304 163 372 291 66 126
-73 173 73 527 0 305 -1 319 -20 338 -19 19 -33 20 -342 19 -304 0 -327 -1
--398 -22z m662 -840 c-31 -52 -152 -158 -217 -188 -217 -102 -463 -60 -630
-106 -170 171 -209 420 -101 640 34 69 117 163 181 205 l30 20 377 -377 377
--377 -17 -29z" fill="#ffb5a0"/></g></g></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 512 512" style="color:#ffb5a0">
+ <defs>
+  <style id="current-color-scheme" type="text/css">
+   .ColorScheme-Text { color:#ffb5a0; } .ColorScheme-Highlight { color:#ffb5a0; } .ColorScheme-NeutralText { color:#ffb5a0; } .ColorScheme-PositiveText { color:#ffb5a0; } .ColorScheme-NegativeText { color:#ffb5a0; }
+  </style>
+ </defs>
+ <path style="fill:currentColor" class="ColorScheme-Text" d="M 233.0 33.1 c -52.2 5.4 -101.2 29.4 -138.1 67.6 -30.2 31.3 -49.8 68.6 -58.3 111.0 -20.2 99.9 29.1 200.1 120.9 245.3 75.3 37.2 164.6 28.8 232.9 -21.8 13.0 -9.6 35.2 -31.8 44.8 -44.8 24.8 -33.5 40.0 -72.6 43.8 -112.9 1.5 -16.4 1.4 -223.5 -0.2 -228.7 -0.6 -2.2 -3.1 -6.2 -5.5 -8.8 -7.7 -8.6 0.9 -8.0 -122.7 -7.9 -60.0 0.1 -112.9 0.6 -117.6 1.0 z"/>
+</svg>

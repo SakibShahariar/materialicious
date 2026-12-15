@@ -1,12 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 128 128" style="color:#ffb5a0">
- <g transform="translate(64 64) scale(4.92308) translate(-15.98438 -15.98438)" style="color:#ffb5a0">
-
-    <style type="text/css" id="current-color-scheme">
-      .ColorScheme-Text {
-        color:#ffb5a0;
-      }
-      </style>
-    <g id="akonadi" transform="translate(-22,0)">
-    <path id="path12" class="ColorScheme-Text" d="M 38 4 A 12 3 0 0 0 26 7 L 26 25 A 12 3 0 0 0 38 28 A 12 3 0 0 0 50 25 L 50 19 L 50 13 L 50 7 A 12 3 0 0 0 38 4 z M 38 5 A 11 2 0 0 1 49 7 A 11 2 0 0 1 38 9 A 11 2 0 0 1 27 7 A 11 2 0 0 1 38 5 z M 49 8.1914062 L 49 13 A 11 2 0 0 1 38 15 A 11 2 0 0 1 27 13 L 27 8.1953125 A 12 3 0 0 0 38 10 A 12 3 0 0 0 49 8.1914062 z M 49 14.191406 L 49 19 A 11 2 0 0 1 38 21 A 11 2 0 0 1 27 19 L 27 14.195312 A 12 3 0 0 0 38 16 A 12 3 0 0 0 49 14.191406 z M 49 20.191406 L 49 25 A 11 2 0 0 1 38 27 A 11 2 0 0 1 27 25 L 27 20.195312 A 12 3 0 0 0 38 22 A 12 3 0 0 0 49 20.191406 z " style="fill:currentColor;fill-opacity:1;stroke:none"/>
-  </g>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 512 512" style="color:#ffb5a0">
+ <defs>
+  <style id="current-color-scheme" type="text/css">
+   .ColorScheme-Text { color:#ffb5a0; } .ColorScheme-Highlight { color:#ffb5a0; } .ColorScheme-NeutralText { color:#ffb5a0; } .ColorScheme-PositiveText { color:#ffb5a0; } .ColorScheme-NegativeText { color:#ffb5a0; }
+  </style>
+ </defs>
+ <path style="fill:currentColor" class="ColorScheme-Text" d="M 142.3 61.8 c -58.9 39.7 -94.2 99.2 -101.4 170.6 -1.1 10.7 -1.2 11.2 -5.3 16.5 -8.6 11.4 -8.7 12.0 -6.5 33.7 7.0 70.5 46.7 134.0 107.5 171.6 66.0 40.8 149.0 44.9 219.0 10.8 64.5 -31.4 110.3 -90.9 124.3 -161.5 2.3 -11.6 4.4 -33.0 3.9 -39.4 l -0.3 -4.3 -11.0 -4.2 c -6.0 -2.2 -11.6 -4.5 -12.2 -4.9 -0.7 -0.5 -1.3 -2.7 -1.3 -5.0 0.0 -6.5 -2.7 -22.0 -6.1 -34.7 -18.6 -70.2 -75.5 -126.7 -145.4 -144.4 -19.3 -4.9 -28.6 -6.0 -51.0 -6.0 -21.4 -0.0 -29.2 0.7 -45.8 4.6 l -8.9 2.0 -7.8 -3.6 c -11.2 -5.1 -21.1 -7.6 -32.0 -8.2 l -9.5 -0.5 -10.2 6.9 z"/>
+</svg>
