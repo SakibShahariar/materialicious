@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
 <!-- Rebuilt from official TLP-UI icon proportions: laptop frame/base joined, screen interior, battery outline with nub, charge segments and bolt. Fills separate tones for duotone ramp. -->
-<rect x="20" y="30" width="88" height="66" fill="#83454e"/>
-<rect x="27" y="37" width="74" height="52" fill="#ca838c"/>
-<polygon points="8,96 120,96 108,110 20,110" fill="#83454e"/>
-<rect x="36" y="52" width="56" height="26" fill="none" stroke="#83454e" stroke-width="4"/>
-<rect x="94" y="60" width="5" height="10" fill="#83454e"/>
-<rect x="41" y="56" width="12" height="18" fill="#83454e"/>
-<rect x="55" y="56" width="10" height="18" fill="#9a5962"/>
-<rect x="67" y="56" width="12" height="18" fill="#b06c76"/>
-<polygon points="66,44 54,66 63,66 56,86 78,60 68,60 76,44" fill="#efa3ad"/>
+<rect x="20" y="30" width="88" height="66" fill="#795146"/>
+<rect x="27" y="37" width="74" height="52" fill="#c39386"/>
+<polygon points="8,96 120,96 108,110 20,110" fill="#795146"/>
+<rect x="36" y="52" width="56" height="26" fill="none" stroke="#795146" stroke-width="4"/>
+<rect x="94" y="60" width="5" height="10" fill="#795146"/>
+<rect x="41" y="56" width="12" height="18" fill="#795146"/>
+<rect x="55" y="56" width="10" height="18" fill="#91665b"/>
+<rect x="67" y="56" width="12" height="18" fill="#a87b6f"/>
+<polygon points="66,44 54,66 63,66 56,86 78,60 68,60 76,44" fill="#ebb6a7"/>
 </svg>
