@@ -1,1 +1,7 @@
-desktop.svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96">
+  <path d="M10 16a10 10 0 0 1 10-10h25c3.6 0 6.2 1.4 8.4 3.8L59.6 16H100a10 10 0 0 1 10 10v56a10 10 0 0 1-10 10H20a10 10 0 0 1-10-10Z" fill="#221300"/>
+  <rect x="21.6" y="17.3" width="50.4" height="49.9" rx="5" fill="#7b4f17"/>
+  <rect x="48" y="21.1" width="50.4" height="49.9" rx="5" fill="#966c39"/>
+  <rect x="10" y="29.8" width="100" height="62.2" rx="10.2" fill="#693c00"/>
+  <g transform="translate(0 0)" fill="#ffdcbd" fill-rule="evenodd"><path d="M48 43h24v12H48zm8 12h8v3h-8zM45 58h30v2H45z"/></g>
+</svg>

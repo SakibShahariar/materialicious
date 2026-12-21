@@ -1,18 +1,7 @@
-<svg width="64" height="64" version="1.1" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
- <defs>
-  <style id="current-color-scheme" type="text/css">.ColorScheme-Text {
-        color:#333333;
-      }
-      .ColorScheme-Background{
-        color:#5e1700;
-      }
-      .ColorScheme-Highlight {
-        color:#ffb5a0;
-      }</style>
- </defs>
- <g transform="scale(3.7796)">
-  <path class="ColorScheme-Highlight" transform="scale(.26458)" d="m27.002 8.9844-14 0.00391c-1.1097 0-1.4926 1.0128-2.002 1.998v0.01367h-1c-2.216 0-4 1.784-4 4v5c-2.216 0-4 1.784-4 4v28c0 2.216 1.784 4 4 4h52c2.216 0 4-1.784 4-4v-32c0-2.216-1.784-4-4-4v-1c0-2.216-1.784-4-4-4h-16.859c-0.04729-0.0032-0.09249-0.01387-0.14062-0.01367h-7.9961c-0.58584-0.94113-0.8907-2.002-2.002-2.002z" fill="currentColor"/>
-  <path class="ColorScheme-Background" transform="scale(.26458)" d="M6 16H58V24H6Z" fill="currentColor"/>
- </g>
-<path class="ColorScheme-Background" d="m32.196 27a9 9 0 1 0 0 17.996 9 9 0 0 0 0-17.996zm-2.2532 4.4979 6.7511 4.5021-6.7511 4.4979z" fill="currentColor"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 96">
+  <path d="M10 16a10 10 0 0 1 10-10h25c3.6 0 6.2 1.4 8.4 3.8L59.6 16H100a10 10 0 0 1 10 10v56a10 10 0 0 1-10 10H20a10 10 0 0 1-10-10Z" fill="#221300"/>
+  <rect x="21.6" y="17.3" width="50.4" height="49.9" rx="5" fill="#7b4f17"/>
+  <rect x="48" y="21.1" width="50.4" height="49.9" rx="5" fill="#966c39"/>
+  <rect x="10" y="29.8" width="100" height="62.2" rx="10.2" fill="#693c00"/>
+  <g transform="translate(0 0)" fill="#ffdcbd" fill-rule="evenodd"><path d="M49 42h22v16H49zm9 4v8l7-4z"/></g>
 </svg>

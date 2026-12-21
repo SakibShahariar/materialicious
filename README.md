@@ -16,8 +16,9 @@ A monochrome icon theme family for Linux desktops, with two Matugen-aware color 
 
 - **Material-Solo** — flat icons with a single baked-in accent color. It does not automatically change when Matugen updates.
 - **Material-Grad** — duotone icons mapped from dark to accent colors. The included Matugen hook recolors this variant when the palette changes.
+- **Material-Folder** — Material 3 Expressive layered folders with Material Symbols file icons, generated from a Material You palette. Its folder icons are also used by Solo and Grad; see [tools/material-folder](tools/material-folder).
 
-Both themes combine a monochrome icon set with Tela-inspired folder shapes and additional application glyphs. Application artwork is derived from upstream icons; see [Sources](#sources).
+The themes combine a monochrome icon set with Material folder shapes and additional application glyphs. Application artwork is derived from upstream icons; see [Sources](#sources).
 
 ## Preview
 
@@ -41,9 +42,9 @@ Clone or download this repository, then run:
 gsettings set org.gnome.desktop.interface icon-theme Material-Grad
 ```
 
-Choose `Material-Solo` instead if you prefer the static flat style. The installer links the themes into `~/.icons`.
+Choose `Material-Solo` instead if you prefer the static flat style, or `Material-Folder` for the Material 3 Expressive folder set. The installer links the themes into `~/.icons`.
 
-For Matugen integration and dependency setup, follow [SETUP.md](SETUP.md). Only Material-Grad is recolored by the provided hook.
+For Matugen integration and dependency setup, follow [SETUP.md](SETUP.md). Only Material-Grad is recolored by the provided hook; regenerate `Material-Folder` from the palette with [tools/material-folder](tools/material-folder).
 
 ## Recolor and add icons
 

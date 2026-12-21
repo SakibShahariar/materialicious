@@ -23,5 +23,6 @@ install_theme() {
 
 install_theme Material-Solo
 install_theme Material-Grad
+install_theme Material-Folder
 
 echo "set icon theme with: gsettings set org.gnome.desktop.interface icon-theme Material-Solo"

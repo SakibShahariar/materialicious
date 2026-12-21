@@ -1,0 +1,22 @@
+[Icon Theme]
+Name=Material Folder
+Comment=Material 3 Expressive folder and file icons generated from the Material You palette
+Inherits=Material-Grad,Adwaita,hicolor
+Example=folder
+FollowsColorScheme=false
+
+Directories=places/scalable,mimetypes/scalable
+
+[places/scalable]
+Size=128
+Type=Scalable
+MinSize=16
+MaxSize=512
+Context=Places
+
+[mimetypes/scalable]
+Size=128
+Type=Scalable
+MinSize=16
+MaxSize=512
+Context=MimeTypes
