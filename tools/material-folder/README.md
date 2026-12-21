@@ -1,7 +1,8 @@
-# Material-Folder generator
+# Folder and file icon generator
 
-Generates the `Material-Folder` icon theme from a Material You / Matugen
-palette. Folder art is recreated from the Quickshell file manager in
+Generates the baked folder and file/mimetype icons used by `Material-Solo`
+and `Material-Grad` from a Material You / Matugen palette. Folder art is
+recreated from the Quickshell file manager in
 [illogical-impulse](https://github.com/end-4/dots-hyprland) (`FolderArt.qml`):
 a layered back silhouette, peeking paper sheets, a rounded front flap and a
 glyph. File icons mirror that file manager's `KIND_MAP` (Material Symbol +
@@ -15,14 +16,18 @@ hue per file kind).
 
 ## Usage
 
-```sh
-# standalone theme for the current desktop palette
-python3 generate.py --out ~/.local/share/icons/Material-Folder
+`regenerate-from-matugen.sh` is the supported entry point: it derives the
+palette JSON from the current matugen CSS, generates into a temporary
+directory and copies the results into the `Material-Solo`/`Material-Grad`
+slots. `grad_icon.sh` calls it after every recolor.
 
-# theme bundled in this repo, covering every folder name in Solo/Grad
-python3 generate.py --out ./Material-Folder \
-    --source ./Material-Solo --source ./Material-Grad \
-    --inherit "Material-Grad,Adwaita,hicolor"
+```sh
+# update the baked folder/file icons in Solo and Grad
+./regenerate-from-matugen.sh
+
+# or generate into a directory yourself (nothing is installed as a theme)
+python3 generate.py --out /tmp/icon-build \
+    --source ./Material-Solo --source ./Material-Grad
 ```
 
 Useful flags:
@@ -49,4 +54,7 @@ python3 -m venv /tmp/ftenv && /tmp/ftenv/bin/pip install fonttools
 `extract_symbols.py` reads the icon names from
 `~/.config/quickshell/ii/apps/filemanager/FileManagerFormat.js` and the
 codepoints from `~/.config/quickshell/ii/assets/data/material_symbols.json`,
-so it needs an illogical-impulse checkout.
+so it needs an illogical-impulse checkout. Alternatively, fetch the
+variable font from Google Fonts and extract by glyph name (as done for
+`dataset`, `lock`, `memory`, `mail` and `link`): the outlines match the
+ii-extracted ones at the same `FILL=1, wght=400, opsz=24` instance.

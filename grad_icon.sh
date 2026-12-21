@@ -3027,6 +3027,17 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
     done
 fi
 
+# ── 6b. Regenerate baked folder/file icons from the current palette ─────────
+# The folder/file icons in Solo/Grad are baked hex SVGs with no ColorScheme
+# classes, so the sweeps above cannot recolor them. Regenerate them from the
+# same matugen palette instead.
+if [[ -f "$repo/tools/material-folder/regenerate-from-matugen.sh" ]]; then
+    if ! bash "$repo/tools/material-folder/regenerate-from-matugen.sh" "$repo"; then
+        echo "grad_icon: folder icon regeneration failed; state was not updated" >&2
+        exit 1
+    fi
+fi
+
 # ── 7. Rebuild icon cache, then atomically record successful state ───────────
 if ! gtk-update-icon-cache -f -t "$mono_theme"; then
     echo "grad_icon: failed to rebuild icon cache; state was not updated" >&2

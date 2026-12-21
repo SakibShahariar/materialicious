@@ -1,19 +1,18 @@
 #!/usr/bin/env python3
-"""Generate the Material-Folder icon theme from a Material You palette.
+"""Generate baked folder and file/mimetype icons from a Material You palette.
 
 Folder art is recreated from ii's Quickshell file manager (FolderArt.qml):
 layered back silhouette + peeking paper sheets + front flap + glyph. File
 icons mirror its KIND_MAP (Material Symbol + hue per file kind), with glyph
 outlines extracted from the Material Symbols Rounded font.
 
-Examples:
-    # standalone system theme
-    python3 generate.py --out ~/.local/share/icons/Material-Folder
+The output is normally temporary: regenerate-from-matugen.sh copies the
+generated icons into the Material-Solo/Material-Grad themes.
 
-    # theme bundled in a repo, covering its existing folder names
-    python3 generate.py --out ./Material-Folder \
-        --source ./Material-Solo --source ./Material-Grad \
-        --inherit "Material-Grad,Adwaita,hicolor"
+Examples:
+    # build into a scratch directory, covering Solo/Grad folder names
+    python3 generate.py --out /tmp/icon-build \
+        --source ./Material-Solo --source ./Material-Grad
 """
 import argparse
 import colorsys
@@ -21,7 +20,7 @@ import json
 import os
 import shutil
 
-DEFAULT_OUT = os.path.expanduser("~/.local/share/icons/Material-Folder")
+DEFAULT_OUT = os.path.expanduser("~/.cache/material-folder")
 DEFAULT_COLORS = os.path.expanduser(
     "~/.local/state/quickshell/user/generated/colors.json")
 DEFAULT_SOURCES = ["/usr/share/icons/Qogir-Dark"]
@@ -48,6 +47,19 @@ def with_hue(src, target):
     tr, tg, tb = [v / 255 for v in rgb(target)]
     th, _tl, _ts = colorsys.rgb_to_hls(tr, tg, tb)
     return hx(tuple(v * 255 for v in colorsys.hls_to_rgb(th, l, s)))
+
+
+def lift_lightness(color, min_l):
+    """Raise HSL lightness to at least min_l, preserving hue/saturation.
+
+    Dark-mode palettes otherwise push the folder back layer near-black,
+    where it disappears against dark file-manager backgrounds.
+    """
+    r, g, b = [v / 255 for v in rgb(color)]
+    h, l, s = colorsys.rgb_to_hls(r, g, b)
+    if l >= min_l:
+        return color
+    return hx(tuple(v * 255 for v in colorsys.hls_to_rgb(h, min_l, s)))
 
 
 def parse_args():
@@ -85,9 +97,9 @@ def main():
         return {
             "front": front,
             "icon": icon,
-            "back": mix(front, "#000000", 0.68),
-            "paper1": mix(icon, front, 0.88),
-            "paper2": mix(icon, front, 0.70),
+            "back": lift_lightness(mix(front, "#000000", 0.68), 0.16),
+            "paper1": mix(icon, front, 0.60),
+            "paper2": mix(icon, front, 0.40),
         }
 
     hues = {
@@ -101,9 +113,10 @@ def main():
             "front": with_hue(c["primary_container"], base),
             "icon": with_hue(c["on_primary_container"], base),
         }
-        hues[name]["back"] = mix(hues[name]["front"], "#000000", 0.68)
-        hues[name]["paper1"] = mix(hues[name]["icon"], hues[name]["front"], 0.88)
-        hues[name]["paper2"] = mix(hues[name]["icon"], hues[name]["front"], 0.70)
+        hues[name]["back"] = lift_lightness(
+            mix(hues[name]["front"], "#000000", 0.68), 0.16)
+        hues[name]["paper1"] = mix(hues[name]["icon"], hues[name]["front"], 0.60)
+        hues[name]["paper2"] = mix(hues[name]["icon"], hues[name]["front"], 0.40)
 
     BACK = ("M10 16a10 10 0 0 1 10-10h25c3.6 0 6.2 1.4 8.4 3.8L59.6 16H100"
             "a10 10 0 0 1 10 10v56a10 10 0 0 1-10 10H20a10 10 0 0 1-10-10Z")
@@ -243,6 +256,11 @@ def main():
             "calendar": "event", "contact": "contact_page", "database": "database",
             "log": "receipt_long", "key": "key", "subtitle": "closed_caption",
             "vector": "draw", "rom": "videogame_asset",
+            "data": "dataset", "encrypted": "lock", "firmware": "memory",
+            "mail": "mail", "script": "terminal", "android": "android",
+            "executable": "install_desktop", "science": "science",
+            "finance": "account_balance", "language": "language",
+            "link": "link",
         }
         KIND_HUE = {
             "folder": "primary", "image": "tertiary", "video": "violet",
@@ -254,6 +272,10 @@ def main():
             "contact": "blue", "database": "tertiary", "log": "secondary",
             "key": "violet", "subtitle": "amber", "vector": "violet",
             "rom": "violet",
+            "data": "secondary", "encrypted": "violet",
+            "firmware": "secondary", "mail": "blue", "script": "secondary",
+            "android": "blue", "executable": "primary", "science": "tertiary",
+            "finance": "primary", "language": "secondary", "link": "tertiary",
         }
 
         file_kinds = {
@@ -285,6 +307,85 @@ def main():
             "inode-x-generic": "text",
             "application-x-sqlite3": "database",
             "application-x-cd-image": "iso",
+            # Full mime coverage (all regular icons in Solo/Grad sets).
+            "application-vnd.nintendo.snes.rom": "rom",
+            "application-x-atari-2600-rom": "rom",
+            "application-x-atari-lynx-rom": "rom",
+            "application-x-gameboy-color-rom": "rom",
+            "application-x-gamecube-rom": "rom",
+            "application-x-nintendo-ds-rom": "rom",
+            "application-msonenote": "doc", "libreoffice-text": "doc",
+            "application-x-lyx": "doc", "application-vnd.ms-infopath": "doc",
+            "x-office-document-template": "doc", "viewps": "doc",
+            "application-x-gzpostscript": "doc", "text-xmcd": "doc",
+            "application-x-quattropro": "sheet",
+            "application-vnd.oasis.opendocument.formula-template": "sheet",
+            "application-vnd.oasis.opendocument.presentation": "slides",
+            "application-vnd.afdesigner": "design",
+            "application-vnd.scribus": "design",
+            "application-x-designer": "design",
+            "application-x-fusioncomp": "design", "application-xmind": "design",
+            "application-x-theme": "design", "application-x-plasma": "design",
+            "application-x-blender": "model", "application-x-godot-scene": "model",
+            "application-dxf": "vector",
+            "application-vnd.oasis.opendocument.drawing": "vector",
+            "text-csharp": "code", "text-x-go": "code",
+            "text-x-haskell": "code", "text-x-kotlin": "code",
+            "text-x-lua": "code", "text-x-objcsrc": "code",
+            "text-x-octave": "code", "text-x-pascal": "code",
+            "text-x-php": "code", "text-x-rust": "code", "text-x-scala": "code",
+            "text-x-R": "code", "text-x-arduino": "code",
+            "text-x-c++hdr": "code", "text-x-chdr": "code", "text-x-sass": "code",
+            "application-x-awk": "code", "application-x-perl": "code",
+            "application-x-ruby": "code", "text-dockerfile": "code",
+            "text-x-makefile": "code", "text-x-pkgbuild": "code",
+            "application-x-cmakecache": "code", "gnome-mime-text-css": "code",
+            "text-sgml": "code", "text-x-opml+xml": "code",
+            "text-json": "code", "javascript": "code", "text-x-python3": "code",
+            "application-x-codelite-project": "code",
+            "text-x-copying": "text", "text-x-readme": "text",
+            "text-x-bak": "text", "authors": "text",
+            "text-x-generic-template": "text", "application-x-webarchive": "text",
+            "text-x-log": "log", "text-vnd.kde.kcrash-report": "log",
+            "text-x-markdown": "markdown",
+            "application-x-kexiproject-sqlite3": "database",
+            "application-x-mobipocket-ebook": "ebook",
+            "application-vnd.comicbook+zip": "ebook",
+            "text-calendar": "calendar",
+            "x-office-address-book": "contact", "x-office-addressbook": "contact",
+            "application-pgp": "key", "application-x-x509-ca-cert": "key",
+            "application-x-openvpn-profile": "key", "application-pkcs10": "key",
+            "application-pgp-encrypted": "encrypted",
+            "audio-prs.sid": "audio", "audio-x-mpegurl": "audio",
+            "audio-x-vorbis+ogg": "audio", "x-media-podcast": "audio",
+            "application-vnd.recordare.musicxml+xml": "audio",
+            "application-x-audacity-project": "audio",
+            "application-bitwig-preset": "audio",
+            "application-bitwig-project-folder": "audio",
+            "org.rncbc.qpwgraph.application-x-qpwgraph-patchbay": "audio",
+            "application-x-shockwave-flash": "video",
+            "image-x-adobe-dng": "image",
+            "application-mac-binhex40": "archive",
+            "application-x-bittorrent": "archive",
+            "x-package-repository": "archive",
+            "fonts-package": "font",
+            "application-vnd.appimage": "app",
+            "application-x-ms-shortcut": "app", "application-x-xpinstall": "app",
+            "application-x-apkg": "android",
+            "application-x-msdownload": "executable",
+            "application-x-executable-script": "script",
+            "text-x-install": "script",
+            "application-x-jaspstats-jasp": "science",
+            "application-x-labplot2": "science",
+            "application-x-kcachegrind": "science", "viewbib": "science",
+            "application-x-kmymoney": "finance",
+            "application-octet-stream": "data", "application-rdata": "data",
+            "application-x-rdata": "data", "binary": "data", "none": "data",
+            "application-x-marble": "data",
+            "application-x-firmware": "firmware",
+            "application-msoutlook": "mail", "message-x-gnu-rmail": "mail",
+            "text-x-po": "language", "text-vnd.trolltech.linguist": "language",
+            "inode-directory": "folder", "inode-symlink": "link",
         }
 
         def file_svg(p, kind):
