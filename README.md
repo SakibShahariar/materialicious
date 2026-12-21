@@ -16,7 +16,8 @@ A monochrome icon theme family for Linux desktops, with two Matugen-aware color 
 
 - **Material-Solo** — flat icons with a single baked-in accent color. It does not automatically change when Matugen updates.
 - **Material-Grad** — duotone icons mapped from dark to accent colors. The included Matugen hook recolors this variant when the palette changes.
-- **Material-Folder** — Material 3 Expressive layered folders with Material Symbols file icons, generated from a Material You palette. Its folder icons are also used by Solo and Grad; see [tools/material-folder](tools/material-folder).
+
+Both themes use Material 3 Expressive layered folders with Material Symbols file icons, generated from a Material You palette by [tools/material-folder](tools/material-folder).
 
 The themes combine a monochrome icon set with Material folder shapes and additional application glyphs. Application artwork is derived from upstream icons; see [Sources](#sources).
 
@@ -42,9 +43,9 @@ Clone or download this repository, then run:
 gsettings set org.gnome.desktop.interface icon-theme Material-Grad
 ```
 
-Choose `Material-Solo` instead if you prefer the static flat style, or `Material-Folder` for the Material 3 Expressive folder set. The installer links the themes into `~/.icons`.
+Choose `Material-Solo` instead if you prefer the static flat style. The installer links the themes into `~/.icons`.
 
-For Matugen integration and dependency setup, follow [SETUP.md](SETUP.md). Only Material-Grad is recolored by the provided hook; regenerate `Material-Folder` from the palette with [tools/material-folder](tools/material-folder).
+For Matugen integration and dependency setup, follow [SETUP.md](SETUP.md). Only Material-Grad is recolored by the provided hook; regenerate the baked folder/file icons in both themes from the palette with [tools/material-folder](tools/material-folder).
 
 ## Recolor and add icons
 
@@ -89,6 +90,8 @@ Materialicious incorporates or derives artwork from these projects:
 - [Yet Another Monochrome Icon Set (YAMIS)](https://bitbucket.org/dirn-typo/yet-another-monochrome-icon-set) — by dirn, loosely based on Orion by Storm Rosenaa.
 - [Tela](https://github.com/vinceliuice/Tela-icon-theme) — folder shapes and source glyphs.
 - [Papirus](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) — selected application and fallback glyphs.
+- [illogical-impulse](https://github.com/end-4/dots-hyprland) — layered folder art (`FolderArt.qml`) and file-manager `KIND_MAP` file-kind mapping.
+- [Material Symbols](https://fonts.google.com/icons) — Rounded glyph outlines used by the folder and file icons.
 - [GNOME Adwaita / hicolor](https://gitlab.gnome.org/GNOME/adwaita-icon-theme) — selected system glyphs.
 - [Bibata](https://github.com/ful1e5/Bibata_Cursor) — reference for the sibling cursor themes’ Matugen-accent workflow.
 - Application icons from Flathub and their respective upstream projects.
