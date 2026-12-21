@@ -2,29 +2,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
   <defs>
     <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="116" y2="0">
-      <stop offset="0" stop-color="#ba705b"/><stop offset="0.1" stop-color="#c87e69"/><stop offset="0.22" stop-color="#bd735e"/>
-      <stop offset="0.78" stop-color="#bd735e"/><stop offset="0.9" stop-color="#c87e69"/><stop offset="1" stop-color="#ba705b"/>
+      <stop offset="0" stop-color="#bb639d"/><stop offset="0.1" stop-color="#c973aa"/><stop offset="0.22" stop-color="#be669f"/>
+      <stop offset="0.78" stop-color="#be669f"/><stop offset="0.9" stop-color="#c973aa"/><stop offset="1" stop-color="#bb639d"/>
     </linearGradient>
     <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0" y1="12" x2="0" y2="112">
-      <stop offset="0" stop-color="#c27863"/><stop offset="0.6" stop-color="#c97f6a"/><stop offset="1" stop-color="#c87e69"/>
+      <stop offset="0" stop-color="#c36ca4"/><stop offset="0.6" stop-color="#ca74ab"/><stop offset="1" stop-color="#c972aa"/>
     </linearGradient>
     <radialGradient id="sun" cx="0.4" cy="0.35" r="0.7">
-      <stop offset="0" stop-color="#873d28"/><stop offset="0.5" stop-color="#7a301b"/><stop offset="1" stop-color="#7a301b"/>
+      <stop offset="0" stop-color="#892c6e"/><stop offset="0.5" stop-color="#7c1e62"/><stop offset="1" stop-color="#7b1d61"/>
     </radialGradient>
     <linearGradient id="cloud" gradientUnits="userSpaceOnUse" x1="0" y1="96" x2="0" y2="52">
-      <stop offset="0" stop-color="#e19782"/><stop offset="0.45" stop-color="#e49a85"/><stop offset="0.9" stop-color="#eba18c"/>
+      <stop offset="0" stop-color="#e18dc0"/><stop offset="0.45" stop-color="#e490c3"/><stop offset="0.9" stop-color="#eb98c9"/>
     </linearGradient>
     <clipPath id="faceClip"><rect x="12" y="12" width="104" height="100" rx="24"/></clipPath>
     <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="71" cy="60" r="52">
-      <stop offset="0" stop-color="#863c27" stop-opacity="0.6"/><stop offset="0.45" stop-color="#863c27" stop-opacity="0.28"/>
-      <stop offset="0.75" stop-color="#863c27" stop-opacity="0.08"/><stop offset="1" stop-color="#863c27" stop-opacity="0"/>
+      <stop offset="0" stop-color="#882a6d" stop-opacity="0.6"/><stop offset="0.45" stop-color="#882a6d" stop-opacity="0.28"/>
+      <stop offset="0.75" stop-color="#882a6d" stop-opacity="0.08"/><stop offset="1" stop-color="#882a6d" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#edge)"/>
   <rect x="12" y="12" width="104" height="100" rx="24" fill="url(#face)"/>
-  <rect x="12.75" y="12.75" width="102.5" height="98.5" rx="23.25" fill="none" stroke="#eba18c" stroke-opacity="0.22" stroke-width="1.5"/>
+  <rect x="12.75" y="12.75" width="102.5" height="98.5" rx="23.25" fill="none" stroke="#eb98c9" stroke-opacity="0.22" stroke-width="1.5"/>
   
-  <g stroke="#772d18" stroke-width="4.5" stroke-linecap="round">
+  <g stroke="#791b5f" stroke-width="4.5" stroke-linecap="round">
     <line x1="71.00" y1="33.00" x2="71.00" y2="26.50"/>
     <line x1="86.87" y1="38.16" x2="90.69" y2="32.90"/>
     <line x1="96.68" y1="51.66" x2="102.86" y2="49.65"/>

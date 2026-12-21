@@ -1,40 +1,40 @@
 <svg width="48" xmlns="http://www.w3.org/2000/svg" height="48" xmlns:xlink="http://www.w3.org/1999/xlink">
  <defs>
   <linearGradient id="a" y1="543.8" y2="503.8" x2="0" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#e19782"/>
-   <stop offset="1" stop-color="#d88e79"/>
+   <stop stop-color="#e18dc0"/>
+   <stop offset="1" stop-color="#d883b8"/>
   </linearGradient>
   <linearGradient id="b" y1="24" x1="8" y2="8" x2="24" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#d48a75"/>
-   <stop offset=".312" stop-color="#d18772"/>
-   <stop offset=".562" stop-color="#ba705b"/>
-   <stop offset=".75" stop-color="#ae644f"/>
-   <stop offset="1" stop-color="#a65c47"/>
+   <stop stop-color="#d47fb4"/>
+   <stop offset=".312" stop-color="#d17cb2"/>
+   <stop offset=".562" stop-color="#bb639c"/>
+   <stop offset=".75" stop-color="#af5692"/>
+   <stop offset="1" stop-color="#a74d8a"/>
   </linearGradient>
   <linearGradient id="c" y1="24" x1="8" y2="8" gradientUnits="userSpaceOnUse" x2="24" gradientTransform="matrix(1 0 0-1 384.57 547.8)">
-   <stop stop-color="#d98f7a"/>
-   <stop offset=".312" stop-color="#d88e79"/>
-   <stop offset=".562" stop-color="#d58b76"/>
-   <stop offset=".75" stop-color="#c87e69"/>
-   <stop offset="1" stop-color="#c87e69"/>
+   <stop stop-color="#d984b9"/>
+   <stop offset=".312" stop-color="#d984b8"/>
+   <stop offset=".562" stop-color="#d681b6"/>
+   <stop offset=".75" stop-color="#c872a9"/>
+   <stop offset="1" stop-color="#c972a9"/>
   </linearGradient>
   <linearGradient id="d" y1="24" x1="8" y2="8" gradientUnits="userSpaceOnUse" x2="24" gradientTransform="matrix(-1 0 0 1 432.57 499.8)">
-   <stop stop-color="#6b210c"/>
-   <stop offset=".312" stop-color="#6c220d"/>
-   <stop offset=".562" stop-color="#792f1a"/>
-   <stop offset=".75" stop-color="#8b412c"/>
-   <stop offset="1" stop-color="#a55b46"/>
+   <stop stop-color="#6d0d54"/>
+   <stop offset=".312" stop-color="#6e0e55"/>
+   <stop offset=".562" stop-color="#7a1c61"/>
+   <stop offset=".75" stop-color="#8d3072"/>
+   <stop offset="1" stop-color="#a64c89"/>
   </linearGradient>
   <linearGradient id="e" y1="24" x1="8" y2="8" gradientUnits="userSpaceOnUse" x2="24" gradientTransform="matrix(-1 0 0-1 432.57 547.8)">
-   <stop stop-color="#6b210c"/>
-   <stop offset=".312" stop-color="#6b210c"/>
-   <stop offset=".562" stop-color="#6b210c"/>
-   <stop offset=".75" stop-color="#7e341f"/>
-   <stop offset="1" stop-color="#a35944"/>
+   <stop stop-color="#6d0d54"/>
+   <stop offset=".312" stop-color="#6d0d54"/>
+   <stop offset=".562" stop-color="#6d0d54"/>
+   <stop offset=".75" stop-color="#7f2165"/>
+   <stop offset="1" stop-color="#a44a87"/>
   </linearGradient>
   <linearGradient id="f" y1="-516.8" y2="-530.8" gradientUnits="userSpaceOnUse" x2="0">
-   <stop stop-color="#d38974"/>
-   <stop offset="1" stop-color="#da907b"/>
+   <stop stop-color="#d37eb3"/>
+   <stop offset="1" stop-color="#db86ba"/>
   </linearGradient>
   <filter width="1.12" x="-.06" y="-.06" height="1.12" color-interpolation-filters="sRGB" id="g">
    <feGaussianBlur stdDeviation=".4"/>
@@ -66,11 +66,11 @@
    <use xlink:href="#y"/>
   </clipPath>
   <linearGradient id="r" y1="525.8" y2="521.8" x2="0" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#7e341f"/>
-   <stop offset="1" stop-color="#6b210c"/>
+   <stop stop-color="#802266"/>
+   <stop offset="1" stop-color="#6d0d54"/>
   </linearGradient>
   <linearGradient id="s" y1="520.8" y2="535.8" x1="401.57" gradientUnits="userSpaceOnUse" x2="416.57">
-   <stop stop-color="#d28873"/>
+   <stop stop-color="#d37db3"/>
    <stop offset="1" stop-opacity="0"/>
   </linearGradient>
   <clipPath id="t">
@@ -110,7 +110,7 @@
   <use opacity=".35" xlink:href="#A" clip-path="url(#p)" transform="matrix(.70711.70711-.70711.70711 490.05-135.49)"/>
   <use opacity=".35" xlink:href="#C" clip-path="url(#n)" transform="matrix(.70711.70711-.70711.70711 490.05-135.49)"/>
   <use opacity=".35" xlink:href="#B" clip-path="url(#k)" transform="matrix(.70711.70711-.70711.70711 490.05-135.49)"/>
-  <path fill="#d48a75" d="m388.58 523.3c-.004.167-.012.332-.012.5 0 11.08 8.92 20 20 20 11.08 0 20-8.92 20-20 0-.168-.008-.333-.012-.5-.265 10.846-9.08 19.5-19.988 19.5-10.912 0-19.724-8.654-19.988-19.5"/>
+  <path fill="#d580b5" d="m388.58 523.3c-.004.167-.012.332-.012.5 0 11.08 8.92 20 20 20 11.08 0 20-8.92 20-20 0-.168-.008-.333-.012-.5-.265 10.846-9.08 19.5-19.988 19.5-10.912 0-19.724-8.654-19.988-19.5"/>
   <path opacity=".2" fill="url(#s)" fill-rule="evenodd" d="m414.57 519.8l-11 9 13.229 13.229c4.439-1.998 8-5.561 10-10z"/>
   <g transform="matrix(.25882.96593-.96593.25882 808.78-6.421)">
    <use opacity=".3" xlink:href="#z" clip-path="url(#t)" transform="translate(384.57 499.8)"/>

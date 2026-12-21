@@ -4,26 +4,26 @@
         <feColorMatrix color-interpolation-filters="sRGB" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
     </filter>
     <linearGradient id="b" gradientTransform="matrix(-1.267103 0 0 -1 154.983902 -178)" gradientUnits="userSpaceOnUse" x1="27.99999" x2="115.999992" y1="-276" y2="-276">
-        <stop offset="0" stop-color="#9f5540"/>
-        <stop offset="0.0314339" stop-color="#e59b86"/>
-        <stop offset="0.0673067" stop-color="#9f5540"/>
-        <stop offset="0.928254" stop-color="#762c17"/>
-        <stop offset="0.964127" stop-color="#e59b86"/>
-        <stop offset="1" stop-color="#9f5540"/>
+        <stop offset="0" stop-color="#a14684"/>
+        <stop offset="0.0314339" stop-color="#e591c4"/>
+        <stop offset="0.0673067" stop-color="#a14684"/>
+        <stop offset="0.928254" stop-color="#78195e"/>
+        <stop offset="0.964127" stop-color="#e591c4"/>
+        <stop offset="1" stop-color="#a14684"/>
     </linearGradient>
     <linearGradient id="c" gradientUnits="userSpaceOnUse" x1="102.39679854476" x2="90.68679376229" y1="40.65591545524" y2="52.36592023771">
-        <stop offset="0" stop-color="#d98f7a"/>
-        <stop offset="0.121575" stop-color="#e59b86"/>
-        <stop offset="0.4" stop-color="#d58b76"/>
-        <stop offset="1" stop-color="#e59b86"/>
+        <stop offset="0" stop-color="#d985b9"/>
+        <stop offset="0.121575" stop-color="#e591c4"/>
+        <stop offset="0.4" stop-color="#d580b5"/>
+        <stop offset="1" stop-color="#e591c4"/>
     </linearGradient>
     <linearGradient id="d" gradientTransform="matrix(0 0.714286 -0.714286 0 182.857178 -151.99999)" gradientUnits="userSpaceOnUse" x1="274.399994" x2="263.199982" y1="110.400047" y2="99.20005">
-        <stop offset="0" stop-color="#6b210c"/>
-        <stop offset="1" stop-color="#6b210c"/>
+        <stop offset="0" stop-color="#6d0d54"/>
+        <stop offset="1" stop-color="#6d0d54"/>
     </linearGradient>
     <linearGradient id="e" gradientUnits="userSpaceOnUse">
-        <stop offset="0" stop-color="#6b210c"/>
-        <stop offset="1" stop-color="#6b210c" stop-opacity="0"/>
+        <stop offset="0" stop-color="#6d0d54"/>
+        <stop offset="1" stop-color="#6d0d54" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="f" cx="54.000061" cy="325.499969" gradientTransform="matrix(1.202366 -0.60131 0.0952381 0.190476 -41.927803 82.470764)" r="42" xlink:href="#e"/>
     <radialGradient id="g" cx="68.969917" cy="409.507965" gradientTransform="matrix(1.202366 -0.60131 0.0952381 0.190476 -41.927803 82.470764)" r="42" xlink:href="#e"/>
@@ -33,27 +33,27 @@
         </g>
     </mask>
     <radialGradient id="i" cx="54.000061" cy="325.499969" gradientTransform="matrix(1.227406 -0.54839 0.21131 0.473214 -73.061226 3.581833)" gradientUnits="userSpaceOnUse" r="42">
-        <stop offset="0" stop-color="#6b210c"/>
-        <stop offset="0.52917" stop-color="#dc927d"/>
-        <stop offset="1" stop-color="#6b210c" stop-opacity="0"/>
+        <stop offset="0" stop-color="#6d0d54"/>
+        <stop offset="0.52917" stop-color="#dd88bc"/>
+        <stop offset="1" stop-color="#6d0d54" stop-opacity="0"/>
     </radialGradient>
     <clipPath id="j">
         <rect height="152" width="192"/>
     </clipPath>
     <radialGradient id="k" cx="52.000004" cy="226.857147" gradientTransform="matrix(-2.6 0.3 -0.115194 -0.998364 213.332535 430.885925)" gradientUnits="userSpaceOnUse" r="20">
-        <stop offset="0" stop-color="#6b210c"/>
-        <stop offset="1" stop-color="#6b210c"/>
+        <stop offset="0" stop-color="#6d0d54"/>
+        <stop offset="1" stop-color="#6d0d54"/>
     </radialGradient>
     <path d="m 111.503906 114 h -95.503906 c -4.417969 0 -8 -3.582031 -8 -8 v -24 c 0 -4.417969 3.582031 -8 8 -8 h 95.503906 c 4.417969 0 8 3.582031 8 8 v 24 c 0 4.417969 -3.582031 8 -8 8 z m 0 0" fill="url(#b)"/>
-    <path d="m 16 28 h 96 c 4.417969 0 8 3.582031 8 8 v 66 c 0 4.417969 -3.582031 8 -8 8 h -96 c -4.417969 0 -8 -3.582031 -8 -8 v -66 c 0 -4.417969 3.582031 -8 8 -8 z m 0 0" fill="#dc927d"/>
+    <path d="m 16 28 h 96 c 4.417969 0 8 3.582031 8 8 v 66 c 0 4.417969 -3.582031 8 -8 8 h -96 c -4.417969 0 -8 -3.582031 -8 -8 v -66 c 0 -4.417969 3.582031 -8 8 -8 z m 0 0" fill="#dd88bc"/>
     <path d="m 87.109375 28.316406 c 1.511719 0 2.738281 1.226563 2.738281 2.738282 v 20.375 c 0 5.597656 4.535156 10.132812 10.132813 10.132812 h 17.476562 c 1.441407 0 2.613281 1.171875 2.613281 2.613281 v -5.554687 l -27.28125 -30.304688 z m 0 0" fill-opacity="0.116545"/>
     <path d="m 87.109375 30.152344 c 1.511719 0 2.738281 1.226562 2.738281 2.738281 v 20.375 c 0 5.59375 4.535156 10.132813 10.132813 10.132813 h 17.476562 c 1.441407 0 2.613281 1.167968 2.613281 2.613281 v -5.554688 l -27.28125 -30.304687 z m 0 0" fill-opacity="0.036839"/>
     <path d="m 86.152344 28 h 0.847656 c 1.515625 0 2.742188 1.226562 2.742188 2.738281 v 17.351563 c 0 5.597656 4.535156 10.132812 10.128906 10.132812 h 17.476562 c 1.445313 0 2.617188 1.171875 2.617188 2.617188 v 0.714844 v -20.351563 c 0 -7.292969 -5.914063 -13.203125 -13.203125 -13.203125 z m 0 0" fill="url(#c)"/>
     <path d="m 90 28 l 30 30 v -22.125 c 0 -4.363281 -3.511719 -7.875 -7.875 -7.875 z m 0 0" fill="url(#d)"/>
-    <path d="m 88 66 h 15.96875 c 4.417969 0 8 3.582031 8 8 s -3.582031 8 -8 8 h -15.96875 c -4.417969 0 -8 -3.582031 -8 -8 s 3.582031 -8 8 -8 z m 0 0" fill="#6b210c"/>
-    <path d="m 103.761719 67.738281 c 3.460937 0 6.261719 2.804688 6.261719 6.261719 s -2.800782 6.261719 -6.261719 6.261719 c -3.457031 0 -6.261719 -2.804688 -6.261719 -6.261719 s 2.804688 -6.261719 6.261719 -6.261719 z m 0 0" fill="#e59b86"/>
-    <path d="m 103.96875 86 h -15.96875 c -4.417969 0 -8 3.582031 -8 8 s 3.582031 8 8 8 h 15.96875 c 4.417969 0 8 -3.582031 8 -8 s -3.582031 -8 -8 -8 z m 0 0" fill="#984e39"/>
-    <path d="m 88.207031 87.738281 c -3.460937 0 -6.265625 2.804688 -6.265625 6.261719 s 2.804688 6.261719 6.265625 6.261719 c 3.457031 0 6.261719 -2.804688 6.261719 -6.261719 s -2.804688 -6.261719 -6.261719 -6.261719 z m 0 0" fill="#e59b86"/>
+    <path d="m 88 66 h 15.96875 c 4.417969 0 8 3.582031 8 8 s -3.582031 8 -8 8 h -15.96875 c -4.417969 0 -8 -3.582031 -8 -8 s 3.582031 -8 8 -8 z m 0 0" fill="#6d0d54"/>
+    <path d="m 103.761719 67.738281 c 3.460937 0 6.261719 2.804688 6.261719 6.261719 s -2.800782 6.261719 -6.261719 6.261719 c -3.457031 0 -6.261719 -2.804688 -6.261719 -6.261719 s 2.804688 -6.261719 6.261719 -6.261719 z m 0 0" fill="#e591c4"/>
+    <path d="m 103.96875 86 h -15.96875 c -4.417969 0 -8 3.582031 -8 8 s 3.582031 8 8 8 h 15.96875 c 4.417969 0 8 -3.582031 8 -8 s -3.582031 -8 -8 -8 z m 0 0" fill="#993d7d"/>
+    <path d="m 88.207031 87.738281 c -3.460937 0 -6.265625 2.804688 -6.265625 6.261719 s 2.804688 6.261719 6.265625 6.261719 c 3.457031 0 6.261719 -2.804688 6.261719 -6.261719 s -2.804688 -6.261719 -6.261719 -6.261719 z m 0 0" fill="#e591c4"/>
     <path d="m 18.5 111 h 83 c 0.277344 0 0.5 0.222656 0.5 0.5 s -0.222656 0.5 -0.5 0.5 h -83 c -0.277344 0 -0.5 -0.222656 -0.5 -0.5 s 0.222656 -0.5 0.5 -0.5 z m 0 0" fill="url(#f)"/>
     <path d="m 26.5 112 h 83 c 0.277344 0 0.5 0.222656 0.5 0.5 s -0.222656 0.5 -0.5 0.5 h -83 c -0.277344 0 -0.5 -0.222656 -0.5 -0.5 s 0.222656 -0.5 0.5 -0.5 z m 0 0" fill="url(#g)"/>
     <g mask="url(#h)">
@@ -63,8 +63,8 @@
     </g>
     <g stroke-linecap="round" stroke-linejoin="round">
         <path d="m 58 220 h -20 c -6.628906 0 -12 5.371094 -12 12 s 5.371094 12 12 12 h 8 c 6.628906 0 12 5.371094 12 12 s -5.371094 12 -12 12 h -20" fill="none" stroke="url(#k)" stroke-width="8" transform="matrix(1 0 0 1 10 -172)"/>
-        <path d="m 68 48 v -14 h -20 c -14.359375 0 -26 11.640625 -26 26 v 4" fill="none" stroke="#6b210c" stroke-width="4"/>
-        <path d="m 73.578125 47.410156 c 0 2.9375 -2.382813 5.320313 -5.320313 5.320313 c -2.941406 0 -5.324218 -2.382813 -5.324218 -5.320313 s 2.382812 -5.320312 5.324218 -5.320312 c 2.9375 0 5.320313 2.382812 5.320313 5.320312 z m 0 0" fill="#6b210c" stroke="#e59b86" stroke-width="2.93708"/>
-        <path d="m 16 60 l 6 6 l 6 -6" fill="none" stroke="#6b210c" stroke-width="4"/>
+        <path d="m 68 48 v -14 h -20 c -14.359375 0 -26 11.640625 -26 26 v 4" fill="none" stroke="#6d0d54" stroke-width="4"/>
+        <path d="m 73.578125 47.410156 c 0 2.9375 -2.382813 5.320313 -5.320313 5.320313 c -2.941406 0 -5.324218 -2.382813 -5.324218 -5.320313 s 2.382812 -5.320312 5.324218 -5.320312 c 2.9375 0 5.320313 2.382812 5.320313 5.320312 z m 0 0" fill="#6d0d54" stroke="#e591c4" stroke-width="2.93708"/>
+        <path d="m 16 60 l 6 6 l 6 -6" fill="none" stroke="#6d0d54" stroke-width="4"/>
     </g>
 </svg>

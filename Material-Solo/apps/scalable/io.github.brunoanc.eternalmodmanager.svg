@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 512 512" style="color:#ffb5a0">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128" height="128" viewBox="0 0 512 512" style="color:#ffaedc">
  <defs>
   <style id="current-color-scheme" type="text/css">
-   .ColorScheme-Text { color:#ffb5a0; } .ColorScheme-Highlight { color:#ffb5a0; } .ColorScheme-NeutralText { color:#ffb5a0; } .ColorScheme-PositiveText { color:#ffb5a0; } .ColorScheme-NegativeText { color:#ffb5a0; }
+   .ColorScheme-Text { color:#ffaedc; } .ColorScheme-Highlight { color:#ffaedc; } .ColorScheme-NeutralText { color:#ffaedc; } .ColorScheme-PositiveText { color:#ffaedc; } .ColorScheme-NegativeText { color:#ffaedc; }
   </style>
  </defs>
  <path style="fill:currentColor" class="ColorScheme-Text" d="M 220.0 16.6 c -0.6 1.4 -1.0 6.1 -1.0 10.4 0.0 7.5 -0.1 7.9 -3.1 10.4 -1.7 1.4 -3.7 2.6 -4.5 2.6 -0.7 -0.0 -2.1 1.1 -3.0 2.5 -2.0 3.0 -1.4 10.0 1.5 17.3 2.9 7.3 3.6 14.1 3.6 34.7 l 0.0 18.9 4.1 2.8 c 2.7 1.8 6.4 3.1 10.5 3.7 3.5 0.6 10.0 1.5 14.4 2.2 14.3 2.2 16.6 0.1 14.6 -13.4 -1.1 -7.6 -2.2 -12.8 -7.2 -31.5 -7.5 -28.5 -10.0 -35.7 -17.4 -51.7 -5.2 -11.1 -10.3 -14.8 -12.5 -8.9 z"/>

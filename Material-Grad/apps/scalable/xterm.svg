@@ -104,45 +104,45 @@
      inkscape:label="Layer"
      style="opacity:1;display:inline">
     <path
-       style="fill:none;fill-rule:evenodd;stroke:#e39984;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="fill:none;fill-rule:evenodd;stroke:#e490c2;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 6.3639611,36.585276 L 41.51727,36.484261 L 41.51727,42.444161 L 37.47666,46.484771 L 1.4142136,46.484771 L 1.4142136,45.474619 L 6.3639611,36.585276 z"
        id="path2386" />
     <path
-       style="fill:none;fill-rule:evenodd;stroke:#e39984;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="fill:none;fill-rule:evenodd;stroke:#e490c2;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 36.5,46.5 L 36.5,45.5 L 41,36.5"
        id="path2388" />
     <path
-       style="fill:none;fill-rule:evenodd;stroke:#e39984;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="fill:none;fill-rule:evenodd;stroke:#e490c2;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 4.5,44.5 L 5.5,44.5"
        id="path2398" />
     <path
-       style="fill:none;fill-rule:evenodd;stroke:#e39984;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="fill:none;fill-rule:evenodd;stroke:#e490c2;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 7.5,44.5 L 32.5,44.5"
        id="path2400" />
     <path
-       style="fill:none;fill-rule:evenodd;stroke:#e39984;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="fill:none;fill-rule:evenodd;stroke:#e490c2;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 34.5,44.5 L 35.5,44.5"
        id="path2402" />
     <path
-       style="fill:none;fill-rule:evenodd;stroke:#e39984;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="fill:none;fill-rule:evenodd;stroke:#e490c2;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 7.5,5.5 L 7.5,29.5 L 9.5,31.5 L 36.5,31.5 L 38.5,29.5 L 38.5,5.5 L 36.5,3.5 L 9.5,3.5 L 7.5,5.5 z"
        id="path2406" />
     <path
-       style="fill:none;fill-rule:evenodd;stroke:#e39984;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="fill:none;fill-rule:evenodd;stroke:#e490c2;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 5.5,32.5 L 6.5,33.5 L 39.5,33.5 L 40.5,32.5 L 40.5,2.5 L 39.5,1.5 L 6.5,1.5 L 5.5,2.5 L 5.5,32.5 z"
        id="path2408" />
     <path
-       style="fill:none;fill-rule:evenodd;stroke:#e39984;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="fill:none;fill-rule:evenodd;stroke:#e490c2;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 40.5,32.5 L 41.5,32.5 L 45.5,24.5 L 45.5,6.5 L 41.5,2.5 L 40.5,2.5 L 40.5,32.5 z"
        id="path2410" />
     <path
-       style="fill:none;fill-rule:evenodd;stroke:#e39984;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="fill:none;fill-rule:evenodd;stroke:#e490c2;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        d="M 7.5,38.5 L 7.5,38.5 z"
        id="path2395" />
     <path
        sodipodi:type="arc"
        id="path2413"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="7.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -151,7 +151,7 @@
     <path
        sodipodi:type="arc"
        id="path2415"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="9.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -160,7 +160,7 @@
     <path
        sodipodi:type="arc"
        id="path2419"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="11.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -169,7 +169,7 @@
     <path
        sodipodi:type="arc"
        id="path2421"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="13.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -178,7 +178,7 @@
     <path
        sodipodi:type="arc"
        id="path2423"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="15.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -187,7 +187,7 @@
     <path
        sodipodi:type="arc"
        id="path2425"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="17.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -196,7 +196,7 @@
     <path
        sodipodi:type="arc"
        id="path2427"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="19.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -205,7 +205,7 @@
     <path
        sodipodi:type="arc"
        id="path2429"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="21.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -214,7 +214,7 @@
     <path
        sodipodi:type="arc"
        id="path2431"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="23.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -223,7 +223,7 @@
     <path
        sodipodi:type="arc"
        id="path2433"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="25.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -232,7 +232,7 @@
     <path
        sodipodi:type="arc"
        id="path2435"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="27.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -241,7 +241,7 @@
     <path
        sodipodi:type="arc"
        id="path2437"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="29.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -250,7 +250,7 @@
     <path
        sodipodi:type="arc"
        id="path2439"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="31.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -259,7 +259,7 @@
     <path
        sodipodi:type="arc"
        id="path2441"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="33.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -268,7 +268,7 @@
     <path
        sodipodi:type="arc"
        id="path2443"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="35.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -277,7 +277,7 @@
     <path
        sodipodi:type="arc"
        id="path2445"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="37.5"
        sodipodi:cy="38.5"
        sodipodi:rx="0.5"
@@ -286,7 +286,7 @@
     <path
        sodipodi:type="arc"
        id="path2447"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="6.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -295,7 +295,7 @@
     <path
        sodipodi:type="arc"
        id="path2449"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="8.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -304,7 +304,7 @@
     <path
        sodipodi:type="arc"
        id="path2451"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="10.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -313,7 +313,7 @@
     <path
        sodipodi:type="arc"
        id="path2453"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="12.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -322,7 +322,7 @@
     <path
        sodipodi:type="arc"
        id="path2455"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="14.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -331,7 +331,7 @@
     <path
        sodipodi:type="arc"
        id="path2457"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="16.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -340,7 +340,7 @@
     <path
        sodipodi:type="arc"
        id="path2461"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="18.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -349,7 +349,7 @@
     <path
        sodipodi:type="arc"
        id="path2463"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="20.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -358,7 +358,7 @@
     <path
        sodipodi:type="arc"
        id="path2465"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="22.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -367,7 +367,7 @@
     <path
        sodipodi:type="arc"
        id="path2467"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="24.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -376,7 +376,7 @@
     <path
        sodipodi:type="arc"
        id="path2469"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="26.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -385,7 +385,7 @@
     <path
        sodipodi:type="arc"
        id="path2471"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="28.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -394,7 +394,7 @@
     <path
        sodipodi:type="arc"
        id="path2473"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="30.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -403,7 +403,7 @@
     <path
        sodipodi:type="arc"
        id="path2475"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="32.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -412,7 +412,7 @@
     <path
        sodipodi:type="arc"
        id="path2477"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="34.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -421,7 +421,7 @@
     <path
        sodipodi:type="arc"
        id="path2479"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="36.5"
        sodipodi:cy="40.5"
        sodipodi:rx="0.5"
@@ -430,7 +430,7 @@
     <path
        sodipodi:type="arc"
        id="path2481"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="5.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -439,7 +439,7 @@
     <path
        sodipodi:type="arc"
        id="path2483"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="7.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -448,7 +448,7 @@
     <path
        sodipodi:type="arc"
        id="path2485"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="9.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -457,7 +457,7 @@
     <path
        sodipodi:type="arc"
        id="path2487"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="11.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -466,7 +466,7 @@
     <path
        sodipodi:type="arc"
        id="path2489"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="13.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -475,7 +475,7 @@
     <path
        sodipodi:type="arc"
        id="path2491"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="15.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -484,7 +484,7 @@
     <path
        sodipodi:type="arc"
        id="path2493"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="17.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -493,7 +493,7 @@
     <path
        sodipodi:type="arc"
        id="path2495"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="19.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -502,7 +502,7 @@
     <path
        sodipodi:type="arc"
        id="path2497"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="21.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -511,7 +511,7 @@
     <path
        sodipodi:type="arc"
        id="path2499"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="23.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -520,7 +520,7 @@
     <path
        sodipodi:type="arc"
        id="path2501"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="25.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -529,7 +529,7 @@
     <path
        sodipodi:type="arc"
        id="path2503"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="27.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -538,7 +538,7 @@
     <path
        sodipodi:type="arc"
        id="path2505"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="29.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -547,7 +547,7 @@
     <path
        sodipodi:type="arc"
        id="path2507"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="31.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -556,7 +556,7 @@
     <path
        sodipodi:type="arc"
        id="path2509"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="33.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -565,7 +565,7 @@
     <path
        sodipodi:type="arc"
        id="path2511"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="35.5"
        sodipodi:cy="42.5"
        sodipodi:rx="0.5"
@@ -574,7 +574,7 @@
     <path
        sodipodi:type="arc"
        id="path2513"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="4.5"
        sodipodi:cy="44.5"
        sodipodi:rx="0.5"
@@ -583,7 +583,7 @@
     <path
        sodipodi:type="arc"
        id="path2517"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="5.5"
        sodipodi:cy="44.5"
        sodipodi:rx="0.5"
@@ -592,7 +592,7 @@
     <path
        sodipodi:type="arc"
        id="path2519"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="34.5"
        sodipodi:cy="44.5"
        sodipodi:rx="0.5"
@@ -601,7 +601,7 @@
     <path
        sodipodi:type="arc"
        id="path2521"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="35.5"
        sodipodi:cy="44.5"
        sodipodi:rx="0.5"
@@ -610,7 +610,7 @@
     <path
        sodipodi:type="arc"
        id="path2523"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="7.5"
        sodipodi:cy="44.5"
        sodipodi:rx="0.5"
@@ -619,7 +619,7 @@
     <path
        sodipodi:type="arc"
        id="path2529"
-       style="fill:#e39984;stroke:none"
+       style="fill:#e490c2;stroke:none"
        sodipodi:cx="32.5"
        sodipodi:cy="44.5"
        sodipodi:rx="0.5"
@@ -627,7 +627,7 @@
        d="M 33,44.5 A 0.5,0.5 0 1 1 32,44.5 A 0.5,0.5 0 1 1 33,44.5 z" />
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:serif;-inkscape-font-specification:Serif;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#e39984;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:serif;-inkscape-font-specification:Serif;text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#e490c2;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="9.3944197"
        y="17.392376"
        id="text2446"><tspan
@@ -638,7 +638,7 @@
          style="font-size:14px;line-height:1.25;font-family:serif">X</tspan></text>
     <text
        xml:space="preserve"
-       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Verdana';-inkscape-font-specification:'Verdana';text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#e39984;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;line-height:0%;font-family:'Verdana';-inkscape-font-specification:'Verdana';text-align:start;writing-mode:lr-tb;text-anchor:start;fill:#e490c2;fill-opacity:1;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
        x="9.2934036"
        y="27.796949"
        id="text2450"><tspan

@@ -1,55 +1,55 @@
 <svg width="48" xmlns="http://www.w3.org/2000/svg" height="48">
  <defs>
   <linearGradient id="a" y1="543.8" y2="503.8" x2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1 0 0 .9 0 54.38)">
-   <stop stop-color="#c97f6a"/>
-   <stop offset="1" stop-color="#d88e79"/>
+   <stop stop-color="#ca74ab"/>
+   <stop offset="1" stop-color="#d883b8"/>
   </linearGradient>
   <linearGradient id="b" y1="44" y2="4" x2="0" gradientUnits="userSpaceOnUse">
-   <stop stop-color="#6b210c"/>
-   <stop offset="1" stop-color="#6b210c"/>
+   <stop stop-color="#6d0d54"/>
+   <stop offset="1" stop-color="#6d0d54"/>
   </linearGradient>
  </defs>
  <g transform="translate(-384.57-499.8)">
   <path stroke-opacity=".55" fill="url(#b)" stroke-width="2.8" d="m4 4v40h40v-40z" transform="translate(384.57 499.8)"/>
-  <rect width="40" x="388.57" y="542.8" fill="#742a15" height="1"/>
-  <path fill="#6b210c" fill-rule="evenodd" d="m402.57 514.8v15l12-7.5z"/>
+  <rect width="40" x="388.57" y="542.8" fill="#76175c" height="1"/>
+  <path fill="#6d0d54" fill-rule="evenodd" d="m402.57 514.8v15l12-7.5z"/>
   <rect width="40" x="388.57" y="508.8" fill="url(#a)" rx="0" height="31"/>
   <g transform="translate(-51-7)">
-   <rect width="40" x="439.57" y="510.8" fill="#be745f" height="4"/>
-   <rect width="40" x="439.57" y="514.8" fill="#7a301b" height="1"/>
-   <rect width="2" x="476.57" y="511.8" fill="#6b210c" rx="1" height="2"/>
+   <rect width="40" x="439.57" y="510.8" fill="#bf68a1" height="4"/>
+   <rect width="40" x="439.57" y="514.8" fill="#7c1e62" height="1"/>
+   <rect width="2" x="476.57" y="511.8" fill="#6d0d54" rx="1" height="2"/>
   </g>
   <g stroke-linejoin="round" stroke-linecap="round" color="#000000" stroke-width="3">
-   <circle fill="#6b210c" cx="395.07" cy="533.3" r="3.5"/>
-   <circle fill="#792f1a" cx="395.07" cy="533.3" r="2.5"/>
-   <circle fill="#6b210c" cx="395.07" cy="524.3" r="3.5"/>
-   <circle fill="#792f1a" cx="395.07" cy="524.3" r="2.5"/>
+   <circle fill="#6d0d54" cx="395.07" cy="533.3" r="3.5"/>
+   <circle fill="#7a1c61" cx="395.07" cy="533.3" r="2.5"/>
+   <circle fill="#6d0d54" cx="395.07" cy="524.3" r="3.5"/>
+   <circle fill="#7a1c61" cx="395.07" cy="524.3" r="2.5"/>
   </g>
-  <g fill="#b76d58">
+  <g fill="#b8609a">
    <rect width="2" x="399.57" y="513.8" height="1"/>
    <rect width="3" x="402.57" y="513.8" height="1"/>
   </g>
-  <g fill="#732914">
+  <g fill="#74155b">
    <rect width="3" x="408.57" y="513.8" height="1"/>
    <rect width="6" x="413.57" y="513.8" height="1"/>
    <rect width="4" x="420.57" y="513.8" height="1"/>
   </g>
-  <g fill="#6d230e">
+  <g fill="#6f0f56">
    <rect width="4" x="399.57" y="515.8" height="1"/>
    <rect width="2" x="404.57" y="515.8" height="1"/>
   </g>
-  <rect width="8" x="408.57" y="515.8" fill="#732914" height="1"/>
-  <g fill="#792f1a">
+  <rect width="8" x="408.57" y="515.8" fill="#74155b" height="1"/>
+  <g fill="#7a1c61">
    <rect width="2" x="399.57" y="522.8" height="1"/>
    <rect width="3" x="402.57" y="522.8" height="1"/>
   </g>
-  <g fill="#732914">
+  <g fill="#74155b">
    <rect width="4" x="408.57" y="522.8" height="1"/>
    <rect width="4" x="414.57" y="522.8" height="1"/>
    <rect width="5" x="419.57" y="522.8" height="1"/>
   </g>
-  <rect width="3" x="399.57" y="524.8" fill="#6d230e" height="1"/>
-  <g fill="#732914">
+  <rect width="3" x="399.57" y="524.8" fill="#6f0f56" height="1"/>
+  <g fill="#74155b">
    <rect width="3" x="408.57" y="524.8" height="1"/>
    <rect width="1" x="412.57" y="524.8" height="1"/>
    <rect width="5" x="414.57" y="524.8" height="1"/>
@@ -59,17 +59,17 @@
    </g>
   </g>
   <g transform="scale(-1 1)">
-   <rect width="7" x="-406.57" y="533.8" fill="#6d230e" height="1"/>
-   <g fill="#732914">
+   <rect width="7" x="-406.57" y="533.8" fill="#6f0f56" height="1"/>
+   <g fill="#74155b">
     <rect width="2" x="-424.57" y="531.8" height="1"/>
     <rect width="3" x="-421.57" y="531.8" height="1"/>
     <rect width="9" x="-417.57" y="531.8" height="1"/>
    </g>
-   <rect width="5" x="-404.57" y="531.8" fill="#792f1a" height="1"/>
+   <rect width="5" x="-404.57" y="531.8" fill="#7a1c61" height="1"/>
   </g>
   <g fill-rule="evenodd">
-   <path fill="#6b210c" color-rendering="auto" shape-rendering="auto" color-interpolation-filters="linearRGB" image-rendering="auto" text-rendering="auto" color-interpolation="sRGB" color="#000000" stroke-width="2" d="m395.07 511.72l-3.501 1.467c0 0 .416 1.902.867 3 .225.551.5 1.121.889 1.617.389.496.965.99 1.745.99.78 0 1.354-.494 1.743-.99.389-.496.664-1.066.889-1.617.451-1.102.869-3 .869-3z"/>
-   <path fill="#b76d58" d="m392.57 513.8l2.5-1 2.5 1c0 0-.928 4-2.5 4-1.572 0-2.5-4-2.5-4"/>
+   <path fill="#6d0d54" color-rendering="auto" shape-rendering="auto" color-interpolation-filters="linearRGB" image-rendering="auto" text-rendering="auto" color-interpolation="sRGB" color="#000000" stroke-width="2" d="m395.07 511.72l-3.501 1.467c0 0 .416 1.902.867 3 .225.551.5 1.121.889 1.617.389.496.965.99 1.745.99.78 0 1.354-.494 1.743-.99.389-.496.664-1.066.889-1.617.451-1.102.869-3 .869-3z"/>
+   <path fill="#b8609a" d="m392.57 513.8l2.5-1 2.5 1c0 0-.928 4-2.5 4-1.572 0-2.5-4-2.5-4"/>
   </g>
  </g>
 </svg>
