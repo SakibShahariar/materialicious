@@ -69,7 +69,7 @@ jobs_file=""
 state_tmp=""
 cleanup() {
     if [[ -n "${jobs_file:-}" ]]; then
-        rm -f -- "$jobs_file"
+        rm -f -- "$jobs_file" "$jobs_file".*
     fi
     if [[ -n "${state_tmp:-}" ]]; then
         rm -f -- "$state_tmp"
@@ -3009,6 +3009,35 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
     done
+    # Identical sources (same content and flags) render identically: keep one
+    # job and record the aliases to copy after generation. The 1384 jobs are
+    # only 1255 unique renders.
+    aliases_file="${jobs_file}.aliases"
+    python3 - "$jobs_file" "$aliases_file" <<'PY'
+import hashlib
+import sys
+
+jobs_file, aliases_file = sys.argv[1], sys.argv[2]
+seen = {}
+unique, aliases = [], []
+for line in open(jobs_file):
+    src, flags = line.rstrip('\n').split('\t', 1)
+    with open(src, 'rb') as source:
+        key = (hashlib.sha256(source.read()).hexdigest(), flags)
+    name = src.rsplit('/', 1)[-1]
+    if name.endswith('.svg'):
+        name = name[:-len('.svg')]
+    if key in seen:
+        aliases.append((name, seen[key]))
+    else:
+        seen[key] = name
+        unique.append(line)
+with open(jobs_file, 'w') as out:
+    out.writelines(unique)
+with open(aliases_file, 'w') as out:
+    for alias, canonical in aliases:
+        out.write(f'{alias}\t{canonical}\n')
+PY
     # Split the jobs across the available cores: one python process per chunk
     # (each icon is independent, and mono-icons.py only writes its own
     # outputs). Fall back to a single process if split is unavailable.
@@ -3032,6 +3061,7 @@ PY
     then
         pids=()
         for chunk in "${jobs_file}".*; do
+            [[ "$chunk" == "$aliases_file" ]] && continue
             python3 "$generator" --dark "$target_hex" --light "$on_primary_hex" --radius 0.5 \
                 --min-t 0.05 --force --autoscale --outdir "$target_apps" --jobs "$chunk" &
             pids+=($!)
@@ -3039,7 +3069,10 @@ PY
         for pid in "${pids[@]}"; do
             wait "$pid" || mono_failed=1
         done
-        rm -f -- "${jobs_file}".*
+        for chunk in "${jobs_file}".*; do
+            [[ "$chunk" == "$aliases_file" ]] && continue
+            rm -f -- "$chunk"
+        done
     else
         python3 "$generator" --dark "$target_hex" --light "$on_primary_hex" --radius 0.5 \
             --min-t 0.05 --force --autoscale --outdir "$target_apps" --jobs "$jobs_file" || mono_failed=1
@@ -3052,19 +3085,27 @@ PY
     rm -f -- "$jobs_file"
     jobs_file=""
     # mono-icons.py outputs <name>.mono.svg - rename to the canonical icon
-    # name. One process: 1384 mv spawns cost ~2.4s, this costs ~0.03s.
-    if ! python3 - "$target_apps" <<'PY'
+    # name and copy the deduplicated aliases. One process: 1384 mv spawns
+    # cost ~2.4s, this costs ~0.03s.
+    if ! python3 - "$target_apps" "$aliases_file" <<'PY'
 import glob
 import os
+import shutil
 import sys
 
-for src in glob.glob(os.path.join(sys.argv[1], '*.mono.svg')):
+apps, aliases = sys.argv[1], sys.argv[2]
+for src in glob.glob(os.path.join(apps, '*.mono.svg')):
     os.replace(src, src[:-len('.mono.svg')] + '.svg')
+for line in open(aliases):
+    alias, canonical = line.rstrip('\n').split('\t')
+    shutil.copyfile(os.path.join(apps, canonical + '.svg'),
+                    os.path.join(apps, alias + '.svg'))
 PY
     then
         echo "grad_icon: failed to install generated icons" >&2
         exit 1
     fi
+    rm -f -- "$aliases_file"
     dirty=1
 fi
 
