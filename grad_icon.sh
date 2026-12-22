@@ -3081,10 +3081,16 @@ state_tmp=""
 # the whole run; the reload only needs the final change. It also refreshes
 # on runs where the accent did not change but baked folder icons did.
 theme_switched=1
-if gsettings set org.gnome.desktop.interface icon-theme Adwaita &&
-   gsettings set org.gnome.desktop.interface icon-theme "$active"; then
-    theme_switched=0
-else
+if gsettings set org.gnome.desktop.interface icon-theme Adwaita; then
+    # Give apps a moment to observe the intermediate value: back-to-back
+    # writes can be coalesced, and an app that only ever sees the final value
+    # (equal to what it already had) skips the reload entirely.
+    sleep 0.2
+    if gsettings set org.gnome.desktop.interface icon-theme "$active"; then
+        theme_switched=0
+    fi
+fi
+if [[ "$theme_switched" == "1" ]]; then
     echo "grad_icon: failed to restore icon theme '$active'" >&2
     exit 1
 fi
