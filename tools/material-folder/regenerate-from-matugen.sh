@@ -49,18 +49,22 @@ python3 "$repo/tools/material-folder/generate.py" \
     --source "$repo/Material-Grad" \
     --inherit "Material-Grad,Adwaita,hicolor"
 
-# Copy only into slots that already exist in Solo/Grad. One Python pass: the
-# old per-file rm+cp loops forked thousands of processes and dominated the run
-# (~4 s), while the copies themselves are milliseconds of I/O. Slots may be
-# symlinks to shared targets, so unlink the entry itself instead of writing
-# through it, and skip icons whose content is already identical.
-python3 - "$tmp/out" "$repo" <<'PY'
+# Copy only into the active theme's slots. One Python pass: the old per-file
+# rm+cp loops forked thousands of processes and dominated the run (~4 s),
+# while the copies themselves are milliseconds of I/O. Slots may be symlinks
+# to shared targets, so unlink the entry itself instead of writing through it,
+# and skip icons whose content is already identical.
+active=$(gsettings get org.gnome.desktop.interface icon-theme 2>/dev/null | tr -d "'" || true)
+python3 - "$tmp/out" "$repo" "$active" <<'PY'
 import glob
 import os
 import shutil
 import sys
 
-out, repo = sys.argv[1], sys.argv[2]
+out, repo, active = sys.argv[1], sys.argv[2], sys.argv[3]
+# Only the theme in use needs fresh icons; the other one is updated by its
+# own path when it becomes active.
+wanted = "Material-Solo" if active.startswith("Material-Solo") else "Material-Grad"
 targets = [
     ("scalable/places", os.path.join(repo, "Material-Grad/places/scalable")),
     ("scalable/places", os.path.join(repo, "Material-Solo/places/scalable")),
@@ -68,6 +72,7 @@ targets = [
     ("scalable/mimetypes", os.path.join(repo, "Material-Grad/mimetypes/scalable")),
     ("scalable/mimetypes", os.path.join(repo, "Material-Solo/mimetypes/scalable")),
 ]
+targets = [t for t in targets if f"/{wanted}/" in t[1]]
 
 copied = skipped = 0
 for src_dir, dest in targets:
