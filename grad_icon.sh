@@ -5,6 +5,7 @@ set -uo pipefail
 # 1. Re-color Material-Grad's ColorScheme-flagged SVGs (folders + ~963 apps)
 # 2. Regenerate the 10 duotone app icons from Papirus sources via mono-icons.py
 # 3. Rebuild the icon cache
+# 4. Refresh running apps with one short icon-theme round-trip
 
 # Resolve the project from an explicit override or the installed theme
 # symlink. Do not assume a particular clone location.
@@ -127,20 +128,11 @@ else
     fi
 fi
 
-# ── 3. Pre-toggle to Adwaita (only when the ColorScheme sweep will run) ────
+# ── 3. Remember the active theme ───────────────────────────────────────────
 active=$(gsettings get org.gnome.desktop.interface icon-theme | tr -d "'") || {
     echo "grad_icon: cannot read the current icon theme" >&2
     exit 1
 }
-if [[ "$need_sweep" == "1" ]]; then
-    # Arm the EXIT trap before changing the setting, so even a partially
-    # successful gsettings failure attempts to restore the previous theme.
-    theme_switched=1
-    if ! gsettings set org.gnome.desktop.interface icon-theme Adwaita; then
-        echo "grad_icon: cannot switch temporarily to Adwaita" >&2
-        exit 1
-    fi
-fi
 
 # ── 4. ColorScheme sweep — places (folders) ─────────────────────────────────
 places_dir="$mono_theme/places"
@@ -3009,8 +3001,29 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
         esac
         printf '%s\t%s\n' "$src" "$flags" >> "$jobs_file"
     done
-    if ! python3 "$generator" --dark "$target_hex" --light "$on_primary_hex" --radius 0.5 \
-        --min-t 0.05 --force --autoscale --outdir "$target_apps" --jobs "$jobs_file"; then
+    # Split the jobs across the available cores: one python process per chunk
+    # (each icon is independent, and mono-icons.py only writes its own
+    # outputs). Fall back to a single process if split is unavailable.
+    jobs_n=$(wc -l < "$jobs_file")
+    workers=$(nproc)
+    (( workers > jobs_n )) && workers=$jobs_n
+    mono_failed=0
+    if (( workers > 1 )) && split -d -n l/"$workers" "$jobs_file" "${jobs_file}." 2>/dev/null; then
+        pids=()
+        for chunk in "${jobs_file}".*; do
+            python3 "$generator" --dark "$target_hex" --light "$on_primary_hex" --radius 0.5 \
+                --min-t 0.05 --force --autoscale --outdir "$target_apps" --jobs "$chunk" &
+            pids+=($!)
+        done
+        for pid in "${pids[@]}"; do
+            wait "$pid" || mono_failed=1
+        done
+        rm -f -- "${jobs_file}".*
+    else
+        python3 "$generator" --dark "$target_hex" --light "$on_primary_hex" --radius 0.5 \
+            --min-t 0.05 --force --autoscale --outdir "$target_apps" --jobs "$jobs_file" || mono_failed=1
+    fi
+    if (( mono_failed )); then
         rm -f -- "$target_apps/"*.mono.svg
         echo "grad_icon: duotone icon generation failed; state was not updated" >&2
         exit 1
@@ -3060,3 +3073,18 @@ if ! mv -f -- "$state_tmp" "$state"; then
     exit 1
 fi
 state_tmp=""
+
+# ── 8. Refresh running apps ─────────────────────────────────────────────────
+# One quick round-trip through Adwaita once every file and the cache are in
+# place: the icon-theme change is what makes apps re-read their icons. This
+# used to happen *before* the sweep, which left apps on the wrong theme for
+# the whole run; the reload only needs the final change. It also refreshes
+# on runs where the accent did not change but baked folder icons did.
+theme_switched=1
+if gsettings set org.gnome.desktop.interface icon-theme Adwaita &&
+   gsettings set org.gnome.desktop.interface icon-theme "$active"; then
+    theme_switched=0
+else
+    echo "grad_icon: failed to restore icon theme '$active'" >&2
+    exit 1
+fi
