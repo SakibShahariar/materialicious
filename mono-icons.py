@@ -73,6 +73,7 @@ import math
 import os
 import re
 import sys
+from functools import lru_cache
 
 _COLOR_VALUE = (
     r"(?:#[0-9a-f]{8}|#[0-9a-f]{6}|#[0-9a-f]{4}|#[0-9a-f]{3}"
@@ -98,6 +99,7 @@ SVG_RE = re.compile(r"(?i)<svg\b[^>]*>")
 TAG_RE = re.compile(r"(?i)<(/?)svg\b")
 
 
+@lru_cache(maxsize=8192)
 def hex_to_rgb(h: str) -> tuple[int, int, int]:
     """RGB components of a hex color; any alpha digits are ignored here and
     preserved separately by parse_color_value()."""
@@ -116,6 +118,7 @@ def rgb_str(rgb: str) -> tuple[int, int, int]:
     return int(m.group(1)), int(m.group(2)), int(m.group(3))
 
 
+@lru_cache(maxsize=8192)
 def parse_color_value(val: str):
     """Parse a supported color token.
 
@@ -270,9 +273,16 @@ COLOR_VALUE_RE = re.compile(
 )
 
 
+VALUE_HEX_RE = re.compile(r"#[0-9a-f]{3}(?:[0-9a-f]{3}(?:[0-9a-f]{2})?|[0-9a-f])?")
+VALUE_RGB_RE = re.compile(r"rgb\(\s*\d+\s*,\s*\d+\s*,\s*\d+\s*\)")
+VALUE_RGBA_RE = re.compile(
+    r"rgba\(\s*\d+\s*,\s*\d+\s*,\s*\d+\s*,\s*(?:\d+(?:\.\d+)?|\.\d+)%?\s*\)")
+
+
 def unsupported_color_values(content: str) -> list[str]:
     """Return color syntaxes this recolorer intentionally leaves unchanged."""
-    content = COMMENT_RE.sub("", content)
+    if "<!--" in content or "/*" in content:
+        content = COMMENT_RE.sub("", content)
     unsupported = []
     allowed_keywords = {
         "none", "currentcolor", "inherit", "initial", "unset", "revert",
@@ -280,14 +290,11 @@ def unsupported_color_values(content: str) -> list[str]:
     }
     for match in COLOR_VALUE_RE.finditer(content):
         value = (match.group(2) if match.group(1) else match.group(5)).strip().lower()
-        if re.fullmatch(r"#[0-9a-f]{3}(?:[0-9a-f]{3}(?:[0-9a-f]{2})?|[0-9a-f])?", value):
+        if VALUE_HEX_RE.fullmatch(value):
             continue
-        if re.fullmatch(r"rgb\(\s*\d+\s*,\s*\d+\s*,\s*\d+\s*\)", value):
+        if VALUE_RGB_RE.fullmatch(value):
             continue
-        if re.fullmatch(
-            r"rgba\(\s*\d+\s*,\s*\d+\s*,\s*\d+\s*,\s*(?:\d+(?:\.\d+)?|\.\d+)%?\s*\)",
-            value,
-        ):
+        if VALUE_RGBA_RE.fullmatch(value):
             continue
         if value in allowed_keywords or value.startswith(("url(", "var(")):
             continue
@@ -392,13 +399,25 @@ def normalize_svg_namespace(content: str) -> str:
 
 def recolor_content(content: str, ramp) -> tuple[str, int]:
     content = normalize_svg_namespace(content)
+    # The same source tone repeats across paths of one logo; the ramp is pure,
+    # so remember its result instead of recomputing luminance + s-curve.
+    ramp_cache = {}
+
+    def cached_ramp(r, g, b):
+        key = (r, g, b)
+        out = ramp_cache.get(key)
+        if out is None:
+            out = ramp(r, g, b)
+            ramp_cache[key] = out
+        return out
+
     def repl(m):
         if m.group(1) is not None:
             prop, val = m.group(1), m.group(2)
         else:
             prop, val = m.group(3), m.group(5)
         r, g, b, alpha, is_rgba = parse_color_value(val)
-        nr, ng, nb = ramp(r, g, b)
+        nr, ng, nb = cached_ramp(r, g, b)
         if is_rgba:
             out = f"rgba({nr}, {ng}, {nb}, {alpha})"
         elif alpha is not None:
@@ -418,7 +437,10 @@ def recolor_content(content: str, ramp) -> tuple[str, int]:
         comments.append(match.group(0))
         return f"@@COMMENT{len(comments) - 1}@@"
 
-    masked = COMMENT_RE.sub(stash_comment, recolorable)
+    if "<!--" in recolorable or "/*" in recolorable:
+        masked = COMMENT_RE.sub(stash_comment, recolorable)
+    else:
+        masked = recolorable
     new, n = COLOR_RE.subn(repl, masked)
     for index, comment in enumerate(comments):
         new = new.replace(f"@@COMMENT{index}@@", comment)

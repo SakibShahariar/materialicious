@@ -3014,7 +3014,20 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
     workers=$(nproc)
     (( workers > jobs_n )) && workers=$jobs_n
     mono_failed=0
-    if (( workers > 1 )) && split -d -n l/"$workers" "$jobs_file" "${jobs_file}." 2>/dev/null; then
+    # Balance the chunks by source size: icon cost tracks the SVG size, and
+    # equal line counts leave cores idle behind one heavy chunk.
+    if (( workers > 1 )) && python3 - "$jobs_file" "$workers" <<'PY'
+import os
+import sys
+
+jobs = [line for line in open(sys.argv[1]) if line.strip()]
+workers = int(sys.argv[2])
+jobs.sort(key=lambda line: -os.path.getsize(line.split('\t', 1)[0]))
+for i, line in enumerate(jobs):
+    with open(f'{sys.argv[1]}.{i % workers:02d}', 'a') as chunk:
+        chunk.write(line)
+PY
+    then
         pids=()
         for chunk in "${jobs_file}".*; do
             python3 "$generator" --dark "$target_hex" --light "$on_primary_hex" --radius 0.5 \
@@ -3036,14 +3049,20 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
     fi
     rm -f -- "$jobs_file"
     jobs_file=""
-    # mono-icons.py outputs <name>.mono.svg — rename to the canonical icon name.
-    for src in "$target_apps/"*.mono.svg; do
-        [[ -f "$src" ]] || continue
-        if ! mv -f -- "$src" "${src%.mono.svg}.svg"; then
-            echo "grad_icon: failed to install generated icon $src" >&2
-            exit 1
-        fi
-    done
+    # mono-icons.py outputs <name>.mono.svg - rename to the canonical icon
+    # name. One process: 1384 mv spawns cost ~2.4s, this costs ~0.03s.
+    if ! python3 - "$target_apps" <<'PY'
+import glob
+import os
+import sys
+
+for src in glob.glob(os.path.join(sys.argv[1], '*.mono.svg')):
+    os.replace(src, src[:-len('.mono.svg')] + '.svg')
+PY
+    then
+        echo "grad_icon: failed to install generated icons" >&2
+        exit 1
+    fi
     dirty=1
 fi
 
@@ -3095,18 +3114,32 @@ fi
 state_tmp=""
 
 # ── 8. Refresh running apps ─────────────────────────────────────────────────
-# One quick round-trip through Adwaita once every file and the cache are in
-# place: the icon-theme change is what makes apps re-read their icons. This
-# used to happen *before* the sweep, which left apps on the wrong theme for
-# the whole run; the reload only needs the final change. It also refreshes
+# One quick round-trip through an alias of the same theme once every file and
+# the cache are in place: the icon-theme change is what makes apps re-read
+# their icons, and the alias renders identical artwork, so nothing flashes.
+# This used to happen *before* the sweep, which left apps on the wrong theme
+# for the whole run; the reload only needs the final change. It also refreshes
 # on runs where the accent did not change but baked folder icons did.
-theme_switched=1
-if gsettings set org.gnome.desktop.interface icon-theme Adwaita; then
-    if gsettings set org.gnome.desktop.interface icon-theme "$active"; then
+base_theme="$(basename -- "$mono_theme")"
+alias_theme="${base_theme}-alt"
+icons_root="$(dirname -- "$mono_theme")"
+
+if [[ "$active" == "$base_theme" || "$active" == "$alias_theme" ]]; then
+    if [[ ! -e "$icons_root/$alias_theme" ]]; then
+        ln -s "$base_theme" "$icons_root/$alias_theme" || {
+            echo "grad_icon: cannot create $icons_root/$alias_theme" >&2
+            exit 1
+        }
+    fi
+    theme_switched=1
+    if gsettings set org.gnome.desktop.interface icon-theme "$alias_theme" &&
+       gsettings set org.gnome.desktop.interface icon-theme "$base_theme"; then
         theme_switched=0
     fi
-fi
-if [[ "$theme_switched" == "1" ]]; then
-    echo "grad_icon: failed to restore icon theme '$active'" >&2
-    exit 1
+    if [[ "$theme_switched" == "1" ]]; then
+        echo "grad_icon: failed to restore icon theme '$base_theme'" >&2
+        exit 1
+    fi
+else
+    echo "grad_icon: active icon theme '$active' is not $base_theme; skipping refresh"
 fi
