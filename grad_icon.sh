@@ -64,6 +64,7 @@ fi
 
 active=""
 theme_switched=0
+dirty=0
 jobs_file=""
 state_tmp=""
 cleanup() {
@@ -133,6 +134,11 @@ active=$(gsettings get org.gnome.desktop.interface icon-theme | tr -d "'") || {
     echo "grad_icon: cannot read the current icon theme" >&2
     exit 1
 }
+
+# A sweep may rewrite SVGs, so treat it as a change (conservative).
+if [[ "$need_sweep" == "1" ]]; then
+    dirty=1
+fi
 
 # ── 4. ColorScheme sweep — places (folders) ─────────────────────────────────
 places_dir="$mono_theme/places"
@@ -3038,6 +3044,7 @@ org.gnome.Logs) flags="piecewise 0.31:0.95,0.43:0.95,0.51:0.95,0.69:0.62,0.89:0.
             exit 1
         fi
     done
+    dirty=1
 fi
 
 # ── 6b. Regenerate baked folder/file icons from the current palette ─────────
@@ -3045,10 +3052,23 @@ fi
 # classes, so the sweeps above cannot recolor them. Regenerate them from the
 # same matugen palette instead.
 if [[ -f "$repo/tools/material-folder/regenerate-from-matugen.sh" ]]; then
-    if ! bash "$repo/tools/material-folder/regenerate-from-matugen.sh" "$repo"; then
+    folder_out=$(bash "$repo/tools/material-folder/regenerate-from-matugen.sh" "$repo") || {
+        printf '%s\n' "$folder_out"
         echo "grad_icon: folder icon regeneration failed; state was not updated" >&2
         exit 1
+    }
+    printf '%s\n' "$folder_out"
+    # The copy pass reports how many icons it actually wrote.
+    if [[ "$folder_out" != *"copied 0 icons"* ]]; then
+        dirty=1
     fi
+fi
+
+# Nothing was rewritten: the cache is still valid, the state file already
+# matches the palette, and apps have nothing new to pick up.
+if [[ "$dirty" == "0" ]]; then
+    echo "grad_icon: nothing changed; skipping cache rebuild and refresh"
+    exit 0
 fi
 
 # ── 7. Rebuild icon cache, then atomically record successful state ───────────
