@@ -49,30 +49,46 @@ python3 "$repo/tools/material-folder/generate.py" \
     --source "$repo/Material-Grad" \
     --inherit "Material-Grad,Adwaita,hicolor"
 
-# Copy only into slots that already exist in Solo/Grad.
-for dest in \
-    "$repo/Material-Grad/places/scalable" \
-    "$repo/Material-Solo/places/scalable" \
-    "$repo/Material-Solo/places/16"; do
-    for f in "$tmp/out/scalable/places"/*.svg; do
-        b="$(basename -- "$f")"
-        # Remove first: dest may be a symlink to a shared target, and cp
-        # would otherwise write through it and clobber the target icon.
-        [[ -e "$dest/$b" ]] && { rm -f -- "$dest/$b"; cp -- "$f" "$dest/$b"; }
-    done
-done
+# Copy only into slots that already exist in Solo/Grad. One Python pass: the
+# old per-file rm+cp loops forked thousands of processes and dominated the run
+# (~4 s), while the copies themselves are milliseconds of I/O. Slots may be
+# symlinks to shared targets, so unlink the entry itself instead of writing
+# through it, and skip icons whose content is already identical.
+python3 - "$tmp/out" "$repo" <<'PY'
+import glob
+import os
+import shutil
+import sys
 
-# Same for the baked file/mimetype icons in their mimetypes/scalable slots.
-for dest in \
-    "$repo/Material-Grad/mimetypes/scalable" \
-    "$repo/Material-Solo/mimetypes/scalable"; do
-    for f in "$tmp/out/scalable/mimetypes"/*.svg; do
-        b="$(basename -- "$f")"
-        # Remove first: dest may be a symlink to a shared target, and cp
-        # would otherwise write through it and clobber the target icon.
-        [[ -e "$dest/$b" ]] && { rm -f -- "$dest/$b"; cp -- "$f" "$dest/$b"; }
-    done
-done
+out, repo = sys.argv[1], sys.argv[2]
+targets = [
+    ("scalable/places", os.path.join(repo, "Material-Grad/places/scalable")),
+    ("scalable/places", os.path.join(repo, "Material-Solo/places/scalable")),
+    ("scalable/places", os.path.join(repo, "Material-Solo/places/16")),
+    ("scalable/mimetypes", os.path.join(repo, "Material-Grad/mimetypes/scalable")),
+    ("scalable/mimetypes", os.path.join(repo, "Material-Solo/mimetypes/scalable")),
+]
+
+copied = skipped = 0
+for src_dir, dest in targets:
+    for src in glob.glob(os.path.join(out, src_dir, "*.svg")):
+        target = os.path.join(dest, os.path.basename(src))
+        # Same rule as before: only fill slots that already exist (-e follows
+        # symlinks, so dangling ones are left alone).
+        if not os.path.exists(target):
+            continue
+        try:
+            with open(src, "rb") as fsrc, open(target, "rb") as fdst:
+                if fsrc.read() == fdst.read():
+                    skipped += 1
+                    continue
+        except OSError:
+            pass
+        os.unlink(target)
+        shutil.copyfile(src, target)
+        copied += 1
+print(f"regenerate-from-matugen: copied {copied} icons, {skipped} already up to date")
+PY
 
 if [[ -x "$repo/install.sh" ]]; then
     (cd "$repo" && ./install.sh >/dev/null) || true
